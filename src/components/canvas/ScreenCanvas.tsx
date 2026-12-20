@@ -7,6 +7,8 @@ import { Decor, type DecorKind } from './Decor'
 import { MockScreen, type MockKind } from './MockScreen'
 import { ScreenLayers } from './Layers'
 import { deviceRatio, frameForFormat, type Frame } from '../../data/frames'
+import { DESCRIPTORS } from '../../data/descriptors'
+import { DescriptorSlide } from '../templates/DescriptorSlide'
 
 export interface ScreenCanvasProps {
   doc: Doc
@@ -852,6 +854,31 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
   const H = format.h
   const rawAspect = image ? image.h / image.w : 2.15
   const aspect = Math.max(1.3, Math.min(2.4, rawAspect))
+
+  // A project made from a template draws with the template's own record. The
+  // canvas, the rail and the export all come through here, so they cannot drift
+  // apart: one table, the same one the gallery reads.
+  const tpl = doc.templateId ? DESCRIPTORS[doc.templateId] : undefined
+  if (tpl) {
+    return (
+      <div
+        ref={ref}
+        data-screen-canvas
+        data-template={doc.templateId}
+        className={className}
+        style={{ width: W, height: H, position: 'relative', overflow: 'hidden', flex: 'none' }}
+      >
+        <DescriptorSlide
+          d={tpl}
+          index={index}
+          W={W}
+          H={H}
+          image={image?.dataUrl}
+          headline={screen.headline?.trim() ? screen.headline : undefined}
+        />
+      </div>
+    )
+  }
 
   const ctx: Ctx = {
     W,

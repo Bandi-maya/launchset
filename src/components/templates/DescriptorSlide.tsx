@@ -216,12 +216,23 @@ function SampleScreen({ id, w, h, crop }: { id: string; w: number; h: number; cr
   useEffect(() => {
     const el = ref.current
     if (!el) return
-    const rendered = mountScreen(el, id, w)
+    // The screen has to fill its box, not sit at the top of it. A measured device
+    // box is often taller than 390x844, so mounting by width alone left the lower
+    // half of every phone blank. Mount at whichever dimension binds, then centre
+    // the overflow, which is what a crop of a phone screenshot looks like.
+    const ASPECT = 390 / 844
+    const byWidth = w
+    const byHeight = h * ASPECT
+    // Fill the box in both cases: a measured device box is often taller than
+    // 390x844, and mounting by width alone left the lower half of the phone blank.
+    const mountW = Math.max(byWidth, byHeight)
+    const rendered = mountScreen(el, id, mountW)
     const inner = el.firstElementChild as HTMLElement | null
     if (inner) {
-      inner.style.width = `${w}px`
+      inner.style.width = `${mountW}px`
+      inner.style.marginLeft = `${-(mountW - w) / 2}px`
       if (crop && rendered > h) {
-        const pct = parseFloat(cropPosition(id, { width: w, height: h }).split(' ')[1] || '0') / 100
+        const pct = parseFloat(cropPosition(id, { width: mountW, height: h }).split(' ')[1] || '0') / 100
         inner.style.marginTop = `${-(rendered - h) * pct}px`
       }
     }

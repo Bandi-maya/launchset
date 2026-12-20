@@ -13,6 +13,7 @@ import { aggregatePlatform, detectDeviceClass, MAX_FILES, MIN_FILES } from '../.
 import { applyHeadlines } from '../../lib/copy'
 import { takeSeed } from '../../lib/seed'
 import { TEMPLATE_BY_ID, RHYTHM_LAYOUTS, paletteFromRoles, fontIdFor } from '../../data/templates'
+import { DESCRIPTORS } from '../../data/descriptors'
 
 const STEPS = ['Create', 'Inputs', 'Details', 'Setup'] as const
 
@@ -48,11 +49,21 @@ export function CreateFlow({
 
   const buildDraft = (): Doc => {
     const platform = aggregatePlatform(images)
-    const template = seeded ? TEMPLATE_BY_ID[seeded.templateId] : undefined
+    // A card's id is looked up in the table the gallery draws from. The old
+    // hand-written list is the fallback for the records that predate it, not the
+    // first stop: resolving only there left every new template with no id, so the
+    // editor fell back to the default layout and two templates exported alike.
+    const descriptor = seeded ? (DESCRIPTORS[seeded.templateId] as unknown as { name?: string } | undefined) : undefined
+    const template = seeded && !descriptor ? TEMPLATE_BY_ID[seeded.templateId] : undefined
     const klass = deviceClass ?? detectDeviceClass(images)
     const formatForClass =
       klass === 'tablet' ? (platform === 'android' ? 'android-10' : 'ipad-13') : klass === 'desktop' ? 'x-post' : undefined
-    const styled: Partial<Doc> = template
+    const styled: Partial<Doc> = descriptor
+      ? {
+          templateId: seeded!.templateId,
+          name: descriptor.name ?? seeded!.templateId,
+        }
+      : template
       ? {
           layoutId: RHYTHM_LAYOUTS[template.rhythm][0],
           paletteId: 'custom',
