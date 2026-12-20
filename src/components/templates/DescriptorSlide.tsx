@@ -440,9 +440,15 @@ export function DescriptorSlide({
   // Extra bodies are pre-authoring data too: a declared record lists every device
   // it wants, and an extra body appended from the old tables draws a phantom phone.
   const extra = declaredCard ? [] : (d.extraBodies?.[index] ?? [])
-  const bodies = g?.bodies?.length
-    ? g.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate }))
-    : generated.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: null as number | null, rotate: b.rotate }))
+  // A record that declares an empty body list has no device on this card, and
+  // the generated arrangement must not put one back. Card 91 is the case: its
+  // record is type over a photograph, and it drew a phone from the generator.
+  const declaredEmptyBodies = declaredCard && Array.isArray(g?.bodies) && g.bodies.length === 0
+  const bodies = declaredEmptyBodies
+    ? []
+    : g?.bodies?.length
+      ? g.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate }))
+      : generated.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: null as number | null, rotate: b.rotate }))
   // A declared record owns its devices outright: the old drop list and the device
   // count table are pre-authoring data and may not shrink, add or remove a body.
   const kept = declaredCard ? bodies : d.dropBodies?.includes(index) ? [] : bodies
@@ -923,8 +929,11 @@ export function DescriptorSlide({
             // The fit rule, per slide: the cap the copy can actually hold in this
             // block, measured off the rendered string. A slide the rule could not
             // measure keeps the record's own size.
-            const fitPx = (TYPE_FIT as Record<string, number>)[`${selfId}:${index + 1}`]
-            const sizeFrac = fitPx ? fitPx / W : slot.size
+            const fitRow = (TYPE_FIT as Record<string, { px: number; w: number; x: number }>)[`${selfId}:${index + 1}`]
+            const sizeFrac = fitRow ? fitRow.px / W : slot.size
+            // The fitted size and the block that holds it are written together, so
+            // neither can drift: the box is the width the size actually uses.
+            const fitBox = fitRow ? { x: fitRow.x, w: fitRow.w } : null
             const requestedPx = slot.size * W
             const reportedSize = (ov?.size ?? sizeFrac) * W
             if (slot.role === 'headline') {
@@ -962,10 +971,10 @@ export function DescriptorSlide({
                 data-placement={placement}
                 style={{
                   position: 'absolute',
-                  left: slot.anchor === 'right' && !ov ? undefined : (ov?.x ?? slot.x) * W,
+                  left: slot.anchor === 'right' && !ov ? undefined : (fitBox ? fitBox.x : (ov?.x ?? slot.x)) * W,
                   right: slot.anchor === 'right' ? slot.x * W : undefined,
                   top: (ov?.top ?? slot.y + (ov?.dy ?? 0)) * H,
-                  width: (ov?.w ?? slot.w) * W,
+                  width: (fitBox ? fitBox.w : (ov?.w ?? slot.w)) * W,
                   textAlign: slot.align,
                   color: slotColor,
                   // The measured face wins. face-table.json assigns a family per

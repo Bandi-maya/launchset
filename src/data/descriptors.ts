@@ -85,6 +85,12 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string,
       ;(g as Record<string, unknown>).scrim = { x: own.x, y: own.y, w: own.w, h: own.h ?? 0.2, color, alpha }
     }
   }
+  // A record that declares no bodies has none on any slide. The generated
+  // geometry still carries a body from the 3:4 pass on slides 1-5, which is how
+  // card 91 drew a phone its record says it does not have.
+  if (Array.isArray(rec.bodies) && rec.bodies.length === 0) {
+    for (const g of geometry) (g as Record<string, unknown>).bodies = []
+  }
   d.geometry = geometry
 }
 
