@@ -955,9 +955,8 @@
    }
   ],
   "surface": {
-   "kind": "photo",
-   "from": "#B9B3A8",
-   "photo": "/src/assets/photos/poster.jpg"
+   "kind": "flat",
+   "from": "#B9B3A8"
   },
   "roles": {
    "base": "#B9B3A8",

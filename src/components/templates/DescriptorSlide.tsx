@@ -7,6 +7,7 @@ import COVER from '../../data/cover-measurements.json'
 import { mountScreen, cropPosition } from '../../lib/sample-screens.js'
 import { screenFor } from '../../data/screens'
 import { HEADLINES } from '../../data/copy-headlines'
+import { HEADLINE_BOXES } from '../../data/headline-boxes'
 import { DESCRIPTORS } from '../../data/descriptors'
 import SPACE_DECLARED from '../../data/space-declared.json'
 import FACE_TABLE from '../../data/face-table.json'
@@ -463,6 +464,15 @@ export function DescriptorSlide({
   const slots = g?.texts ?? []
   const firstHeadline = slots.findIndex((x) => x.role === 'headline')
   /**
+   * A mask box prints the type as a hole in the shape rather than on top of it:
+   * the shape is filled, the glyphs are cut out, and whatever is behind the shape
+   * shows through the letters. The table says which boxes are masks; without it
+   * every one of them drew ink over the shape, which is what card 13 looked like.
+   */
+  const maskBox = (HEADLINE_BOXES as Record<string, Array<{ kind: string; shape?: string } | null>>)[selfId]?.[index] ?? null
+  const maskShape = maskBox?.kind === 'mask' ? ((g as unknown as { shapes?: Array<{ kind: string; x: number; y: number; w: number; h?: number; fill: string }> }).shapes?.[0] ?? null) : null
+  const maskSlot = maskShape && firstHeadline >= 0 ? slots[firstHeadline] : null
+  /**
    * Every slot draws its own text. The first headline slot takes the copy; a
    * second headline fragment is its own slot with its own copy, and is never
    * filled by dividing one string at a space.
@@ -647,7 +657,7 @@ export function DescriptorSlide({
         </div>
         )
       })}
-      {g?.shapes?.map((sh, i) => (
+      {!maskSlot && g?.shapes?.map((sh, i) => (
         <div
           key={`sh${i}`}
           data-shape={sh.kind}
@@ -663,6 +673,96 @@ export function DescriptorSlide({
           }}
         />
       ))}
+      {maskSlot && maskShape
+        ? (() => {
+          // The type is a hole in the shape, so the shape is filled and the glyphs
+          // are cut out of it with an SVG mask; whatever sits behind the shape -
+          // the ground, a device - shows through the letters. mix-blend-mode
+          // cannot do this: destination-out is a canvas operator, not a blend
+          // mode, and this browser rejects it outright.
+          const lines = text.split('\n')
+          // The mask box is the shape: the type fills it rather than sitting in the
+          // record's text slot, because the box exists to be filled edge to edge.
+          const mb = (maskBox as unknown as { box: [number, number, number, number] }).box
+          const bx = mb[0] * W
+          const by = mb[1] * H
+          const bw = mb[2] * W
+          const bh = mb[3] * H
+          const lh = maskSlot.lineHeight || 1
+          const longest = Math.max(...lines.map((l) => l.length), 1)
+          const byHeight = bh / (lines.length * lh) * 0.96
+          const byWidth = bw / (longest * 0.5)
+          const size = Math.min(byHeight, byWidth)
+          const x = bx + bw / 2
+          const y0 = by + (bh - lines.length * size * lh) / 2 + size * 0.78
+          const mid = `mask-${selfId}-${index}`
+          const shapeIsCircle = maskShape.kind === 'circle'
+          return (
+            <svg
+              data-mask-box="true"
+              width={W}
+              height={H}
+              viewBox={`0 0 ${W} ${H}`}
+              style={{ position: 'absolute', left: 0, top: 0, zIndex: 4 }}
+            >
+              <defs>
+                <mask id={mid} maskUnits="userSpaceOnUse" x={0} y={0} width={W} height={H}>
+                  {shapeIsCircle ? (
+                    <ellipse
+                      cx={(maskShape.x + maskShape.w / 2) * W}
+                      cy={(maskShape.y + (maskShape.h ?? maskShape.w) / 2) * H}
+                      rx={(maskShape.w * W) / 2}
+                      ry={((maskShape.h ?? maskShape.w) * H) / 2}
+                      fill="#ffffff"
+                    />
+                  ) : (
+                    <rect
+                      x={maskShape.x * W}
+                      y={maskShape.y * H}
+                      width={maskShape.w * W}
+                      height={(maskShape.h ?? maskShape.w) * H}
+                      fill="#ffffff"
+                    />
+                  )}
+                  <text
+                    fill="#000000"
+                    fontFamily={maskSlot.family ?? undefined}
+                    fontWeight={(maskSlot as unknown as { weight?: number | null }).weight ?? 900}
+                    fontSize={size}
+                    letterSpacing={`${maskSlot.letterSpacing}em`}
+                    textAnchor="middle"
+                  >
+                    {lines.map((line, li) => (
+                      <tspan key={li} x={x} y={y0 + li * size * lh}>
+                        {(maskSlot.transform === 'uppercase' ? line.toUpperCase() : maskSlot.transform === 'lowercase' ? line.toLowerCase() : line)}
+                      </tspan>
+                    ))}
+                  </text>
+                </mask>
+              </defs>
+              {shapeIsCircle ? (
+                <ellipse
+                  cx={(maskShape.x + maskShape.w / 2) * W}
+                  cy={(maskShape.y + (maskShape.h ?? maskShape.w) / 2) * H}
+                  rx={(maskShape.w * W) / 2}
+                  ry={((maskShape.h ?? maskShape.w) * H) / 2}
+                  fill={maskShape.fill}
+                  mask={`url(#${mid})`}
+                />
+              ) : (
+                <rect
+                  x={maskShape.x * W}
+                  y={maskShape.y * H}
+                  width={maskShape.w * W}
+                  height={(maskShape.h ?? maskShape.w) * H}
+                  fill={maskShape.fill}
+                  mask={`url(#${mid})`}
+                />
+              )}
+            </svg>
+          )
+        })()
+        : null}
       {(g as unknown as {
         arcs?: Array<{ text: string; fromDeg: number; toDeg: number }> | null
         ring?: { cx: number; cy: number; rx: number; ry: number } | null
@@ -810,6 +910,8 @@ export function DescriptorSlide({
               )
             }
             const body = slotText(si)
+            // The mask box already printed this text as a hole in the shape.
+            if (maskSlot && si === firstHeadline) return null
             // An empty slot draws nothing: a zero-height box is not a slot.
             if (!body.trim()) return null
             // A caption that repeats the headline is a copy defect, not a

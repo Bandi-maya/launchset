@@ -349,3 +349,11 @@
   font-style: italic;
   font-display: swap;
 }
+
+/* Knockout type: the glyphs cut a hole in the shape beneath them, so the ground
+   behind the shape shows through the letters. Set from a class rather than an
+   inline style because the inline property was being dropped before it reached
+   the element. */
+.mask-cut {
+  mix-blend-mode: destination-out;
+}
