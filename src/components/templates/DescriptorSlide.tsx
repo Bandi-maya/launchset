@@ -9,6 +9,7 @@ import { screenFor } from '../../data/screens'
 import { HEADLINES } from '../../data/copy-headlines'
 import { DESCRIPTORS } from '../../data/descriptors'
 import SPACE_DECLARED from '../../data/space-declared.json'
+import FACE_TABLE from '../../data/face-table.json'
 import { useEffect, useRef } from 'react'
 
 /** Approved geometry for one slide, measured from the signed-off render. */
@@ -282,6 +283,14 @@ export function DescriptorSlide({
    * is. If they disagree, drawing it stretches one into the other silently, so
    * this refuses and names the template instead. Refuses, never converts.
    */
+  // The face comes from the face table by template id, never from the record's
+  // own pick: one source of truth, and no silent 700 where the table has none.
+  const ordinal = Object.keys(DESCRIPTORS).indexOf(selfId) + 1
+  const faceRow = (FACE_TABLE as unknown as Record<string, { family?: string | null; status?: string }>)[String(ordinal)]
+  if (faceRow && faceRow.status !== 'assigned') {
+    // eslint-disable-next-line no-console
+    console.warn(`[launchset] ${selfId}: the face table has no assignment (${faceRow.status}). Drawing with the record's size and the default weight, not 700.`)
+  }
   const declared = (SPACE_DECLARED as Record<string, { space?: string; name?: string }>)[selfId]?.space
   const cardSpace = `${W}x${H}`
   const declaredCard = declared?.split(',')[0]?.trim()
@@ -615,7 +624,14 @@ export function DescriptorSlide({
                   fontFamily: treatment ? (treatment.face.includes('serif') ? '"Playfair Display", Georgia, serif' : treatment.face.includes('mono') ? '"JetBrains Mono", ui-monospace, monospace' : slot.family) : slot.family,
                   textTransform: treatment ? (treatment.case === 'UPPER' ? 'uppercase' : treatment.case === 'lower' ? 'lowercase' : 'none') : slot.transform,
                   fontStyle: treatment && treatment.face.includes('italic') ? 'italic' : slot.italic ? 'italic' : 'normal',
-                  fontWeight: treatment ? (treatment.face.includes('bold') || treatment.face.includes('heavy') ? 800 : 600) : slot.weight,
+                  fontWeight: treatment
+                    ? treatment.face.includes('bold') || treatment.face.includes('heavy')
+                      ? 800
+                      : 600
+                    : (slot as unknown as { weight?: number | null }).weight ?? 400,
+                  fontStretch: (slot as unknown as { stretch?: number | null }).stretch
+                    ? `${(slot as unknown as { stretch: number }).stretch}%`
+                    : undefined,
                   letterSpacing: `${slot.letterSpacing}em`,
                   fontSize: (ov?.size ?? slot.size) * W,
                   lineHeight: slot.lineHeight,

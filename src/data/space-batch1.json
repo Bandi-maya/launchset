@@ -22,16 +22,17 @@
     "h": 0.2,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.894,
-    "weight": 700,
+    "size": 0.8,
+    "weight": null,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Archivo",
+    "family": null,
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": null
    }
   ],
   "face": "Archivo",
@@ -43,7 +44,8 @@
   },
   "archetype": "A1",
   "name": "Atlas",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "none"
  },
  "edge": {
   "space": "1320x2868, 9:19.5",
@@ -68,16 +70,17 @@
     "h": 0.2,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.11717,
+    "size": 0.0846,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Saira",
+    "family": "Bricolage Grotesque",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 75
    }
   ],
   "face": "Saira",
@@ -89,7 +92,8 @@
   },
   "archetype": "A1",
   "name": "Half Off",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "blowup": {
   "space": "1320x2868, 9:19.5",
@@ -114,16 +118,17 @@
     "h": 0.2,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.18433,
+    "size": 0.13912,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Instrument Sans",
+    "family": "Bricolage Grotesque",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 96.6
    }
   ],
   "face": "Instrument Sans",
@@ -135,7 +140,8 @@
   },
   "archetype": "A1",
   "name": "Blowup",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "halo": {
   "space": "1320x2868, 9:19.5",
@@ -160,16 +166,17 @@
     "h": 0.112,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.0705,
+    "size": 0.12963,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Archivo",
+    "family": "Instrument Sans",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 96.3
    }
   ],
   "face": "Archivo",
@@ -181,7 +188,8 @@
   },
   "archetype": "A3",
   "name": "Halo",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "monolith": {
   "space": "1320x2868, 9:19.5",
@@ -206,16 +214,17 @@
     "h": 0.15,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.1855,
+    "size": 0.1938,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "League Gothic",
+    "family": "Saira",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 50
    }
   ],
   "face": "League Gothic",
@@ -227,7 +236,8 @@
   },
   "archetype": "A3",
   "name": "Monolith",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "frame": {
   "space": "1320x2868, 9:19.5",
@@ -252,16 +262,17 @@
     "h": 0.175,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.079,
+    "size": 0.09718,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Anybody",
+    "family": "Archivo",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 80.2
    }
   ],
   "face": "Anybody",
@@ -273,7 +284,8 @@
   },
   "archetype": "A3",
   "name": "Frame",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "meridian": {
   "space": "1320x2868, 9:19.5",
@@ -298,16 +310,17 @@
     "h": 0.3,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.30833,
+    "size": 0.31008,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "League Gothic",
+    "family": "Saira",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 50
    }
   ],
   "face": "League Gothic",
@@ -319,7 +332,8 @@
   },
   "archetype": "A3",
   "name": "Meridian",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "signal": {
   "space": "1320x2868, 9:19.5",
@@ -344,7 +358,7 @@
     "h": 0.15,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.26517,
+    "size": 0.14218,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
@@ -353,7 +367,8 @@
     "italic": false,
     "family": "Launchset Compressed",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 100
    }
   ],
   "face": "Launchset Compressed",
@@ -365,7 +380,8 @@
   },
   "archetype": "A3",
   "name": "Signal",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "patch": {
   "space": "1320x2868, 9:19.5",
@@ -390,16 +406,17 @@
     "h": 0.25,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.068,
+    "size": 0.0969,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "League Gothic",
+    "family": "Saira",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 50
    }
   ],
   "face": "League Gothic",
@@ -411,7 +428,8 @@
   },
   "archetype": "A3",
   "name": "Patch",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "frost": {
   "space": "1320x2868, 9:19.5",
@@ -436,16 +454,17 @@
     "h": 0.196,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.14533,
+    "size": 0.10569,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Instrument Sans",
+    "family": "Archivo",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 73.3
    }
   ],
   "face": "Instrument Sans",
@@ -457,7 +476,8 @@
   },
   "archetype": "A3",
   "name": "Frost",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "hang": {
   "space": "1320x2868, 9:19.5",
@@ -482,16 +502,17 @@
     "h": 0.194,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.15017,
+    "size": 0.10595,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Saira",
+    "family": "Anybody",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 50
    }
   ],
   "face": "Saira",
@@ -503,7 +524,8 @@
   },
   "archetype": "A3",
   "name": "Hung",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "through-line": {
   "space": "1320x2868, 9:19.5",
@@ -528,16 +550,17 @@
     "h": 0.3,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.11667,
+    "size": 0.26768,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Archivo",
+    "family": "Bricolage Grotesque",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 87.6
    }
   ],
   "face": "Archivo",
@@ -549,7 +572,8 @@
   },
   "archetype": "A3",
   "name": "Through Line",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "face table"
  },
  "margin-spec": {
   "space": "1320x2868, 9:19.5",
@@ -574,16 +598,17 @@
     "h": 0.3,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.03455,
-    "weight": 700,
+    "size": 0.0395,
+    "weight": null,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Martian Mono",
+    "family": null,
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": null
    }
   ],
   "face": "Martian Mono",
@@ -595,7 +620,8 @@
   },
   "archetype": "A3",
   "name": "Margin Spec",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "none"
  },
  "paper-rings": {
   "space": "1320x2868, 9:19.5",
@@ -620,16 +646,17 @@
     "h": 0.3,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.36174,
-    "weight": 700,
+    "size": 0.41861,
+    "weight": null,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Oswald",
+    "family": null,
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": null
    }
   ],
   "face": "Oswald",
@@ -641,7 +668,8 @@
   },
   "archetype": "A3",
   "name": "Paper Rings",
-  "cropRects": []
+  "cropRects": [],
+  "faceSource": "none"
  },
  "quarry": {
   "space": "1320x2868, 9:19.5",
@@ -671,16 +699,17 @@
     "h": 0.3,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.45583,
+    "size": 0.32323,
     "weight": 700,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Anybody",
+    "family": "Bricolage Grotesque",
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": 78.1
    }
   ],
   "face": "Anybody",
@@ -699,7 +728,8 @@
     "w": 0.6,
     "h": 0.66
    }
-  ]
+  ],
+  "faceSource": "face table"
  },
  "mosaic": {
   "space": "1320x2868, 9:19.5",
@@ -925,16 +955,17 @@
     "h": 0.05,
     "rotate": 0,
     "anchor": "left",
-    "size": 0.03705,
-    "weight": 700,
+    "size": 0.0381,
+    "weight": null,
     "lineHeight": 1.0,
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
     "italic": false,
-    "family": "Instrument Sans",
+    "family": null,
     "decoration": null,
-    "ruleBox": null
+    "ruleBox": null,
+    "stretch": null
    }
   ],
   "face": "Instrument Sans",
@@ -1037,6 +1068,7 @@
     "w": 0.3,
     "h": 0.18
    }
-  ]
+  ],
+  "faceSource": "none"
  }
 }
