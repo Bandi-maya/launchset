@@ -1,0 +1,98 @@
+{
+ "atlas": {
+  "id": 1,
+  "name": "Atlas",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A1"
+ },
+ "edge": {
+  "id": 28,
+  "name": "Half Off",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A1"
+ },
+ "blowup": {
+  "id": 36,
+  "name": "Blowup",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A1"
+ },
+ "halo": {
+  "id": 5,
+  "name": "Halo",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "monolith": {
+  "id": 6,
+  "name": "Monolith",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "frame": {
+  "id": 8,
+  "name": "Frame",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "meridian": {
+  "id": 16,
+  "name": "Meridian",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "signal": {
+  "id": 20,
+  "name": "Signal",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "patch": {
+  "id": 22,
+  "name": "Patch",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "frost": {
+  "id": 32,
+  "name": "Frost",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "hang": {
+  "id": 34,
+  "name": "Hung",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "through-line": {
+  "id": 78,
+  "name": "Through Line",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "margin-spec": {
+  "id": 81,
+  "name": "Margin Spec",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "paper-rings": {
+  "id": 86,
+  "name": "Paper Rings",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A3"
+ },
+ "quarry": {
+  "id": 11,
+  "name": "Quarry",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A6"
+ },
+ "mosaic": {
+  "id": 19,
+  "name": "Mosaic",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A6"
+ }
+}

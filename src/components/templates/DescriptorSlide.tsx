@@ -7,6 +7,8 @@ import COVER from '../../data/cover-measurements.json'
 import { mountScreen, cropPosition } from '../../lib/sample-screens.js'
 import { screenFor } from '../../data/screens'
 import { HEADLINES } from '../../data/copy-headlines'
+import { DESCRIPTORS } from '../../data/descriptors'
+import SPACE_DECLARED from '../../data/space-declared.json'
 import { useEffect, useRef } from 'react'
 
 /** Approved geometry for one slide, measured from the signed-off render. */
@@ -261,7 +263,52 @@ export function DescriptorSlide({
    */
   showAllSlots?: boolean
 }) {
-  const selfId = (d as unknown as { id?: string }).id ?? ''
+  const selfId =
+    (d as unknown as { id?: string }).id ??
+    Object.keys(DESCRIPTORS).find((k) => (DESCRIPTORS as Record<string, unknown>)[k] === d) ??
+    ''
+  /**
+   * A record says which space it was measured in. The card says which space it
+   * is. If they disagree, drawing it stretches one into the other silently, so
+   * this refuses and names the template instead. Refuses, never converts.
+   */
+  const declared = (SPACE_DECLARED as Record<string, { space?: string; name?: string }>)[selfId]?.space
+  const cardSpace = `${W}x${H}`
+  const declaredCard = declared?.split(',')[0]?.trim()
+  if (declaredCard !== cardSpace) {
+    // eslint-disable-next-line no-console
+    console.error(
+      `[launchset] ${selfId || 'unknown record'} (${(SPACE_DECLARED as Record<string, { name?: string }>)[selfId]?.name ?? 'unnamed'}): declared space ${declared ?? 'none'} does not match the card ${cardSpace}. Refusing to draw rather than stretch it.`,
+    )
+    return (
+      <div
+        data-space-refused={selfId}
+        style={{
+          position: 'absolute',
+          inset: 0,
+          display: 'grid',
+          placeItems: 'center',
+          background: '#14110E',
+          color: '#E8C15A',
+          fontFamily: 'ui-monospace, monospace',
+          fontSize: W * 0.028,
+          lineHeight: 1.35,
+          textAlign: 'center',
+          padding: W * 0.06,
+        }}
+      >
+        <div>
+          {selfId || 'record'}
+          <br />
+          declared space {declared ?? 'none'}
+          <br />
+          card {cardSpace}
+          <br />
+          not drawn
+        </div>
+      </div>
+    )
+  }
   const copyFrom = (d as unknown as { copyFrom?: string }).copyFrom
   // A provisional record (27-100) has no copy of its own yet; it borrows a donor
   // of the same arrangement, and the record says so rather than shipping a blank.
