@@ -63,7 +63,30 @@ export async function rasterise(node: HTMLElement, width: number, height: number
     style: { transform: 'none', transformOrigin: 'top left', margin: '0' },
   })
   if (!blob) throw new Error('empty raster')
-  return blob
+  return flatten(blob, width, height)
+}
+
+/**
+ * A store rejects a PNG that carries an alpha channel, and html-to-image hands
+ * back RGBA. The canvas below has no alpha channel at all, so the file that
+ * leaves here is colour type 2 whatever the node looked like.
+ */
+async function flatten(blob: Blob, width: number, height: number): Promise<Blob> {
+  try {
+    const bitmap = await createImageBitmap(blob)
+    const canvas = document.createElement('canvas')
+    canvas.width = width
+    canvas.height = height
+    const ctx = canvas.getContext('2d', { alpha: false })
+    if (!ctx) return blob
+    ctx.fillStyle = '#ffffff'
+    ctx.fillRect(0, 0, width, height)
+    ctx.drawImage(bitmap, 0, 0)
+    const out = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
+    return out ?? blob
+  } catch {
+    return blob
+  }
 }
 
 export interface ExportFile {
