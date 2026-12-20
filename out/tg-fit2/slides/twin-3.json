@@ -1,0 +1,98 @@
+{
+ "card": "twin-3",
+ "template": "twin",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Tap once, it's done",
+   "rawText": "Tap once, it's done",
+   "box": {
+    "x": 128.03125,
+    "y": 536.3125,
+    "w": 607.1875,
+    "h": 268
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 134,
+   "lineHeight": 134,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "98.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 18,
+    "x1": 591,
+    "y1": 250,
+    "count": 46519,
+    "probeW": 687,
+    "probeH": 363,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 466.5,
+    "y": 794.4,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 467.8,
+    "y": 1798.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 2664,
+    "overlap": {
+     "x": 466.5,
+     "y": 794.4,
+     "w": 268.7,
+     "h": 9.9
+    }
+   },
+   "box": {
+    "x": 128.03125,
+    "y": 536.3125,
+    "w": 607.1875,
+    "h": 268
+   }
+  }
+ ]
+}

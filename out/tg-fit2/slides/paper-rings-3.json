@@ -1,0 +1,29 @@
+{
+ "card": "paper-rings-3",
+ "template": "paper-rings",
+ "slide": 3,
+ "rendered": true,
+ "elements": [],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 388.7,
+    "y": 774.4,
+    "w": 542.5,
+    "h": 1175.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 271.258,
+    "oy": 587.938
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "reason": "no text elements on the card"
+  }
+ ],
+ "fails": []
+}

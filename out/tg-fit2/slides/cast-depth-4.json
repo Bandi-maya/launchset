@@ -1,0 +1,87 @@
+{
+ "card": "cast-depth-4",
+ "template": "cast-depth",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pay on the day",
+   "rawText": "Pay on\nthe day",
+   "box": {
+    "x": 117.46875,
+    "y": 172.0625,
+    "w": 1032.234375,
+    "h": 1320
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 330,
+   "lineHeight": 330,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "88.75%",
+   "color": "rgb(30, 32, 36)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": 48,
+    "x1": 590,
+    "y1": 1335,
+    "count": 271586,
+    "probeW": 1164,
+    "probeH": 1466,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 15
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 477.8,
+    "y": 1029.6,
+    "w": 928,
+    "h": 2010.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 463.977,
+    "oy": 1005.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 310730,
+    "overlap": {
+     "x": 477.8,
+     "y": 1029.6,
+     "w": 671.9,
+     "h": 462.5
+    }
+   },
+   "box": {
+    "x": 117.46875,
+    "y": 172.0625,
+    "w": 1032.234375,
+    "h": 1320
+   }
+  }
+ ]
+}

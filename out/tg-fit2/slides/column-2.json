@@ -1,0 +1,86 @@
+{
+ "card": "column-2",
+ "template": "column",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Ideas for a kinder day",
+   "rawText": "Ideas for\na kinder day",
+   "box": {
+    "x": 99,
+    "y": 287,
+    "w": 1122,
+    "h": 623.71875
+   },
+   "rot": {
+    "angle": -90,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 226,
+   "lineHeight": 207.92,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 14,
+    "x1": 817,
+    "y1": 656,
+    "count": 127658,
+    "probeW": 1214,
+    "probeH": 751,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 32.28
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 311.5,
+    "y": 1261.9,
+    "w": 697,
+    "h": 1512.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 348.477,
+    "oy": 756.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "top",
+      "byPx": 881.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 99,
+    "y": 287,
+    "w": 1122,
+    "h": 623.71875
+   }
+  }
+ ]
+}

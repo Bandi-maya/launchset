@@ -1,0 +1,295 @@
+{
+ "card": "foundry-5",
+ "template": "foundry",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Start week one.",
+   "rawText": "Start week one.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 139.640625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 139.65,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 51,
+    "y0": 14,
+    "x1": 1069,
+    "y1": 124,
+    "count": 42545,
+    "probeW": 1202,
+    "probeH": 239,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Iron",
+   "rawText": "Iron",
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 220.5,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 539,
+    "y0": 56,
+    "x1": 785,
+    "y1": 164,
+    "count": 11139,
+    "probeW": 1400,
+    "probeH": 301,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Built for the long haul.",
+   "rawText": "Built for the long haul.",
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 396.875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 198.45,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 59,
+    "y0": 43,
+    "x1": 868,
+    "y1": 382,
+    "count": 62039,
+    "probeW": 1004,
+    "probeH": 477,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 211.2,
+    "y": 631,
+    "w": 475.2,
+    "h": 1031.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 237.594,
+    "oy": 515.586
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 290.4,
+    "y": 831.7,
+    "w": 475.2,
+    "h": 1031.2
+   },
+   "rot": {
+    "angle": 4.999996052434918,
+    "ox": 237.594,
+    "oy": 515.586
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 66357,
+    "overlap": {
+     "x": 211.2,
+     "y": 946.4,
+     "w": 475.2,
+     "h": 139.6
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 139.640625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 66611,
+    "overlap": {
+     "x": 312.3,
+     "y": 946.4,
+     "w": 489.2,
+     "h": 139.6
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 139.640625
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 46.2
+     },
+     {
+      "edge": "right",
+      "byPx": 46.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 65135,
+    "overlap": {
+     "x": 246.4,
+     "y": 1724.4,
+     "w": 487.1,
+     "h": 157.3
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "caption",
+   "index": 2,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 14766,
+    "overlap": {
+     "x": 246.4,
+     "y": 1830,
+     "w": 477.9,
+     "h": 51.7
+    }
+   },
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 396.875
+   }
+  },
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 0,
+      "y": 1724.4,
+      "w": 1320,
+      "h": 220.5
+     },
+     {
+      "x": 198,
+      "y": 1830,
+      "w": 924,
+      "h": 396.9
+     }
+    ],
+    "overlapPx2": 106173,
+    "overlap": {
+     "x": 198,
+     "y": 1830,
+     "w": 924,
+     "h": 114.9
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  }
+ ]
+}

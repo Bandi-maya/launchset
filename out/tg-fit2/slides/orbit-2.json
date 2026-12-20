@@ -1,0 +1,123 @@
+{
+ "card": "orbit-2",
+ "template": "orbit",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Breathe in",
+   "rawText": "Breathe in",
+   "box": {
+    "x": 818.390625,
+    "y": 975.109375,
+    "w": 409.1875,
+    "h": 243.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 105,
+   "lineHeight": 121.8,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(251, 241, 226)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -6,
+    "y0": 16,
+    "x1": 340,
+    "y1": 229,
+    "count": 15257,
+    "probeW": 489,
+    "probeH": 332,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Ten minutes a day.",
+   "rawText": "Ten minutes a day.",
+   "box": {
+    "x": 818.390625,
+    "y": 1276.078125,
+    "w": 396,
+    "h": 425.25
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 105,
+   "lineHeight": 141.75,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(251, 241, 226)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 26,
+    "x1": 364,
+    "y1": 420,
+    "count": 25181,
+    "probeW": 476,
+    "probeH": 505,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 66,
+    "y": 573.6,
+    "w": 615.6,
+    "h": 1336
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 307.82,
+    "oy": 667.977
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 6
+    },
+    "edges": [
+     "left"
+    ],
+    "boxW": 409.2,
+    "boxH": 243.6,
+    "inkW": 346,
+    "inkH": 213,
+    "text": "Breathe in"
+   },
+   "box": {
+    "x": 818.390625,
+    "y": 975.109375,
+    "w": 409.1875,
+    "h": 243.59375
+   }
+  }
+ ]
+}

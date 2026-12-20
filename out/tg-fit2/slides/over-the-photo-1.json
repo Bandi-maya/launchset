@@ -1,0 +1,110 @@
+{
+ "card": "over-the-photo-1",
+ "template": "over-the-photo",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Quiet hours",
+   "rawText": "Quiet\nhours",
+   "box": {
+    "x": 92.390625,
+    "y": 401.515625,
+    "w": 950.390625,
+    "h": 652
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 326,
+   "lineHeight": 326,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "96%",
+   "color": "rgb(24, 24, 26)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": -3,
+    "x1": 1116,
+    "y1": 581,
+    "count": 287185,
+    "probeW": 1258,
+    "probeH": 789,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 688.3,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 165.61,
+     "top": 3
+    },
+    "edges": [
+     "right",
+     "top"
+    ],
+    "boxW": 950.4,
+    "boxH": 652,
+    "inkW": 1109,
+    "inkH": 584,
+    "text": "Quiet hours"
+   },
+   "box": {
+    "x": 92.390625,
+    "y": 401.515625,
+    "w": 950.390625,
+    "h": 652
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 212117,
+    "overlap": {
+     "x": 369.6,
+     "y": 688.3,
+     "w": 580.8,
+     "h": 365.2
+    }
+   },
+   "box": {
+    "x": 92.390625,
+    "y": 401.515625,
+    "w": 950.390625,
+    "h": 652
+   }
+  }
+ ]
+}

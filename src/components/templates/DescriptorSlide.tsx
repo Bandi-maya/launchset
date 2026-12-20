@@ -10,6 +10,7 @@ import { HEADLINES } from '../../data/copy-headlines'
 import { HEADLINE_BOXES } from '../../data/headline-boxes'
 import { DESCRIPTORS } from '../../data/descriptors'
 import SPACE_DECLARED from '../../data/space-declared.json'
+import TYPE_FIT from '../../data/type-fit.json'
 import FACE_TABLE from '../../data/face-table.json'
 import { HighlightedText } from '../canvas/HighlightedText'
 import type { Highlight } from '../../types'
@@ -919,8 +920,13 @@ export function DescriptorSlide({
             // Say out loud what the record asked for and what is drawn, so a record
             // that asks for more than its block can hold is visible in the console
             // instead of being inferred from pixels.
+            // The fit rule, per slide: the cap the copy can actually hold in this
+            // block, measured off the rendered string. A slide the rule could not
+            // measure keeps the record's own size.
+            const fitPx = (TYPE_FIT as Record<string, number>)[`${selfId}:${index + 1}`]
+            const sizeFrac = fitPx ? fitPx / W : slot.size
             const requestedPx = slot.size * W
-            const reportedSize = (ov?.size ?? slot.size) * W
+            const reportedSize = (ov?.size ?? sizeFrac) * W
             if (slot.role === 'headline') {
               // eslint-disable-next-line no-console
               console.info(

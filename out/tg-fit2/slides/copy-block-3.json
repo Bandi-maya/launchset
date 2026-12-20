@@ -1,0 +1,62 @@
+{
+ "card": "copy-block-3",
+ "template": "copy-block",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Last lesson, finish it",
+   "rawText": "Last lesson,\nfinish it",
+   "box": {
+    "x": 85.796875,
+    "y": 172.0625,
+    "w": 935.875,
+    "h": 618
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 206,
+   "lineHeight": 206,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "88.25%",
+   "color": "rgb(34, 32, 30)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 29,
+    "x1": 720,
+    "y1": 586,
+    "count": 145149,
+    "probeW": 1020,
+    "probeH": 711,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 440.2,
+    "y": 1029.6,
+    "w": 928,
+    "h": 2010.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 463.977,
+    "oy": 1005.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

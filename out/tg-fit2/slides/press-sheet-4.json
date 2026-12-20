@@ -1,0 +1,84 @@
+{
+ "card": "press-sheet-4",
+ "template": "press-sheet",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One sheet, four totals",
+   "rawText": "One sheet,\nfour totals",
+   "box": {
+    "x": 96.359375,
+    "y": 312.609375,
+    "w": 702.234375,
+    "h": 964
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 241,
+   "lineHeight": 241,
+   "family": "\"Roboto Serif\"",
+   "weight": "700",
+   "stretch": "85.25%",
+   "color": "rgb(30, 30, 32)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 28,
+    "x1": 668,
+    "y1": 928,
+    "count": 168416,
+    "probeW": 800,
+    "probeH": 1082,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 183.5,
+    "y": 952.2,
+    "w": 963.6,
+    "h": 2087.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 481.797,
+    "oy": 1043.95
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 199542,
+    "overlap": {
+     "x": 183.5,
+     "y": 952.2,
+     "w": 615.1,
+     "h": 324.4
+    }
+   },
+   "box": {
+    "x": 96.359375,
+    "y": 312.609375,
+    "w": 702.234375,
+    "h": 964
+   }
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "card": "sweep-2",
+ "template": "sweep",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "City loft, $120 a night",
+   "rawText": "City loft, $120 a night",
+   "box": {
+    "x": 340.546875,
+    "y": 1061.15625,
+    "w": 723.359375,
+    "h": 230
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 115,
+   "lineHeight": 115,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "64.25%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": -2,
+    "x1": 682,
+    "y1": 231,
+    "count": 51682,
+    "probeW": 803,
+    "probeH": 312,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "top": 2
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -7,
+    "y": 1342.2,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 270.2,
+    "y": 1342.2,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 547.4,
+    "y": 1342.2,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 824.6,
+    "y": 1342.2,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 1101.8,
+    "y": 1342.2,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

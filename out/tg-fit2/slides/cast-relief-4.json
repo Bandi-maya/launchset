@@ -1,0 +1,87 @@
+{
+ "card": "cast-relief-4",
+ "template": "cast-relief",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One piece, no gaps",
+   "rawText": "One piece,\nno gaps",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 1181.390625,
+    "h": 436
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 218,
+   "lineHeight": 218,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "87.25%",
+   "color": "rgb(52, 51, 48)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 8,
+    "y0": 23,
+    "x1": 1080,
+    "y1": 445,
+    "count": 154123,
+    "probeW": 1269,
+    "probeH": 533,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 9
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 105.6,
+    "y": 430.2,
+    "w": 1205.2,
+    "h": 2609.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 602.578,
+    "oy": 1304.94
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 206621,
+    "overlap": {
+     "x": 105.6,
+     "y": 430.2,
+     "w": 1161.6,
+     "h": 177.9
+    }
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 1181.390625,
+    "h": 436
+   }
+  }
+ ]
+}

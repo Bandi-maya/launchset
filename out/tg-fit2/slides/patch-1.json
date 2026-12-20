@@ -1,0 +1,130 @@
+{
+ "card": "patch-1",
+ "template": "patch",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Clean lines, everyday wear",
+   "rawText": "Clean lines, everyday wear",
+   "box": {
+    "x": 39.59375,
+    "y": 286.796875,
+    "w": 396,
+    "h": 960
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 240,
+   "lineHeight": 240,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "78.25%",
+   "color": "rgb(246, 241, 226)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": -4,
+    "y0": 26,
+    "x1": 425,
+    "y1": 934,
+    "count": 149015,
+    "probeW": 517,
+    "probeH": 1080,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 264,
+    "y": 344.2,
+    "w": 633.6,
+    "h": 1382.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 316.797,
+    "oy": 691.188
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 4,
+     "right": 29
+    },
+    "edges": [
+     "left",
+     "right"
+    ],
+    "boxW": 396,
+    "boxH": 960,
+    "inkW": 429,
+    "inkH": 908,
+    "text": "Clean lines, everyday wear"
+   },
+   "box": {
+    "x": 39.59375,
+    "y": 286.796875,
+    "w": 396,
+    "h": 960
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 6.6
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 39.59375,
+    "y": 286.796875,
+    "w": 396,
+    "h": 960
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 154880,
+    "overlap": {
+     "x": 264,
+     "y": 344.2,
+     "w": 171.6,
+     "h": 902.6
+    }
+   },
+   "box": {
+    "x": 39.59375,
+    "y": 286.796875,
+    "w": 396,
+    "h": 960
+   }
+  }
+ ]
+}

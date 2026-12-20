@@ -1,0 +1,118 @@
+{
+ "card": "ladder-3",
+ "template": "ladder",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Two lessons a week",
+   "rawText": "Two lessons a week",
+   "box": {
+    "x": 73.90625,
+    "y": 1247.578125,
+    "w": 809.15625,
+    "h": 234
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 117,
+   "lineHeight": 117,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "89%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 12,
+    "x1": 688,
+    "y1": 217,
+    "count": 43180,
+    "probeW": 889,
+    "probeH": 347,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 1066,
+    "y": -344.2,
+    "w": 238.5,
+    "h": 516.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 119.258,
+    "oy": 258.117
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 1066,
+    "y": 315.5,
+    "w": 238.5,
+    "h": 516.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 119.258,
+    "oy": 258.117
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 1066,
+    "y": 975.1,
+    "w": 238.5,
+    "h": 516.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 119.258,
+    "oy": 258.117
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 1066,
+    "y": 1634.8,
+    "w": 238.5,
+    "h": 516.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 119.258,
+    "oy": 258.117
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 1066,
+    "y": 2294.4,
+    "w": 238.5,
+    "h": 516.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 119.258,
+    "oy": 258.117
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

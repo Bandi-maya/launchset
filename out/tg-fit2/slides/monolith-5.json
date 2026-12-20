@@ -1,0 +1,260 @@
+{
+ "card": "monolith-5",
+ "template": "monolith",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your next session.",
+   "rawText": "Your next session.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 147
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 147,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 248,
+    "y0": 15,
+    "x1": 876,
+    "y1": 131,
+    "count": 43762,
+    "probeW": 1202,
+    "probeH": 241,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Rep",
+   "rawText": "Rep",
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 220.5,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 597,
+    "y0": 52,
+    "x1": 729,
+    "y1": 195,
+    "count": 12026,
+    "probeW": 1400,
+    "probeH": 301,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Stronger every week.",
+   "rawText": "Stronger every week.",
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 198.4375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 147,
+   "lineHeight": 198.45,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 42,
+    "y0": 40,
+    "x1": 879,
+    "y1": 185,
+    "count": 55367,
+    "probeW": 1004,
+    "probeH": 278,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 688.3,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 85378,
+    "overlap": {
+     "x": 369.6,
+     "y": 946.4,
+     "w": 580.8,
+     "h": 147
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 147
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 46.2
+     },
+     {
+      "edge": "right",
+      "byPx": 46.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 128066,
+    "overlap": {
+     "x": 369.6,
+     "y": 1724.4,
+     "w": 580.8,
+     "h": 220.5
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "caption",
+   "index": 2,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 68892,
+    "overlap": {
+     "x": 369.6,
+     "y": 1830,
+     "w": 580.8,
+     "h": 118.6
+    }
+   },
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 198.4375
+   }
+  },
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 0,
+      "y": 1724.4,
+      "w": 1320,
+      "h": 220.5
+     },
+     {
+      "x": 198,
+      "y": 1830,
+      "w": 924,
+      "h": 198.4
+     }
+    ],
+    "overlapPx2": 106173,
+    "overlap": {
+     "x": 198,
+     "y": 1830,
+     "w": 924,
+     "h": 114.9
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 220.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "card": "pool-5",
+ "template": "pool",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your library, offline",
+   "rawText": "Your library, offline",
+   "box": {
+    "x": 59.390625,
+    "y": 114.71875,
+    "w": 818.390625,
+    "h": 232
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 116,
+   "lineHeight": 116,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "117.75%",
+   "color": "rgb(242, 235, 221)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 12,
+    "x1": 766,
+    "y1": 215,
+    "count": 55384,
+    "probeW": 898,
+    "probeH": 345,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 104.8,
+    "y": 344.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 104.8,
+    "y": 1864.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 1001,
+    "overlap": {
+     "x": 104.8,
+     "y": 344.2,
+     "w": 397.6,
+     "h": 2.5
+    }
+   },
+   "box": {
+    "x": 59.390625,
+    "y": 114.71875,
+    "w": 818.390625,
+    "h": 232
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "card": "stack-3",
+ "template": "stack",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Map it, then book it",
+   "rawText": "Map it, then book it",
+   "box": {
+    "x": 99,
+    "y": 229.4375,
+    "w": 1122,
+    "h": 272.15625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 126,
+   "lineHeight": 136.08,
+   "family": "Saira",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(240, 235, 226)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 63,
+    "y0": 19,
+    "x1": 1068,
+    "y1": 248,
+    "count": 53021,
+    "probeW": 1202,
+    "probeH": 383,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 26,
+    "y": 860,
+    "w": 499,
+    "h": 1084
+   },
+   "rot": {
+    "angle": -7.199984578398026,
+    "ox": 249.492,
+    "oy": 542
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 396,
+    "y": 975.1,
+    "w": 522.7,
+    "h": 1134.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 261.359,
+    "oy": 567.148
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 792,
+    "y": 860,
+    "w": 499,
+    "h": 1084
+   },
+   "rot": {
+    "angle": 7.199984578398026,
+    "ox": 249.492,
+    "oy": 542
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}
