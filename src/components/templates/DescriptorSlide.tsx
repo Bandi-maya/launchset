@@ -669,7 +669,7 @@ export function DescriptorSlide({
             transform: b.rotate ? `rotate(${b.rotate}deg)` : undefined,
             borderRadius: frameless ? 0 : W * 0.05,
             overflow: 'hidden',
-            border: frameless ? undefined : `${Math.max(2, W * 0.008)}px solid ${d.roles.frame}`,
+            border: frameless ? undefined : `${Math.max(2, W * 0.017)}px solid ${d.roles.frame}`,
             boxShadow:
               frameless
                 ? 'none'
