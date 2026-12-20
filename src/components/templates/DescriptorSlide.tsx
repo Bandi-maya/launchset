@@ -914,7 +914,7 @@ export function DescriptorSlide({
       >
         {text}
       </div>
-      ) : (
+      ) : (g as unknown as { arcs?: unknown[] | null }).arcs?.length ? null : (
         // A refusal is a fact about the record, not something a customer should
         // ever read off a screenshot: it stays on the DOM as an attribute and in
         // the console, and the card draws nothing where the type would have gone.
