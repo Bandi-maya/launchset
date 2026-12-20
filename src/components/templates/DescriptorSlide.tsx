@@ -709,7 +709,9 @@ export function DescriptorSlide({
                   transform: (ov?.rotate ?? slot.rotate) ? `rotate(${ov?.rotate ?? slot.rotate}deg)` : undefined,
                   transformOrigin: (ov?.rotate ?? slot.rotate) ? 'left top' : slot.anchor === 'right' ? 'top right' : 'top left',
                   whiteSpace: slot.wrap === false ? 'nowrap' : 'pre-line',
-                  zIndex: 6,
+                  // Type is the last thing painted: a device or a scrim must never sit
+                  // over it, whatever order the elements were created in.
+                  zIndex: 12,
                 }}
               >
                 {body}

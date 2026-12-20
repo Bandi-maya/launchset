@@ -80,6 +80,14 @@ for (const batch of batches) {
             : null,
     }
 
+    // Correction ordered by the reviewer: on Mosaic the caps line and the first row
+    // of tiles both start at the top of the card, so the type sits on the tiles.
+    // The grid moves down to give the line its own band; the device count and the
+    // tile size are unchanged.
+    if (slug === 'mosaic') {
+      for (const b of bodies) b.y = +(b.y + 0.1).toFixed(4)
+    }
+
     records[slug] = {
       name: t.name,
       archetype: t.archetype,
