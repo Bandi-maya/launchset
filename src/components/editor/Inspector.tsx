@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { ArrowDown, ArrowUp, Copy, Pipette, Plus, RotateCcw, Shuffle, Trash2 } from 'lucide-react'
-import type { DeviceStyle, Doc, Format, Layer, Palette, ScreenDoc } from '../../types'
+import { ArrowDown, ArrowUp, Copy, Eye, EyeOff, Image as ImageIcon, Lock, LockOpen, Pipette, Plus, RotateCcw, Shuffle, Square, Trash2, Type } from 'lucide-react'
+import type { DeviceStyle, Doc, Format, Layer, Palette, ScreenDoc, ScreenPartId } from '../../types'
 import { PALETTES, gradientCss } from '../../data/palettes'
-import { LAYOUTS } from '../../data/layouts'
+import { FONTS, LAYOUTS } from '../../data/layouts'
 import { HEADLINE_BANK } from '../../data/copy'
 import { cn, Segmented, Switch, TextArea, useToast } from '../ui/ui'
 import { LayoutSchematic } from '../create/LayoutSchematic'
@@ -12,12 +12,13 @@ import type { Template } from '../../data/templates'
 import { BACKGROUND_PRESETS, backgroundFor } from '../../lib/background'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
+import { isHidden, isLocked, togglePart } from '../../lib/parts'
 
 type Tab = 'layout' | 'theme' | 'text' | 'layers'
 
 function Section({ title, children, hint }: { title: string; children: React.ReactNode; hint?: string }) {
   return (
-    <section className="border-b border-[#f1f5f9] px-3.5 py-3.5 last:border-0">
+    <section className="border-b border-[#f1f5f9] px-3 py-3 last:border-0">
       <div className="mb-2 flex items-baseline justify-between gap-2">
         <h3 className="text-[10.5px] font-semibold uppercase tracking-[0.09em] text-[#64748b]">{title}</h3>
         {hint ? <span className="text-[10px] text-[#64748b]">{hint}</span> : null}
@@ -43,6 +44,8 @@ export function Inspector({
   sheet,
   template,
   onSelect,
+  selectedPart,
+  onSelectPart,
 }: {
   doc: Doc
   screen: ScreenDoc
@@ -59,6 +62,9 @@ export function Inspector({
   sheet?: boolean
   template?: Template
   onSelect?: (i: number) => void
+  /** The part picked in the Layers tab, outlined on the canvas. */
+  selectedPart?: string | null
+  onSelectPart?: (part: ScreenPartId | null) => void
 }) {
   const [tab, setTab] = useState<Tab>('layout')
   const [matching, setMatching] = useState(false)
@@ -134,6 +140,96 @@ export function Inspector({
     const index = HEADLINE_BANK.findIndex(([a, b]) => `${a} ${b}` === current)
     const next = HEADLINE_BANK[(index + 1) % HEADLINE_BANK.length]
     onScreen({ headline: `${next[0]}\n${next[1]}` })
+  }
+
+  /**
+   * One row of the layers list: the part, what it holds, and the two switches
+   * that make the list worth having. Picking a row picks that part on the canvas
+   * and opens the place that edits it.
+   */
+  const partRow = ({
+    part,
+    label,
+    detail,
+    icon,
+    added,
+    layer,
+  }: {
+    part: ScreenPartId
+    label: string
+    detail: string
+    icon: React.ReactNode
+    added?: boolean
+    layer?: Layer
+  }) => {
+    const hidden = layer ? Boolean(layer.hidden) : isHidden(screen, part)
+    const locked = layer ? Boolean(layer.locked) : isLocked(screen, part)
+    const active = layer ? layer.id === selectedLayerId : selectedPart === part
+    const pick = () => {
+      if (layer) {
+        onSelectLayer(layer.id)
+        onSelectPart?.('layers')
+        return
+      }
+      onSelectPart?.(part)
+      if (part === 'headline' || part === 'sub') setTab('text')
+      else if (part === 'screenshot' || part === 'background') setTab('layout')
+    }
+    const toggleHidden = () => {
+      if (layer) patchLayer(layer.id, { hidden: !layer.hidden })
+      else onScreen({ hiddenParts: togglePart(screen.hiddenParts, part) })
+    }
+    const toggleLocked = () => {
+      if (layer) patchLayer(layer.id, { locked: !layer.locked })
+      else onScreen({ lockedParts: togglePart(screen.lockedParts, part) })
+    }
+    return (
+      <li
+        key={layer ? layer.id : part}
+        className={cn(
+          'flex items-center gap-1 rounded-lg border px-1.5 py-1',
+          active ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0]',
+        )}
+      >
+        <button
+          onClick={pick}
+          aria-pressed={active}
+          aria-label={`Select ${label}`}
+          className="flex min-w-0 flex-1 items-center gap-1.5 text-left"
+        >
+          <span className="shrink-0 text-[#64748b]">{icon}</span>
+          <span className="min-w-0 flex-1">
+            <span className="flex items-center gap-1">
+              <span className={cn('truncate text-[11px] font-medium text-[#0f172a]', hidden && 'line-through opacity-60')}>
+                {label}
+              </span>
+              {added ? (
+                <span className="shrink-0 rounded bg-[#eff6ff] px-1 text-[8.5px] font-semibold uppercase tracking-[0.04em] text-[#2563eb]">
+                  Added
+                </span>
+              ) : null}
+            </span>
+            <span className="mt-[1px] block truncate text-[9.5px] leading-[1.2] text-[#94a3b8]">{detail}</span>
+          </span>
+        </button>
+        <button
+          onClick={toggleHidden}
+          aria-pressed={hidden}
+          aria-label={`${hidden ? 'Show' : 'Hide'} ${label}`}
+          className={cn('rounded p-0.5 hover:bg-white', hidden ? 'text-[#2563eb]' : 'text-[#64748b]')}
+        >
+          {hidden ? <EyeOff size={12} aria-hidden /> : <Eye size={12} aria-hidden />}
+        </button>
+        <button
+          onClick={toggleLocked}
+          aria-pressed={locked}
+          aria-label={`${locked ? 'Unlock' : 'Lock'} ${label}`}
+          className={cn('rounded p-0.5 hover:bg-white', locked ? 'text-[#b45309]' : 'text-[#64748b]')}
+        >
+          {locked ? <Lock size={12} aria-hidden /> : <LockOpen size={12} aria-hidden />}
+        </button>
+      </li>
+    )
   }
 
   return (
@@ -217,7 +313,7 @@ export function Inspector({
         {!template && tab === 'layout' && (
           <>
             <Section title="Composition" hint={`screen ${Math.max(1, doc.screens.findIndex((s) => s.id === screen.id) + 1)}`}>
-              <div className="grid grid-cols-2 gap-1.5">
+              <div className="grid grid-cols-3 gap-1.5">
                 {LAYOUTS.map((l) => {
                   const selected = (screen.layoutId ?? doc.layoutId) === l.id
                   return (
@@ -226,17 +322,19 @@ export function Inspector({
                       onClick={() => onScreen({ layoutId: l.id })}
                       aria-pressed={selected}
                       className={cn(
-                        'rounded-lg border p-1.5 text-left transition-colors',
+                        'rounded-lg border p-1 text-left transition-colors',
                         selected ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0] hover:border-[#cbd5e1]',
                       )}
                     >
                       <span
-                        className="block h-[52px] overflow-hidden rounded-[5px]"
+                        className="block h-[40px] overflow-hidden rounded-[4px]"
                         style={{ background: gradientCss(palette, doc.gradient) }}
                       >
                         <LayoutSchematic id={l.id} ink={palette.ink} accent={palette.accent} tone={palette.tone} />
                       </span>
-                      <span className="mt-1 block text-[10.5px] font-semibold text-[#0f172a]">{l.name}</span>
+                      <span className="mt-0.5 block truncate text-[9.5px] font-semibold leading-[1.2] text-[#0f172a]">
+                        {l.name}
+                      </span>
                     </button>
                   )
                 })}
@@ -280,8 +378,8 @@ export function Inspector({
                   Use for every format
                 </button>
               ) : null}
-              <p className="mt-2 text-[10.5px] leading-[1.45] text-[#64748b]">
-                The frame follows the store format. Bare keeps only the rounded screen, for screenshots that already include a device.
+              <p className="mt-1.5 text-[10px] leading-[1.4] text-[#64748b]">
+                Follows the store format. Bare keeps only the rounded screen.
               </p>
             </Section>
 
@@ -346,7 +444,8 @@ export function Inspector({
                   </p>
                 </Section>
               ) : null}
-              <div className="mt-2.5 flex items-baseline justify-between">
+            <Section title="Behind the composition">
+              <div className="flex items-baseline justify-between">
                 <span className="text-[11.5px] text-[#475569]">Image behind the composition</span>
                 {screen.bgImageId ? (
                   <button
@@ -394,6 +493,7 @@ export function Inspector({
                   />
                 </div>
               ) : null}
+            </Section>
 
             <Section title="This screen">
               <label className="mb-1.5 flex h-8 w-full cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-[#e2e8f0] text-[11px] font-medium text-[#334155] hover:border-[#cbd5e1]">
@@ -528,28 +628,23 @@ export function Inspector({
 
             <Section title="Typeface">
               <div className="grid grid-cols-2 gap-1.5">
-                {['geist', 'inter', 'playfair', 'space'].map((id) => {
-                  const selected = doc.fontId === id
-                  const css =
-                    id === 'playfair'
-                      ? '"Playfair Display", Georgia, serif'
-                      : id === 'inter'
-                        ? '"Inter", system-ui, sans-serif'
-                        : id === 'space'
-                          ? '"Space Grotesk", system-ui, sans-serif'
-                          : '"Geist", system-ui, sans-serif'
+                {FONTS.map((f) => {
+                  const selected = doc.fontId === f.id
                   return (
                     <button
-                      key={id}
-                      onClick={() => onDoc({ fontId: id as Doc['fontId'] })}
+                      key={f.id}
+                      onClick={() => onDoc({ fontId: f.id })}
                       aria-pressed={selected}
+                      aria-label={`${f.name} typeface`}
                       className={cn(
-                        'flex h-9 items-center justify-center rounded-lg border text-[13px] transition-colors',
+                        'flex h-9 items-center gap-1.5 rounded-lg border px-2 transition-colors',
                         selected ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0] hover:border-[#cbd5e1]',
                       )}
-                      style={{ fontFamily: css }}
                     >
-                      Aa
+                      <span style={{ fontFamily: f.css, fontWeight: f.weight }} className="text-[14px] text-[#0f172a]">
+                        Aa
+                      </span>
+                      <span className="truncate text-[10.5px] font-medium text-[#475569]">{f.name}</span>
                     </button>
                   )
                 })}
@@ -560,7 +655,7 @@ export function Inspector({
 
         {tab === 'layers' && (
           <>
-            <Section title="Elements" hint={layers.length ? `${layers.length}` : 'none'}>
+            <Section title="Layers" hint={`${5 + layers.length} parts`}>
               <div className="flex gap-1.5">
                 <button
                   onClick={() => addLayer('text')}
@@ -577,58 +672,53 @@ export function Inspector({
                   Pill
                 </button>
               </div>
-              {layers.length === 0 ? (
-                <p className="mt-2 text-[10.5px] leading-[1.45] text-[#64748b]">
-                  Extra lines and pills that sit on top of the composition. Drag them on the canvas.
-                </p>
-              ) : (
-                <ul className="mt-2 space-y-1">
-                  {layers.map((l, i) => (
-                    <li
-                      key={l.id}
-                      className={cn(
-                        'flex items-center gap-1 rounded-lg border px-1.5 py-1',
-                        l.id === selectedLayerId ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0]',
-                      )}
-                    >
-                      <button
-                        onClick={() => onSelectLayer(l.id)}
-                        className="min-w-0 flex-1 truncate text-left text-[11px] text-[#0f172a]"
-                        aria-pressed={l.id === selectedLayerId}
-                      >
-                        <span className="text-[9.5px] uppercase tracking-wide text-[#64748b]">{l.type}</span>{' '}
-                        {l.text.replace(/\n/g, ' ').slice(0, 22) || 'Empty'}
-                      </button>
-                      <button
-                        onClick={() => moveLayer(l.id, 1)}
-                        disabled={i === layers.length - 1}
-                        aria-label="Bring forward"
-                        className="rounded p-0.5 text-[#64748b] hover:bg-white disabled:opacity-30"
-                      >
-                        <ArrowUp size={11} aria-hidden />
-                      </button>
-                      <button
-                        onClick={() => moveLayer(l.id, -1)}
-                        disabled={i === 0}
-                        aria-label="Send back"
-                        className="rounded p-0.5 text-[#64748b] hover:bg-white disabled:opacity-30"
-                      >
-                        <ArrowDown size={11} aria-hidden />
-                      </button>
-                      <button
-                        onClick={() => {
-                          setLayers(layers.filter((x) => x.id !== l.id))
-                          if (l.id === selectedLayerId) onSelectLayer(null)
-                        }}
-                        aria-label="Delete layer"
-                        className="rounded p-0.5 text-[#b91c1c] hover:bg-white"
-                      >
-                        <Trash2 size={11} aria-hidden />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              <ul className="mt-2 space-y-1">
+                {partRow({
+                  part: 'headline',
+                  label: 'Headline',
+                  detail: screen.headline.replace(/\n/g, ' ').slice(0, 24) || 'Empty',
+                  icon: <Type size={11} aria-hidden />,
+                })}
+                {partRow({
+                  part: 'sub',
+                  label: 'Supporting line',
+                  detail: screen.sub.replace(/\n/g, ' ').slice(0, 24) || 'Empty',
+                  icon: <Type size={11} aria-hidden />,
+                })}
+                {layers.length
+                  ? layers.map((l) =>
+                      partRow({
+                        part: 'layers',
+                        label: l.type === 'pill' ? 'Pill' : 'Text',
+                        detail: l.text.replace(/\n/g, ' ').slice(0, 22) || 'Empty',
+                        icon: <Square size={11} aria-hidden />,
+                        added: true,
+                        layer: l,
+                      }),
+                    )
+                  : partRow({
+                      part: 'layers',
+                      label: 'Pill and extra text',
+                      detail: 'none yet',
+                      icon: <Square size={11} aria-hidden />,
+                    })}
+                {partRow({
+                  part: 'screenshot',
+                  label: 'Screenshot',
+                  detail: 'inside the device',
+                  icon: <ImageIcon size={11} aria-hidden />,
+                })}
+                {partRow({
+                  part: 'background',
+                  label: 'Background',
+                  detail: 'theme and image',
+                  icon: <Square size={11} aria-hidden />,
+                })}
+              </ul>
+              <p className="mt-2 text-[10px] leading-[1.45] text-[#64748b]">
+                What this screen is made of, top to bottom. The eye hides a part; the lock keeps it from being picked on
+                the canvas. The two you add are marked.
+              </p>
             </Section>
 
             {selectedLayer ? (
@@ -680,6 +770,34 @@ export function Inspector({
                     />
                   </Section>
                 ) : null}
+                <Section title="Stacking">
+                  <div className="flex gap-1.5">
+                    <button
+                      onClick={() => moveLayer(selectedLayer.id, 1)}
+                      className="flex h-8 flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#e2e8f0] text-[11px] font-medium text-[#334155] hover:border-[#cbd5e1]"
+                    >
+                      <ArrowUp size={11} aria-hidden />
+                      Bring forward
+                    </button>
+                    <button
+                      onClick={() => moveLayer(selectedLayer.id, -1)}
+                      className="flex h-8 flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#e2e8f0] text-[11px] font-medium text-[#334155] hover:border-[#cbd5e1]"
+                    >
+                      <ArrowDown size={11} aria-hidden />
+                      Send back
+                    </button>
+                  </div>
+                  <button
+                    onClick={() => {
+                      setLayers(layers.filter((x) => x.id !== selectedLayer.id))
+                      onSelectLayer(null)
+                    }}
+                    className="mt-1.5 flex h-8 w-full items-center justify-center gap-1.5 rounded-lg text-[11px] font-medium text-[#b91c1c] hover:bg-[#fef2f2]"
+                  >
+                    <Trash2 size={12} aria-hidden />
+                    Delete this element
+                  </button>
+                </Section>
               </>
             ) : null}
           </>

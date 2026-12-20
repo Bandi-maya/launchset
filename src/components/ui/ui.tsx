@@ -230,7 +230,7 @@ export function Switch({
     >
       <span
         className={cn(
-          'absolute top-[2px] h-[18px] w-[18px] rounded-full bg-white shadow-sm transition-transform duration-200',
+          'absolute left-0 top-[2px] h-[18px] w-[18px] rounded-full bg-white shadow-sm transition-transform duration-200',
           checked ? 'translate-x-[18px]' : 'translate-x-[2px]',
         )}
       />

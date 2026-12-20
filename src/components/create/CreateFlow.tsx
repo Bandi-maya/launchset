@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, ShieldCheck } from 'lucide-react'
 import type { DeviceClass, Doc, FormatId, ImageMeta } from '../../types'
 import { useStore } from '../../state/store'
@@ -7,13 +7,17 @@ import { StepCreate, CREATE_TYPES, type CreateType } from './StepCreate'
 import { StepInputs } from './StepInputs'
 import { StepDetails } from './StepDetails'
 import { StepSetup } from './StepSetup'
+import { PreviewPane, ScreenPreview, SlotGrid, deckCount } from './WizardPreview'
 import { newDoc, screensFrom } from '../../lib/project'
 import { readIntent, type Intent } from '../../lib/intent'
 import { aggregatePlatform, detectDeviceClass, MAX_FILES, MIN_FILES } from '../../lib/image'
 import { applyHeadlines } from '../../lib/copy'
+import { headlineFor } from '../../data/copy'
 import { takeSeed } from '../../lib/seed'
 import { TEMPLATE_BY_ID, RHYTHM_LAYOUTS, paletteFromRoles, fontIdFor } from '../../data/templates'
 import { DESCRIPTORS } from '../../data/descriptors'
+import { FORMAT_BY_ID } from '../../data/formats'
+import { LAYOUT_BY_ID } from '../../data/layouts'
 
 const STEPS = ['Create', 'Inputs', 'Details', 'Setup'] as const
 
@@ -35,6 +39,7 @@ export function CreateFlow({
   const [images, setImages] = useState<ImageMeta[]>(seeded?.image ? [seeded.image] : [])
   const [deviceClass, setDeviceClass] = useState<DeviceClass | null>(null)
   const [draft, setDraft] = useState<Doc | null>(null)
+  const fileInput = useRef<HTMLInputElement>(null)
 
   const imageMap = useMemo(() => Object.fromEntries(images.map((i) => [i.id, i])), [images])
 
@@ -46,6 +51,26 @@ export function CreateFlow({
     if (intent.gradient !== undefined) next.gradient = intent.gradient
     return next
   }
+
+  /**
+   * What the preview pane draws. Before the draft exists it is built from the
+   * choices made so far, so the pane answers the step you are on rather than the
+   * one you have not reached. With no screenshots yet it shows the composition
+   * with a drawn mock screen, which is what the first render will look like.
+   */
+  const previewDoc = useMemo<Doc>(() => {
+    if (draft) return draft
+    const platform = aggregatePlatform(images)
+    const base = newDoc({ appName: '', prompt, platform, images })
+    const screens = images.length
+      ? screensFrom(images)
+      : [{ id: 'preview-first', imageId: '', headline: headlineFor(0), sub: '' }]
+    return { ...base, ...applyIntent({}), screens }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [draft, images, prompt, intent])
+
+  const previewFormat = FORMAT_BY_ID[previewDoc.formatId] ?? FORMAT_BY_ID['ios-69']
+  const previewScreen = previewDoc.screens[0] ?? null
 
   const buildDraft = (): Doc => {
     const platform = aggregatePlatform(images)
@@ -113,6 +138,14 @@ export function CreateFlow({
 
   const patchDraft = (patch: Partial<Doc>) => setDraft((d) => (d ? { ...d, ...patch } : d))
 
+  const moveImage = (from: number, to: number) => {
+    if (from === to || to < 0 || to >= images.length) return
+    const next = images.slice()
+    const [moved] = next.splice(from, 1)
+    next.splice(to, 0, moved)
+    setImages(next)
+  }
+
   const canContinue = () => {
     if (step === 0) return Boolean(type)
     if (step === 1) return images.length >= MIN_FILES && images.length <= MAX_FILES
@@ -163,6 +196,12 @@ export function CreateFlow({
     if (step === 2) return 'Writes a headline per screen from your app name, category and context'
     return 'Opens the editor with your set'
   }
+
+  const footerSummary = draft
+    ? `${draft.screens.length} screens · ${LAYOUT_BY_ID[draft.layoutId]?.name ?? 'Spotlight'} · ${
+        draft.appName || 'Untitled set'
+      }`
+    : ''
 
   return (
     <div className="flex min-h-dvh flex-col bg-[#f5f5f7]">
@@ -244,46 +283,98 @@ export function CreateFlow({
       </div>
 
       <main className="flex-1">
-        {step === 0 && (
-          <StepCreate
-              applied={seeded ? { id: seeded.templateId, name: TEMPLATE_BY_ID[seeded.templateId]?.name ?? seeded.templateId } : null}
-            prompt={prompt}
-            onPrompt={(value) => {
-              setPrompt(value)
-              setIntent(readIntent(value))
-              if (value.trim()) setIntent(readIntent(value))
-            }}
-            intent={intent}
-            onClearIntent={() => {
-              setIntent({ matched: [] })
-              setPrompt('')
-            }}
-            onSubmitPrompt={() => {
-              setIntent(readIntent(prompt))
-              setStep(1)
-            }}
-          />
-        )}
-        {step === 1 && (
-          <StepInputs
-            images={images}
-            onChange={setImages}
-            onError={(m) => toast(m, 'error')}
-            deviceClass={deviceClass ?? detectDeviceClass(images)}
-            onDeviceClass={setDeviceClass}
-          />
-        )}
-        {step === 2 && draft && (
-          <StepDetails draft={draft} onPatch={patchDraft} />
-        )}
-        {step === 3 && draft && (
-          <StepSetup
+        {step === 3 ? (
+          draft ? <StepSetup
             draft={draft}
             onFormat={(id: FormatId) => patchDraft({ formatId: id })}
             onGradient={(v) => patchDraft({ gradient: v })}
             onLocales={(locales) => patchDraft({ locales })}
             onPatch={patchDraft}
-          />
+          /> : null
+        ) : (
+          <div className="mx-auto flex w-full max-w-[1072px] flex-col gap-6 px-4 pt-2 sm:px-6 lg:flex-row lg:items-start">
+            <div className="min-w-0 lg:w-[560px] lg:flex-none">
+              {step === 0 && (
+                <StepCreate
+                  applied={seeded ? { id: seeded.templateId, name: TEMPLATE_BY_ID[seeded.templateId]?.name ?? seeded.templateId } : null}
+                  prompt={prompt}
+                  onPrompt={(value) => {
+                    setPrompt(value)
+                    setIntent(readIntent(value))
+                    if (value.trim()) setIntent(readIntent(value))
+                  }}
+                  intent={intent}
+                  onClearIntent={() => {
+                    setIntent({ matched: [] })
+                    setPrompt('')
+                  }}
+                  onSubmitPrompt={() => {
+                    setIntent(readIntent(prompt))
+                    setStep(1)
+                  }}
+                />
+              )}
+              {step === 1 && (
+                <StepInputs
+                  images={images}
+                  onChange={setImages}
+                  onError={(m) => toast(m, 'error')}
+                  deviceClass={deviceClass ?? detectDeviceClass(images)}
+                  onDeviceClass={setDeviceClass}
+                  inputRef={fileInput}
+                />
+              )}
+              {step === 2 && draft && <StepDetails draft={draft} onPatch={patchDraft} />}
+            </div>
+
+            <aside className="w-full pb-10 lg:sticky lg:top-[104px] lg:w-[440px] lg:flex-none">
+              {step === 0 && (
+                <PreviewPane label="Preview" caption={previewFormat.short}>
+                  <ScreenPreview
+                    doc={previewDoc}
+                    screen={previewScreen}
+                    format={previewFormat}
+                    image={undefined}
+                    index={0}
+                    total={1}
+                    width={268}
+                  />
+                  <p className="mt-3 text-center text-[10.5px] leading-[1.45] text-[#64748b]">
+                    The first screen of the set, in the theme and layout you choose. Your screenshots replace the mock.
+                  </p>
+                </PreviewPane>
+              )}
+              {step === 1 && (
+                <PreviewPane label="Your deck" caption={deckCount(images.length)}>
+                  <SlotGrid
+                    images={images}
+                    onPick={() => fileInput.current?.click()}
+                    onRemove={(id) => setImages(images.filter((i) => i.id !== id))}
+                    onMove={moveImage}
+                  />
+                  <p className="mt-3 text-[10.5px] leading-[1.45] text-[#64748b]">
+                    Slots fill in order and export in this order. Drag a screen to move it, or use the arrows on it.
+                  </p>
+                </PreviewPane>
+              )}
+              {step === 2 && draft && (
+                <PreviewPane label="Preview" caption={previewFormat.short}>
+                  <ScreenPreview
+                    doc={draft}
+                    screen={draft.screens[0] ?? null}
+                    format={FORMAT_BY_ID[draft.formatId] ?? previewFormat}
+                    image={draft.screens[0] ? imageMap[draft.screens[0].imageId] : undefined}
+                    index={0}
+                    total={draft.screens.length}
+                    width={268}
+                  />
+                  <p className="mt-3 text-center text-[10.5px] leading-[1.45] text-[#64748b]">
+                    The headline updates as you type the context below.
+                  </p>
+                </PreviewPane>
+              )}
+            </aside>
+          </div>
         )}
       </main>
 
@@ -293,7 +384,9 @@ export function CreateFlow({
             <ArrowLeft size={14} aria-hidden />
             Back
           </Button>
-          <p className="hidden flex-1 truncate text-[11.5px] text-[#64748b] sm:block">{hint()}</p>
+          <p className="hidden min-w-0 flex-1 truncate text-[11.5px] text-[#64748b] sm:block">
+            {step === 3 && footerSummary ? footerSummary : hint()}
+          </p>
           <Button variant="primary" onClick={next} disabled={!canContinue()} className="ml-auto sm:ml-0">
             {step === 3 ? 'Open editor' : step === 2 ? 'Generate screenshots' : 'Continue'}
             <ArrowRight size={14} aria-hidden />

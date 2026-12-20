@@ -71,6 +71,10 @@ export interface Layer {
   size: number
   color: 'ink' | 'soft' | 'accent'
   align: 'left' | 'center' | 'right'
+  /** Switched off with the eye in the Layers tab. */
+  hidden?: boolean
+  /** Kept from being picked or dragged on the canvas. */
+  locked?: boolean
 }
 
 export type ElementRole = 'headline' | 'caption' | 'device' | 'photo' | 'icon' | 'label' | 'shape'
@@ -112,11 +116,21 @@ export interface SlideElement {
   label?: string
 }
 
+/**
+ * A part of the screen itself, as the Layers tab lists it. The first five are the
+ * screen's own structure; layers the user adds are listed by their own id.
+ */
+export type ScreenPartId = 'headline' | 'sub' | 'screenshot' | 'background' | 'layers'
+
 export interface ScreenDoc {
   id: string
   imageId: string
   headline: string
   sub: string
+  /** Parts switched off with the eye in the Layers tab. The screen keeps its text. */
+  hiddenParts?: ScreenPartId[]
+  /** Parts that cannot be picked or dragged on the canvas until unlocked. */
+  lockedParts?: ScreenPartId[]
   layoutId?: LayoutId
   paletteId?: string
   layers?: Layer[]

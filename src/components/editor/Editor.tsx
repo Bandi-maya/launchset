@@ -22,11 +22,10 @@ import type { Doc, FormatId, ImageMeta, ScreenDoc } from '../../types'
 import { FORMATS, FORMAT_BY_ID, FORMAT_FAMILIES } from '../../data/formats'
 import { useStore } from '../../state/store'
 import { Button, IconButton, cn, useToast } from '../ui/ui'
-import { CanvasStage } from './CanvasStage'
+import { ArtboardRow } from './ArtboardRow'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { TEMPLATE_BY_ID } from '../../data/templates'
 import { materialiseTemplate } from '../../lib/materialise'
-import { MiniCanvas } from './MiniCanvas'
 import { ingestFile } from '../../lib/image'
 import { LAYOUTS } from '../../data/layouts'
 import { PALETTES } from '../../data/palettes'
@@ -71,7 +70,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
   const stageResolve = useRef<(() => void) | null>(null)
   const [sheet, setSheet] = useState<'screens' | 'design'>('design')
   const [selectedLayerId, setSelectedLayerId] = useState<string | null>(null)
-  const [setView, setSetView] = useState(false)
+  const [selectedPart, setSelectedPart] = useState<string | null>(null)
   const klass = format.kind === 'tablet' ? 'tablet' : format.kind === 'phone' ? 'phone' : 'desktop'
   const directions =
     doc.directions && doc.directions.length
@@ -287,37 +286,6 @@ export function Editor({ onExit }: { onExit: () => void }) {
   }, [template, doc?.id, store])
   const templateCopy = template ? { headlines: doc.screens.map((s) => s.headline || '') } : undefined
 
-  const rail = (variant: 'vertical' | 'strip') => (
-    <ScreenRail
-      doc={doc}
-      template={template}
-      format={format}
-      images={store.images as Record<string, ImageMeta>}
-      selection={selected}
-      onSelect={store.select}
-      onAdd={() => {
-        const unused = Object.values(store.images).filter((img) => !doc.screens.some((s) => s.imageId === img.id))
-        if (unused.length) {
-          store.addScreens(unused.slice(0, 1))
-          toast('Screen added from your uploads', 'success')
-        } else {
-          toast('Every uploaded screenshot is already in the set. Go back to add more.', 'default')
-        }
-      }}
-      onDuplicate={(i) => store.duplicateScreen(doc.screens[i].id)}
-      onRemove={(i) => {
-        if (doc.screens.length <= 1) {
-          toast('Cannot delete the last screen', 'error')
-          return
-        }
-        store.removeScreen(doc.screens[i].id)
-        toast('Screenshot deleted', 'success')
-      }}
-      onMove={store.moveScreen}
-      variant={variant}
-    />
-  )
-
   const inspector = (sheetMode: boolean) => (
     <Inspector
       doc={doc}
@@ -334,6 +302,8 @@ export function Editor({ onExit }: { onExit: () => void }) {
       onSelectLayer={setSelectedLayerId}
       template={template}
       onSelect={store.select}
+      selectedPart={selectedPart}
+      onSelectPart={setSelectedPart}
       onReplaceImage={async (file) => {
         try {
           const meta = await ingestFile(file)
@@ -555,18 +525,6 @@ export function Editor({ onExit }: { onExit: () => void }) {
           <span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[9px] text-[#64748b]">▾</span>
         </label>
 
-        <button
-          onClick={() => setSetView((v) => !v)}
-          aria-pressed={setView}
-          className={
-            'inline-flex h-8 items-center gap-1.5 rounded-lg border px-2.5 text-[11.5px] font-medium ' +
-            (setView ? 'border-[#2563eb] bg-[#eff6ff] text-[#1e3a8a]' : 'border-[#e2e8f0] bg-white text-[#334155] hover:border-[#cbd5e1]')
-          }
-        >
-          <LayoutGrid size={13} aria-hidden />
-          {setView ? 'One screen' : 'All screens'}
-        </button>
-
         <Button
           variant="primary"
           size="sm"
@@ -647,72 +605,54 @@ export function Editor({ onExit }: { onExit: () => void }) {
             </a>
           ))}
         </nav>
-        {wide && rail('vertical')}
         <div className="flex min-w-0 flex-1 flex-col">
-          {!wide && (
-            <div className="shrink-0 border-b border-[#e2e8f0] bg-[#fafbfc]">
-              {rail('strip')}
-            </div>
-          )}
-          {setView ? (
-            <div className="thin-scroll min-h-0 flex-1 overflow-auto bg-[#fafbfc] p-4">
-              <div className="flex items-start gap-4">
-                {doc.screens.map((s, i) => (
-                  <button
-                    key={s.id}
-                    onClick={() => {
-                      store.select(i)
-                      setSetView(false)
-                    }}
-                    className={
-                      'shrink-0 rounded-xl border p-1.5 text-left transition-colors ' +
-                      (i === selected ? 'border-[#2563eb] bg-[#eff6ff]' : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]')
-                    }
-                    aria-label={`Open screen ${i + 1}`}
-                  >
-                    <MiniCanvas
-                      doc={doc}
-                      screen={s}
-                      format={format}
-                      image={store.images[s.imageId]}
-                      bgImage={s.bgImageId ? store.images[s.bgImageId] : undefined}
-                      index={i}
-                      total={doc.screens.length}
-                      width={200}
-                      radius={8}
-                    />
-                    <span className="mt-1 flex items-center justify-between px-0.5">
-                      <span className="text-[10px] tabular-nums text-[#64748b]">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="max-w-[150px] truncate text-[10.5px] text-[#334155]">
-                        {s.headline.replace(/\n/g, ' ')}
-                      </span>
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          ) : (
-          <CanvasStage
+          <ArtboardRow
             doc={doc}
-            screen={screen}
             format={format}
-            image={store.images[screen.imageId]}
-            index={selected}
-            total={doc.screens.length}
-            onIndex={store.select}
+            images={store.images as Record<string, ImageMeta>}
+            selection={selected}
             canvasRef={canvasRef}
-            bgImage={screen.bgImageId ? store.images[screen.bgImageId] : undefined}
             selectedLayerId={selectedLayerId}
             onSelectLayer={setSelectedLayerId}
             onMoveLayer={(id, x, y) => {
               const layers = (screen.layers ?? []).map((l) => (l.id === id ? { ...l, x, y } : l))
               store.updateScreen(screen.id, { layers }, `move:${id}`)
             }}
+            selectedPart={selectedPart}
             template={template}
             copy={templateCopy}
-            images={store.images as Record<string, ImageMeta>}
+            actions={{
+              onSelect: store.select,
+              onMove: store.moveScreen,
+              onDuplicate: (i) => store.duplicateScreen(doc.screens[i].id),
+              onRemove: (i) => {
+                if (doc.screens.length <= 1) {
+                  toast('Cannot delete the last screen', 'error')
+                  return
+                }
+                store.removeScreen(doc.screens[i].id)
+                toast('Screenshot deleted', 'success')
+              },
+              onAdd: () => {
+                const unused = Object.values(store.images).filter((img) => !doc.screens.some((s) => s.imageId === img.id))
+                if (unused.length) {
+                  store.addScreens(unused.slice(0, 1))
+                  toast('Screen added from your uploads', 'success')
+                } else {
+                  toast('Every uploaded screenshot is already in the set. Go back to add more.', 'default')
+                }
+              },
+              onReplace: (i, file) => {
+                const target = doc.screens[i]
+                if (!target) return
+                void ingestFile(file).then((meta) => {
+                  store.addImages([meta])
+                  store.updateScreen(target.id, { imageId: meta.id })
+                  toast('Screenshot replaced', 'success')
+                }).catch(() => toast('Couldn’t read that image. Try again.', 'error'))
+              },
+            }}
           />
-          )}
         </div>
         {wide && inspector(false)}
       </div>
