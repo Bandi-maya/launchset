@@ -18,7 +18,7 @@ import {
   X,
   Undo2,
 } from 'lucide-react'
-import type { Doc, FormatId, ImageMeta, ScreenDoc } from '../../types'
+import type { Doc, Format, FormatId, ImageMeta, ScreenDoc } from '../../types'
 import { FORMATS, FORMAT_BY_ID, FORMAT_FAMILIES } from '../../data/formats'
 import { useStore } from '../../state/store'
 import { Button, IconButton, cn, useToast } from '../ui/ui'
@@ -32,8 +32,15 @@ import { PALETTES } from '../../data/palettes'
 import { ScreenRail } from './ScreenRail'
 import { Inspector } from './Inspector'
 import { ExportStage } from './ExportStage'
-import { ExportDialog, EMPTY_EXPORT, type ExportResult, type ExportState } from './ExportDialog'
-import { download, measurePng, rasterise, zipFiles } from '../../lib/export'
+import {
+  ExportDialog,
+  EMPTY_EXPORT,
+  STORE_FORMATS,
+  type ExportFailure,
+  type ExportResult,
+  type ExportState,
+} from './ExportDialog'
+import { download, rasterise, verifyPng, zipFiles } from '../../lib/export'
 import { slug } from '../../lib/project'
 
 function useWidth(): number {
@@ -141,34 +148,128 @@ export function Editor({ onExit }: { onExit: () => void }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [doc?.screens.length, store])
 
+  /**
+   * One file, rendered off-screen and then read back.
+   *
+   * `rasterise` hands back a file that is already flat 8-bit RGB; `verifyPng`
+   * re-opens those bytes and checks the dimensions, the colour type, the absence
+   * of alpha and of an embedded profile, that it decodes, and that it is not
+   * blank. Nothing reaches the user without both.
+   */
+  const renderOne = async (fmt: Format, index: number, headline: string | undefined, name: string) => {
+    const ready = new Promise<void>((resolve) => {
+      stageResolve.current = resolve
+    })
+    setStage({ formatId: fmt.id, index, headline })
+    await ready
+    const node = document.querySelector<HTMLElement>('#export-stage [data-screen-canvas]')
+    if (!node) throw new Error('the export stage did not render')
+    const blob = await rasterise(node, fmt.w, fmt.h)
+    const checked = await verifyPng(blob, { w: fmt.w, h: fmt.h, label: fmt.short })
+    return { name, blob, checked }
+  }
+
+  const runSet = async (formatIds: FormatId[], scope: 'all' | 'current') => {
+    if (!doc) return
+    const here = Math.min(store.selection, doc.screens.length - 1)
+    const indices = scope === 'current' ? [here] : doc.screens.map((_, i) => i)
+    const formats = formatIds.map((id) => FORMAT_BY_ID[id]).filter(Boolean)
+    const total = formats.length * indices.length
+    const results: ExportResult[] = []
+    const failures: ExportFailure[] = []
+    setExportState({ running: true, done: 0, total, label: 'Preparing the renderer…', results: [], failures: [], error: null })
+    try {
+      for (const fmt of formats) {
+        for (const index of indices) {
+          setExportState((s) => ({
+            ...s,
+            label: `Screen ${index + 1} of ${doc.screens.length} · ${fmt.short}`,
+          }))
+          const name = `${slug(doc.appName)}-${fmt.id.replace(/\./g, '-')}-${String(index + 1).padStart(2, '0')}.png`
+          try {
+            const out = await renderOne(fmt, index, undefined, name)
+            if (out.checked.ok) {
+              results.push({
+                name,
+                blob: out.blob,
+                w: out.checked.w,
+                h: out.checked.h,
+                bytes: out.checked.bytes,
+                color: out.checked.colorLabel,
+                formatLabel: fmt.short,
+                screen: index + 1,
+                checks: out.checked.checks,
+              })
+            } else {
+              failures.push({
+                name,
+                formatLabel: fmt.short,
+                screen: index + 1,
+                reason: out.checked.reason ?? 'failed the export check',
+                checks: out.checked.checks,
+              })
+            }
+          } catch (err) {
+            failures.push({
+              name,
+              formatLabel: fmt.short,
+              screen: index + 1,
+              reason: err instanceof Error ? err.message : String(err),
+              checks: [],
+            })
+          }
+          setExportState((s) => ({ ...s, done: s.done + 1, results: [...results], failures: [...failures] }))
+        }
+      }
+      setStage(null)
+      setExportState({ running: false, done: total, total, label: 'Done', results, failures, error: null })
+      if (failures.length) {
+        toast(`${results.length} exported, ${failures.length} failed the export check`, 'error')
+        return
+      }
+      const zip = await zipFiles(results.map((r) => ({ name: r.name, blob: r.blob })))
+      download(zip, `${slug(doc.appName)}-store-screenshots.zip`)
+      toast(`Exported ${results.length} file${results.length === 1 ? '' : 's'}, all checked`, 'success')
+    } catch (err) {
+      setStage(null)
+      setExportState({
+        running: false,
+        done: 0,
+        total,
+        label: '',
+        results,
+        failures,
+        error: 'Couldn’t export that set. Try again, and keep this tab in front while it renders.',
+      })
+      console.error(err)
+    }
+  }
+
   const runBundle = async () => {
     if (!doc) return
     const formats = FORMATS.filter((f) => f.platform === 'ios' || f.platform === 'android')
     const locales = doc.locales?.length ? [null, ...doc.locales] : [null]
     const total = formats.length * doc.screens.length * locales.length
     const results: ExportResult[] = []
-    setExportState({ running: true, done: 0, total, label: 'Preparing the bundle…', results: [], error: null })
+    setExportState({ running: true, done: 0, total, label: 'Preparing the bundle…', results: [], failures: [], error: null })
     try {
       for (const locale of locales) {
         for (const fmt of formats) {
           for (let index = 0; index < doc.screens.length; index += 1) {
             setExportState((s) => ({ ...s, label: `${locale?.label ?? 'Source'} · ${fmt.short} · screen ${index + 1}` }))
-            const ready = new Promise<void>((resolve) => {
-              stageResolve.current = resolve
-            })
-            setStage({ formatId: fmt.id, index, headline: locale?.headlines[index] })
-            await ready
-            const node = document.querySelector<HTMLElement>('#export-stage [data-screen-canvas]')
-            if (!node) throw new Error('stage missing')
-            const blob = await rasterise(node, fmt.w, fmt.h)
-            const size = await measurePng(blob)
+            const name = `${locale?.code ?? 'source'}/${fmt.platform}/${fmt.id}-${String(index + 1).padStart(2, '0')}.png`
+            const out = await renderOne(fmt, index, locale?.headlines[index], name)
+            if (!out.checked.ok) throw new Error(`${name} failed the export check: ${out.checked.reason}`)
             results.push({
-              name: `${locale?.code ?? 'source'}/${fmt.platform}/${fmt.id}-${String(index + 1).padStart(2, '0')}.png`,
-              blob,
-              w: size.w,
-              h: size.h,
+              name,
+              blob: out.blob,
+              w: out.checked.w,
+              h: out.checked.h,
+              bytes: out.checked.bytes,
+              color: out.checked.colorLabel,
               formatLabel: fmt.short,
               screen: index + 1,
+              checks: out.checked.checks,
             })
             setExportState((s) => ({ ...s, done: s.done + 1 }))
           }
@@ -177,8 +278,8 @@ export function Editor({ onExit }: { onExit: () => void }) {
       setStage(null)
       const zip = await zipFiles(results.map((r) => ({ name: r.name, blob: r.blob })))
       download(zip, `${slug(doc.appName)}-bundle.zip`)
-      setExportState({ running: false, done: total, total, label: 'Done', results, error: null })
-      toast(`Bundle exported: ${results.length} files`, 'success')
+      setExportState({ running: false, done: total, total, label: 'Done', results, failures: [], error: null })
+      toast(`Bundle exported: ${results.length} files, all checked`, 'success')
     } catch (err) {
       setStage(null)
       setExportState({
@@ -187,63 +288,11 @@ export function Editor({ onExit }: { onExit: () => void }) {
         total,
         label: '',
         results: [],
-        error: 'Couldn’t build the bundle. Try again, and keep this tab in front while it renders.',
-      })
-      console.error(err)
-    }
-  }
-
-  const runExport = async (formatIds: FormatId[], scope: 'all' | 'current') => {
-    if (!doc) return
-    const indices = scope === 'current' ? [store.selection] : doc.screens.map((_, i) => i)
-    const total = formatIds.length * indices.length
-    const results: ExportResult[] = []
-    setExportState({ running: true, done: 0, total, label: 'Preparing the renderer…', results: [], error: null })
-    try {
-      for (const fid of formatIds) {
-        // A saved project can name a format this build no longer has. Skipping it
-        // is right; reading .short off undefined would take the whole export down.
-        const fmt = FORMAT_BY_ID[fid]
-        if (!fmt) continue
-        for (const index of indices) {
-          setExportState((s) => ({
-            ...s,
-            label: `Rendering screen ${index + 1} of ${doc.screens.length} · ${fmt.short}`,
-          }))
-          const ready = new Promise<void>((resolve) => {
-            stageResolve.current = resolve
-          })
-          setStage({ formatId: fid, index })
-          await ready
-          const node = document.querySelector<HTMLElement>('#export-stage [data-screen-canvas]')
-          if (!node) throw new Error('stage missing')
-          const blob = await rasterise(node, fmt.w, fmt.h)
-          const size = await measurePng(blob)
-          results.push({
-            name: `${slug(doc.appName)}-${fid.replace(/\./g, '-')}-${String(index + 1).padStart(2, '0')}.png`,
-            blob,
-            w: size.w,
-            h: size.h,
-            formatLabel: fmt.short,
-            screen: index + 1,
-          })
-          setExportState((s) => ({ ...s, done: s.done + 1 }))
-        }
-      }
-      setStage(null)
-      const zip = await zipFiles(results.map((r) => ({ name: r.name, blob: r.blob })))
-      download(zip, `${slug(doc.appName)}-store-screenshots.zip`)
-      setExportState({ running: false, done: total, total, label: 'Done', results, error: null })
-      toast(`Exported ${results.length} file${results.length === 1 ? '' : 's'}`, 'success')
-    } catch (err) {
-      setStage(null)
-      setExportState({
-        running: false,
-        done: 0,
-        total,
-        label: '',
-        results: [],
-        error: 'Couldn’t export that set. Try again, and keep this tab in front while it renders.',
+        failures: [],
+        error:
+          err instanceof Error && /failed the export check/.test(err.message)
+            ? err.message
+            : 'Couldn’t build the bundle. Try again, and keep this tab in front while it renders.',
       })
       console.error(err)
     }
@@ -747,7 +796,8 @@ export function Editor({ onExit }: { onExit: () => void }) {
         onClose={() => setExportOpen(false)}
         doc={doc}
         state={exportState}
-        onStart={(formats, scope) => void runExport(formats, scope)}
+        onStart={(formats, scope) => void runSet(formats, scope)}
+        onStartAllStore={(scope) => void runSet(STORE_FORMATS.map((f) => f.id), scope)}
         onBundle={() => void runBundle()}
         onDownloadOne={(r) => download(r.blob, r.name)}
         onReset={() => setExportState(EMPTY_EXPORT)}

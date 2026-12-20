@@ -7,7 +7,7 @@ import { TemplateSlide } from '../templates/TemplateSlide'
 import { resolvePalette } from '../../data/palettes'
 import { layerBox } from '../canvas/Layers'
 import type { Template } from '../../data/templates'
-import { drawableDoc, drawableImage, drawableScreen, isLocked } from '../../lib/parts'
+import { drawableView, isLocked } from '../../lib/parts'
 import { IconButton, cn } from '../ui/ui'
 
 const GAP = 32
@@ -170,10 +170,11 @@ export function ArtboardRow({
 
   const artboard = (screen: ScreenDoc, i: number) => {
     const isActive = i === active
-    const screenDoc = drawableScreen(screen)
-    const docFor = drawableDoc(doc, screen)
-    const image = drawableImage(screen, images[screen.imageId])
-    const bgImage = screenDoc.bgImageId ? images[screenDoc.bgImageId] : undefined
+    const view = drawableView(doc, screen, images)
+    const screenDoc = view.screen
+    const docFor = view.doc
+    const image = view.image
+    const bgImage = view.bgImage
     const layers = screenDoc.layers ?? []
     const layersLocked = isLocked(screen, 'layers')
     return (

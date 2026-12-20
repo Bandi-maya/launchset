@@ -2,10 +2,13 @@ import { useEffect, useRef } from 'react'
 import type { Doc, FormatId, ImageMeta } from '../../types'
 import { FORMAT_BY_ID } from '../../data/formats'
 import { ScreenCanvas } from '../canvas/ScreenCanvas'
+import { drawableView } from '../../lib/parts'
 
 /**
  * Off-screen renderer. The same component that draws the canvas draws the export,
- * at the target format's exact pixel size.
+ * at the target format's exact pixel size, from the same view the canvas draws:
+ * `drawableView` removes the parts switched off in the Layers tab, so the file
+ * cannot contain a part the artboard is not showing.
  */
 export function ExportStage({
   doc,
@@ -50,7 +53,7 @@ export function ExportStage({
   if (!stage) return null
   const format = FORMAT_BY_ID[stage.formatId]
   const base = doc.screens[stage.index]
-  const screen = stage.headline ? { ...base, headline: stage.headline } : base
+  const view = drawableView(doc, base, images, stage.headline)
 
   return (
     <div
@@ -68,11 +71,11 @@ export function ExportStage({
       }}
     >
       <ScreenCanvas
-        doc={doc}
-        screen={screen}
+        doc={view.doc}
+        screen={view.screen}
         format={format}
-        image={images[screen.imageId]}
-        bgImage={screen.bgImageId ? images[screen.bgImageId] : undefined}
+        image={view.image}
+        bgImage={view.bgImage}
         index={stage.index}
         total={doc.screens.length}
       />
