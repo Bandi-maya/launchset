@@ -1,0 +1,84 @@
+{
+ "card": "stamp-shape-1",
+ "template": "stamp-shape",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Find your table",
+   "rawText": "Find your\ntable",
+   "box": {
+    "x": 489.71875,
+    "y": 172.078125,
+    "w": 784.078125,
+    "h": 765.75
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 176,
+   "lineHeight": 176,
+   "family": "\"Bodoni Moda\"",
+   "weight": "500",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 18,
+    "x1": 407,
+    "y1": 506,
+    "count": 37495,
+    "probeW": 864,
+    "probeH": 846,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 170.3,
+    "y": 937.8,
+    "w": 970.2,
+    "h": 2102.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 485.094,
+    "oy": 1051.12
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 18,
+    "overlap": {
+     "x": 489.7,
+     "y": 937.8,
+     "w": 650.8,
+     "h": 0
+    }
+   },
+   "box": {
+    "x": 489.71875,
+    "y": 172.078125,
+    "w": 784.078125,
+    "h": 765.75
+   }
+  }
+ ]
+}

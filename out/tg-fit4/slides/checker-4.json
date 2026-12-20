@@ -1,0 +1,147 @@
+{
+ "card": "checker-4",
+ "template": "checker",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "The dog, mid-run",
+   "rawText": "The dog, mid-run",
+   "box": {
+    "x": 63.359375,
+    "y": 114.71875,
+    "w": 1210.4375,
+    "h": 1491.359375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 162,
+   "lineHeight": 162,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "90%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": 20,
+    "x1": 1202,
+    "y1": 174,
+    "count": 59471,
+    "probeW": 1290,
+    "probeH": 1571,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 78.1,
+    "y": 286.8,
+    "w": 556.6,
+    "h": 1204.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 278.32,
+    "oy": 602.273
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 685.3,
+    "y": 286.8,
+    "w": 556.6,
+    "h": 1204.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 278.32,
+    "oy": 602.273
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 78.1,
+    "y": 1606.1,
+    "w": 556.6,
+    "h": 1204.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 278.32,
+    "oy": 602.273
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 685.3,
+    "y": 1606.1,
+    "w": 556.6,
+    "h": 1204.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 278.32,
+    "oy": 602.273
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 670425,
+    "overlap": {
+     "x": 78.1,
+     "y": 286.8,
+     "w": 556.6,
+     "h": 1204.5
+    }
+   },
+   "box": {
+    "x": 63.359375,
+    "y": 114.71875,
+    "w": 1210.4375,
+    "h": 1491.359375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 670425,
+    "overlap": {
+     "x": 685.3,
+     "y": 286.8,
+     "w": 556.6,
+     "h": 1204.5
+    }
+   },
+   "box": {
+    "x": 63.359375,
+    "y": 114.71875,
+    "w": 1210.4375,
+    "h": 1491.359375
+   }
+  }
+ ]
+}

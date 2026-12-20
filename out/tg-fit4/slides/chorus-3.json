@@ -1,0 +1,90 @@
+{
+ "card": "chorus-3",
+ "template": "chorus",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pick three, do three",
+   "rawText": "Pick three, do three",
+   "box": {
+    "x": 72.59375,
+    "y": 229.4375,
+    "w": 1174.796875,
+    "h": 607.4375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 152,
+   "lineHeight": 167.2,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 162,
+    "y0": 20,
+    "x1": 1004,
+    "y1": 318,
+    "count": 53001,
+    "probeW": 1255,
+    "probeH": 687,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 26,
+    "y": 860,
+    "w": 499,
+    "h": 1084
+   },
+   "rot": {
+    "angle": -5.999972975483472,
+    "ox": 249.492,
+    "oy": 542
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 396,
+    "y": 975.1,
+    "w": 522.7,
+    "h": 1134.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 261.359,
+    "oy": 567.148
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 792,
+    "y": 860,
+    "w": 499,
+    "h": 1084
+   },
+   "rot": {
+    "angle": 5.999972975483472,
+    "ox": 249.492,
+    "oy": 542
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

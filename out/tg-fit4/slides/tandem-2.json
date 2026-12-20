@@ -1,0 +1,76 @@
+{
+ "card": "tandem-2",
+ "template": "tandem",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your budget, before you spend",
+   "rawText": "Your budget, before you spend",
+   "box": {
+    "x": 72.59375,
+    "y": 258.109375,
+    "w": 1174.796875,
+    "h": 682.859375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 85,
+   "lineHeight": 83.2998,
+   "family": "Archivo",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(35, 35, 35)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 126,
+    "y0": 7,
+    "x1": 1048,
+    "y1": 169,
+    "count": 37123,
+    "probeW": 1255,
+    "probeH": 763,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 92,
+    "y": 975,
+    "w": 523,
+    "h": 1134
+   },
+   "rot": {
+    "angle": -8.999976735956185,
+    "ox": 261.492,
+    "oy": 566.992
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 686,
+    "y": 975,
+    "w": 523,
+    "h": 1134
+   },
+   "rot": {
+    "angle": 8.999976735956185,
+    "ox": 261.492,
+    "oy": 566.992
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

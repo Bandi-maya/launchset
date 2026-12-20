@@ -1,0 +1,62 @@
+{
+ "card": "table-2",
+ "template": "table",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Saving, quietly",
+   "rawText": "Saving, quietly",
+   "box": {
+    "x": 52.796875,
+    "y": 129.046875,
+    "w": 1221,
+    "h": 616.609375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 191,
+   "lineHeight": 191,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "99.25%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 20,
+    "x1": 1214,
+    "y1": 188,
+    "count": 89059,
+    "probeW": 1301,
+    "probeH": 697,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 183.5,
+    "y": 745.7,
+    "w": 926.6,
+    "h": 2007.6
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 463.312,
+    "oy": 1003.8
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

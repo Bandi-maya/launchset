@@ -1,0 +1,98 @@
+{
+ "card": "twin-1",
+ "template": "twin",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Less to think. More to do.",
+   "rawText": "Less to think.\nMore to do.",
+   "box": {
+    "x": 128.03125,
+    "y": 536.3125,
+    "w": 1145.75,
+    "h": 258.109375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 129,
+   "lineHeight": 129,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "98.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 6,
+    "y0": 16,
+    "x1": 791,
+    "y1": 241,
+    "count": 58366,
+    "probeW": 1226,
+    "probeH": 352,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 466.5,
+    "y": 794.4,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 467.8,
+    "y": 1798.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 9,
+    "overlap": {
+     "x": 466.5,
+     "y": 794.4,
+     "w": 397.6,
+     "h": 0
+    }
+   },
+   "box": {
+    "x": 128.03125,
+    "y": 536.3125,
+    "w": 1145.75,
+    "h": 258.109375
+   }
+  }
+ ]
+}

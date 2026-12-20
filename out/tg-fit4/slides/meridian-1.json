@@ -1,0 +1,60 @@
+{
+ "card": "meridian-1",
+ "template": "meridian",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Trusted by millions",
+   "rawText": "Trusted by millions",
+   "box": {
+    "x": 66,
+    "y": 172.078125,
+    "w": 1207.796875,
+    "h": 2595.53125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 250,
+   "lineHeight": 250,
+   "family": "Anybody",
+   "weight": "600",
+   "stretch": "56%",
+   "color": "rgb(246, 241, 230)",
+   "lines": 2,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1308x2696)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 396,
+    "y": 659.6,
+    "w": 435.6,
+    "h": 950.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 217.797,
+    "oy": 475.227
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1308x2696)"
+  }
+ ],
+ "fails": []
+}

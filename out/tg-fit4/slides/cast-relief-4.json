@@ -1,0 +1,60 @@
+{
+ "card": "cast-relief-4",
+ "template": "cast-relief",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One piece, no gaps",
+   "rawText": "One piece,\nno gaps",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 1188,
+    "h": 2595.53125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 237,
+   "lineHeight": 237,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "87.25%",
+   "color": "rgb(52, 51, 48)",
+   "lines": 2,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1284x2692)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 105.6,
+    "y": 430.2,
+    "w": 1205.2,
+    "h": 2609.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 602.578,
+    "oy": 1304.94
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1284x2692)"
+  }
+ ],
+ "fails": []
+}

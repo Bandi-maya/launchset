@@ -1,0 +1,62 @@
+{
+ "card": "drift-4",
+ "template": "drift",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pack for the afternoon",
+   "rawText": "Pack for the afternoon",
+   "box": {
+    "x": 72.59375,
+    "y": 286.796875,
+    "w": 1174.796875,
+    "h": 897.671875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 136,
+   "lineHeight": 136,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(27, 42, 56)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 278,
+    "y0": 16,
+    "x1": 907,
+    "y1": 250,
+    "count": 52519,
+    "probeW": 1255,
+    "probeH": 978,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 300,
+    "y": 1205,
+    "w": 720,
+    "h": 1563
+   },
+   "rot": {
+    "angle": -3.4999970339604025,
+    "ox": 360,
+    "oy": 781.492
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

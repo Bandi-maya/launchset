@@ -1,0 +1,60 @@
+{
+ "card": "press-sheet-2",
+ "template": "press-sheet",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "No alerts, no noise",
+   "rawText": "No alerts,\nno noise",
+   "box": {
+    "x": 96.359375,
+    "y": 312.609375,
+    "w": 1177.4375,
+    "h": 2455
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 271,
+   "lineHeight": 271,
+   "family": "\"Roboto Serif\"",
+   "weight": "700",
+   "stretch": "85.25%",
+   "color": "rgb(30, 30, 32)",
+   "lines": 3,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1287x2565)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 183.5,
+    "y": 952.2,
+    "w": 963.6,
+    "h": 2087.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 481.797,
+    "oy": 1043.95
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1287x2565)"
+  }
+ ],
+ "fails": []
+}

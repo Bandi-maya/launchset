@@ -1,0 +1,65 @@
+{
+ "card": "margin-spec-1",
+ "template": "margin-spec",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Set in scale",
+   "rawText": "Set in\nscale",
+   "box": {
+    "x": 85.796875,
+    "y": 143.390625,
+    "w": 1188,
+    "h": 975.109375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 447,
+   "lineHeight": 447,
+   "family": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+   "weight": "400",
+   "stretch": "100%",
+   "color": "rgb(186, 214, 244)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 19,
+    "y0": 57,
+    "x1": 1064,
+    "y1": 1282,
+    "count": 218705,
+    "probeW": 1368,
+    "probeH": 1588,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 306.89
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 282.5,
+    "y": 1118.5,
+    "w": 755,
+    "h": 1634.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 377.516,
+    "oy": 817.375
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

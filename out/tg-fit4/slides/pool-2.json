@@ -1,0 +1,76 @@
+{
+ "card": "pool-2",
+ "template": "pool",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Headphones on, world off",
+   "rawText": "Headphones on, world off",
+   "box": {
+    "x": 59.390625,
+    "y": 114.71875,
+    "w": 1214.390625,
+    "h": 229.4375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 90,
+   "lineHeight": 90,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "117.75%",
+   "color": "rgb(242, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 5,
+    "y0": 9,
+    "x1": 1212,
+    "y1": 94,
+    "count": 44141,
+    "probeW": 1294,
+    "probeH": 309,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 104.8,
+    "y": 344.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 104.8,
+    "y": 1864.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

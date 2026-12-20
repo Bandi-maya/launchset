@@ -1,0 +1,62 @@
+{
+ "card": "halo-2",
+ "template": "halo",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Three habits done before nine",
+   "rawText": "Three habits done before nine",
+   "box": {
+    "x": 99,
+    "y": 286.796875,
+    "w": 1174.796875,
+    "h": 967.9375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 88,
+   "lineHeight": 92.3997,
+   "family": "Saira",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 10,
+    "x1": 1171,
+    "y1": 77,
+    "count": 39851,
+    "probeW": 1255,
+    "probeH": 1048,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 312,
+    "y": 1262,
+    "w": 697,
+    "h": 1512
+   },
+   "rot": {
+    "angle": -1.199998481215479,
+    "ox": 348.492,
+    "oy": 756
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -929,11 +929,16 @@ export function DescriptorSlide({
             // The fit rule, per slide: the cap the copy can actually hold in this
             // block, measured off the rendered string. A slide the rule could not
             // measure keeps the record's own size.
-            const fitRow = (TYPE_FIT as Record<string, { px: number; w: number; x: number }>)[`${selfId}:${index + 1}`]
+            // The fit row is the headline's, not the slide's: applying its size to
+            // every slot drew each caption at the headline's size, which reads as a
+            // second headline.
+            const fitRow = slot.role === 'headline'
+              ? (TYPE_FIT as Record<string, { px: number; w: number; x: number }>)[`${selfId}:${index + 1}`]
+              : undefined
             const sizeFrac = fitRow ? fitRow.px / W : slot.size
             // The fitted size and the block that holds it are written together, so
             // neither can drift: the box is the width the size actually uses.
-            const fitBox = fitRow ? { x: fitRow.x, w: fitRow.w } : null
+            const fitBox = fitRow ? { x: fitRow.x, w: fitRow.w, h: (fitRow as { h?: number }).h } : null
             const requestedPx = slot.size * W
             const reportedSize = (ov?.size ?? sizeFrac) * W
             if (slot.role === 'headline') {
@@ -975,6 +980,7 @@ export function DescriptorSlide({
                   right: slot.anchor === 'right' ? slot.x * W : undefined,
                   top: (ov?.top ?? slot.y + (ov?.dy ?? 0)) * H,
                   width: (fitBox ? fitBox.w : (ov?.w ?? slot.w)) * W,
+                  ...(fitBox?.h ? { height: fitBox.h * H } : null),
                   textAlign: slot.align,
                   color: slotColor,
                   // The measured face wins. face-table.json assigns a family per

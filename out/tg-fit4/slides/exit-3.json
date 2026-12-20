@@ -1,0 +1,133 @@
+{
+ "card": "exit-3",
+ "template": "exit",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Every account, one clear picture",
+   "rawText": "Every account,\none clear picture",
+   "box": {
+    "x": 686.390625,
+    "y": 860.390625,
+    "w": 587.390625,
+    "h": 1907.21875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 78,
+   "lineHeight": 78,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "94%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 10,
+    "x1": 584,
+    "y1": 161,
+    "count": 27381,
+    "probeW": 667,
+    "probeH": 1987,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 12.4,
+    "y": 1061.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 461.2,
+    "y": 1061.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 910,
+    "y": 1061.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 148341,
+    "overlap": {
+     "x": 686.4,
+     "y": 1061.2,
+     "w": 172.4,
+     "h": 860.4
+    }
+   },
+   "box": {
+    "x": 686.390625,
+    "y": 860.390625,
+    "w": 587.390625,
+    "h": 1907.21875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 2,
+    "overlapPx2": 312997,
+    "overlap": {
+     "x": 910,
+     "y": 1061.2,
+     "w": 363.8,
+     "h": 860.4
+    }
+   },
+   "box": {
+    "x": 686.390625,
+    "y": 860.390625,
+    "w": 587.390625,
+    "h": 1907.21875
+   }
+  }
+ ]
+}

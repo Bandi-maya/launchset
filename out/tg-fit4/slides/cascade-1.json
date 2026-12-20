@@ -1,0 +1,90 @@
+{
+ "card": "cascade-1",
+ "template": "cascade",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your secrets stay yours.",
+   "rawText": "Your secrets\nstay yours.",
+   "box": {
+    "x": 79.1875,
+    "y": 286.796875,
+    "w": 731.671875,
+    "h": 573.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 101,
+   "lineHeight": 101,
+   "family": "\"JetBrains Mono\", ui-monospace, monospace",
+   "weight": "600",
+   "stretch": "88.75%",
+   "color": "rgb(241, 231, 216)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 11,
+    "x1": 722,
+    "y1": 207,
+    "count": 35091,
+    "probeW": 812,
+    "probeH": 654,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 45.3,
+    "y": 1130,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 428.1,
+    "y": 860.4,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 810.9,
+    "y": 504.8,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

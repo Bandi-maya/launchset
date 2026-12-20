@@ -1,0 +1,60 @@
+{
+ "card": "through-line-3",
+ "template": "through-line",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "No branches",
+   "rawText": "No branches",
+   "box": {
+    "x": 85.796875,
+    "y": 608.015625,
+    "w": 1188,
+    "h": 2159.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 242,
+   "lineHeight": 242,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "87.5%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1286x2258)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 95.7,
+    "y": 197.9,
+    "w": 1139.2,
+    "h": 2466.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 569.578,
+    "oy": 1233.23
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1286x2258)"
+  }
+ ],
+ "fails": []
+}

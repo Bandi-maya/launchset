@@ -1,0 +1,62 @@
+{
+ "card": "arc-plate-4",
+ "template": "arc-plate",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Eight years, no drama",
+   "rawText": "Eight years,\nno drama",
+   "box": {
+    "x": 266.625,
+    "y": 398.640625,
+    "w": 1007.15625,
+    "h": 444.53125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 152,
+   "lineHeight": 152,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "105.5%",
+   "color": "rgb(52, 52, 50)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 9,
+    "y0": 16,
+    "x1": 997,
+    "y1": 280,
+    "count": 101088,
+    "probeW": 1087,
+    "probeH": 525,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 208.5,
+    "y": 843.2,
+    "w": 881.8,
+    "h": 1910.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 440.875,
+    "oy": 955.039
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

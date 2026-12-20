@@ -1,0 +1,149 @@
+{
+ "card": "ledger-4",
+ "template": "ledger",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Split the month by category",
+   "rawText": "Split the month by category",
+   "box": {
+    "x": 99,
+    "y": 229.4375,
+    "w": 1174.796875,
+    "h": 2538.171875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 68,
+   "lineHeight": 87.0401,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(28, 31, 36)",
+   "lines": 2,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1255x2618)"
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Every expense, sorted.",
+   "rawText": "Every expense, sorted.",
+   "box": {
+    "x": 99,
+    "y": 2294.390625,
+    "w": 1056,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(28, 31, 36)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 17,
+    "x1": 598,
+    "y1": 68,
+    "count": 9324,
+    "probeW": 1136,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -66,
+    "y": 0,
+    "w": 660,
+    "h": 1432.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 330,
+    "oy": 716.094
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": -66,
+    "y": -344.2,
+    "w": 660,
+    "h": 1432.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 330,
+    "oy": 716.094
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1255x2618)"
+  }
+ ],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#0 / caption#1",
+   "index": 0,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 229.4,
+      "w": 1174.8,
+      "h": 2538.2
+     },
+     {
+      "x": 99,
+      "y": 2294.4,
+      "w": 1056,
+      "h": 74.8
+     }
+    ],
+    "overlapPx2": 79019,
+    "overlap": {
+     "x": 99,
+     "y": 2294.4,
+     "w": 1056,
+     "h": 74.8
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 229.4375,
+    "w": 1174.796875,
+    "h": 2538.171875
+   }
+  }
+ ]
+}

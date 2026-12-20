@@ -1,0 +1,137 @@
+{
+ "card": "signal-4",
+ "template": "signal",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Three minutes away",
+   "rawText": "Three minutes\naway",
+   "box": {
+    "x": 99,
+    "y": 573.59375,
+    "w": 1174.796875,
+    "h": 1032.46875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 261,
+   "lineHeight": 307.98,
+   "family": "\"Launchset Compressed\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(20, 22, 26)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 45,
+    "x1": 1134,
+    "y1": 582,
+    "count": 137225,
+    "probeW": 1281,
+    "probeH": 1138,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Deals that shout.",
+   "rawText": "Deals that shout.",
+   "box": {
+    "x": 99,
+    "y": 937.25,
+    "w": 660,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Launchset Compressed\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(20, 22, 26)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 13,
+    "x1": 199,
+    "y1": 62,
+    "count": 6032,
+    "probeW": 740,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 818.4,
+    "y": 1606.1,
+    "w": 396,
+    "h": 859.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198,
+    "oy": 429.656
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#0 / caption#1",
+   "index": 0,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 573.6,
+      "w": 1174.8,
+      "h": 1032.5
+     },
+     {
+      "x": 99,
+      "y": 937.3,
+      "w": 660,
+      "h": 74.8
+     }
+    ],
+    "overlapPx2": 49387,
+    "overlap": {
+     "x": 99,
+     "y": 937.3,
+     "w": 660,
+     "h": 74.8
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 573.59375,
+    "w": 1174.796875,
+    "h": 1032.46875
+   }
+  }
+ ]
+}

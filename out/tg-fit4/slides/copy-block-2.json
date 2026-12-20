@@ -1,0 +1,62 @@
+{
+ "card": "copy-block-2",
+ "template": "copy-block",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Six minutes a lesson",
+   "rawText": "Six minutes\na lesson",
+   "box": {
+    "x": 85.796875,
+    "y": 172.0625,
+    "w": 1188,
+    "h": 857.53125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 212,
+   "lineHeight": 212,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "88.25%",
+   "color": "rgb(34, 32, 30)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 5,
+    "y0": 22,
+    "x1": 1182,
+    "y1": 391,
+    "count": 157374,
+    "probeW": 1274,
+    "probeH": 944,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 440.2,
+    "y": 1029.6,
+    "w": 928,
+    "h": 2010.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 463.977,
+    "oy": 1005.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

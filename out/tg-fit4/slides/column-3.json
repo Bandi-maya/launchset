@@ -1,0 +1,96 @@
+{
+ "card": "column-3",
+ "template": "column",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Weekly reset, four lines",
+   "rawText": "Weekly reset,\nfour lines",
+   "box": {
+    "x": 765.984375,
+    "y": 860,
+    "w": 507.796875,
+    "h": 2109.125
+   },
+   "rot": {
+    "angle": -90,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 276,
+   "lineHeight": 253.92,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 4,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (971x2221)"
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Read more this year.",
+   "rawText": "Read more this year.",
+   "box": {
+    "x": 765.59375,
+    "y": 1136.265625,
+    "w": 422.390625,
+    "h": 149.65625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 15,
+    "x1": 410,
+    "y1": 145,
+    "count": 9732,
+    "probeW": 502,
+    "probeH": 230,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 26.4,
+    "y": 573.6,
+    "w": 569.2,
+    "h": 1235.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 284.586,
+    "oy": 617.562
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (971x2221)"
+  }
+ ],
+ "fails": []
+}

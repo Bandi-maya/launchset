@@ -1,0 +1,90 @@
+{
+ "card": "ledger-3",
+ "template": "ledger",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Where last month actually went",
+   "rawText": "Where last month actually went",
+   "box": {
+    "x": 99,
+    "y": 2064.953125,
+    "w": 1174.796875,
+    "h": 702.65625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 60,
+   "lineHeight": 76.8001,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(28, 31, 36)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 16,
+    "x1": 972,
+    "y1": 137,
+    "count": 15323,
+    "probeW": 1255,
+    "probeH": 783,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -52.8,
+    "y": -28.7,
+    "w": 871.2,
+    "h": 1890.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 435.594,
+    "oy": 945.242
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": -66,
+    "y": 0,
+    "w": 475.2,
+    "h": 1031.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 237.594,
+    "oy": 515.586
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": -66,
+    "y": -114.7,
+    "w": 475.2,
+    "h": 1031.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 237.594,
+    "oy": 515.586
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

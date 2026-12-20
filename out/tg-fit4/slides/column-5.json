@@ -1,0 +1,87 @@
+{
+ "card": "column-5",
+ "template": "column",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Every note, one place",
+   "rawText": "Every note,\none place",
+   "box": {
+    "x": -39.453125,
+    "y": 573.984375,
+    "w": 1174.796875,
+    "h": 1022.140625
+   },
+   "rot": {
+    "angle": -90,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 223,
+   "lineHeight": 205.16,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 82,
+    "y0": 24,
+    "x1": 1096,
+    "y1": 440,
+    "count": 110030,
+    "probeW": 1265,
+    "probeH": 1112,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 1147.2,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 85.7
+     },
+     {
+      "edge": "top",
+      "byPx": 647
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": -39.453125,
+    "y": 573.984375,
+    "w": 1174.796875,
+    "h": 1022.140625
+   }
+  }
+ ]
+}

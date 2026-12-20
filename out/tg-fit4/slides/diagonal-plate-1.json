@@ -1,0 +1,65 @@
+{
+ "card": "diagonal-plate-1",
+ "template": "diagonal-plate",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Split second",
+   "rawText": "Split\nsecond",
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 1199.875,
+    "h": 1021
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 271,
+   "lineHeight": 271,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "103.25%",
+   "color": "rgb(24, 24, 28)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": -3,
+    "x1": 1186,
+    "y1": 483,
+    "count": 230525,
+    "probeW": 1311,
+    "probeH": 1131,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "top": 3
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 585.4,
+    "y": 1193.1,
+    "w": 852.7,
+    "h": 1847
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 426.359,
+    "oy": 923.492
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,126 @@
+{
+ "card": "diamond-1",
+ "template": "diamond",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your week. Your way.",
+   "rawText": "Your week.\nYour way.",
+   "box": {
+    "x": 686.390625,
+    "y": 143.390625,
+    "w": 587.390625,
+    "h": 487.546875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 127,
+   "lineHeight": 127,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "85%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 12,
+    "x1": 579,
+    "y1": 260,
+    "count": 51231,
+    "probeW": 667,
+    "probeH": 568,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 848.2,
+    "y": -143.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 650.2,
+    "y": 631,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 1051.5,
+    "y": 1405.3,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 854.8,
+    "y": 2179.7,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 100371,
+    "overlap": {
+     "x": 848.2,
+     "y": 143.4,
+     "w": 291.6,
+     "h": 344.2
+    }
+   },
+   "box": {
+    "x": 686.390625,
+    "y": 143.390625,
+    "w": 587.390625,
+    "h": 487.546875
+   }
+  }
+ ]
+}

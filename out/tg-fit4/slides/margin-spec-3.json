@@ -1,0 +1,60 @@
+{
+ "card": "margin-spec-3",
+ "template": "margin-spec",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Six tasks, this week",
+   "rawText": "Six tasks,\nthis week",
+   "box": {
+    "x": 85.796875,
+    "y": 143.390625,
+    "w": 1188,
+    "h": 2624.21875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 268,
+   "lineHeight": 268,
+   "family": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+   "weight": "400",
+   "stretch": "100%",
+   "color": "rgb(186, 214, 244)",
+   "lines": 3,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1296x2732)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 282.5,
+    "y": 1118.5,
+    "w": 755,
+    "h": 1634.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 377.516,
+    "oy": 817.375
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1296x2732)"
+  }
+ ],
+ "fails": []
+}

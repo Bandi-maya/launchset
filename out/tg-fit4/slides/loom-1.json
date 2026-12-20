@@ -1,0 +1,60 @@
+{
+ "card": "loom-1",
+ "template": "loom",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Daily journal",
+   "rawText": "Daily journal",
+   "box": {
+    "x": 554.390625,
+    "y": 344.15625,
+    "w": 719.390625,
+    "h": 2423.453125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 122,
+   "lineHeight": 122,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(74, 46, 30)",
+   "lines": 2,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (799x2503)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 396,
+    "y": 200.8,
+    "w": 528,
+    "h": 1152.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 264,
+    "oy": 576.031
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (799x2503)"
+  }
+ ],
+ "fails": []
+}

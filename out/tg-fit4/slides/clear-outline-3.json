@@ -1,0 +1,62 @@
+{
+ "card": "clear-outline-3",
+ "template": "clear-outline",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One weight, no fill",
+   "rawText": "One weight,\nno fill",
+   "box": {
+    "x": 85.796875,
+    "y": 172.0625,
+    "w": 1188,
+    "h": 831.71875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 224,
+   "lineHeight": 224,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "81.25%",
+   "color": "rgb(238, 234, 222)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 8,
+    "y0": 24,
+    "x1": 1176,
+    "y1": 414,
+    "count": 151738,
+    "probeW": 1278,
+    "probeH": 922,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -86.5,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

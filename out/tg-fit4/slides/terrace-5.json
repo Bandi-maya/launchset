@@ -1,0 +1,62 @@
+{
+ "card": "terrace-5",
+ "template": "terrace",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pair it with dinner, not a guess",
+   "rawText": "Pair it with dinner, not a guess",
+   "box": {
+    "x": 72.59375,
+    "y": 573.59375,
+    "w": 1174.796875,
+    "h": 573.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 88,
+   "lineHeight": 100.32,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(247, 237, 223)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 121,
+    "y0": 16,
+    "x1": 1058,
+    "y1": 203,
+    "count": 26069,
+    "probeW": 1255,
+    "probeH": 654,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 1147.2,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,84 @@
+{
+ "card": "frame-1",
+ "template": "frame",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Every balance listed",
+   "rawText": "Every balance listed",
+   "box": {
+    "x": 132,
+    "y": 860.390625,
+    "w": 1141.796875,
+    "h": 1907.21875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 126,
+   "lineHeight": 126,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "97.25%",
+   "color": "rgb(107, 43, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": 16,
+    "x1": 797,
+    "y1": 235,
+    "count": 41783,
+    "probeW": 1222,
+    "probeH": 1987,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 316.8,
+    "y": 516.2,
+    "w": 607.2,
+    "h": 1324.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 303.594,
+    "oy": 662.359
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 595365,
+    "overlap": {
+     "x": 316.8,
+     "y": 860.4,
+     "w": 607.2,
+     "h": 980.5
+    }
+   },
+   "box": {
+    "x": 132,
+    "y": 860.390625,
+    "w": 1141.796875,
+    "h": 1907.21875
+   }
+  }
+ ]
+}

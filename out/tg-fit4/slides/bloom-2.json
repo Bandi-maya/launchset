@@ -1,0 +1,182 @@
+{
+ "card": "bloom-2",
+ "template": "bloom",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One pan, twenty minutes",
+   "rawText": "One pan, twenty minutes",
+   "box": {
+    "x": 99,
+    "y": 688.3125,
+    "w": 1174.796875,
+    "h": 2079.296875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 115,
+   "lineHeight": 124.2,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(244, 237, 223)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 20,
+    "x1": 1175,
+    "y1": 133,
+    "count": 40621,
+    "probeW": 1255,
+    "probeH": 2159,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Recipes worth keeping.",
+   "rawText": "Recipes worth keeping.",
+   "box": {
+    "x": 99,
+    "y": 1098.171875,
+    "w": 660,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(244, 237, 223)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": -3,
+    "y0": 13,
+    "x1": 542,
+    "y1": 71,
+    "count": 10030,
+    "probeW": 740,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 871.2,
+    "y": 1204.5,
+    "w": 448.8,
+    "h": 973.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 224.398,
+    "oy": 486.945
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 392089,
+    "overlap": {
+     "x": 871.2,
+     "y": 1204.5,
+     "w": 402.6,
+     "h": 973.9
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 688.3125,
+    "w": 1174.796875,
+    "h": 2079.296875
+   }
+  },
+  {
+   "assertion": "clipping",
+   "element": "caption",
+   "index": 1,
+   "numbers": {
+    "overflowPx": {
+     "left": 3
+    },
+    "edges": [
+     "left"
+    ],
+    "boxW": 660,
+    "boxH": 74.8,
+    "inkW": 545,
+    "inkH": 58,
+    "text": "Recipes worth keeping."
+   },
+   "box": {
+    "x": 99,
+    "y": 1098.171875,
+    "w": 660,
+    "h": 74.828125
+   }
+  },
+  {
+   "assertion": "duplication",
+   "element": "headline#0 / caption#1",
+   "index": 0,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 688.3,
+      "w": 1174.8,
+      "h": 2079.3
+     },
+     {
+      "x": 99,
+      "y": 1098.2,
+      "w": 660,
+      "h": 74.8
+     }
+    ],
+    "overlapPx2": 49387,
+    "overlap": {
+     "x": 99,
+     "y": 1098.2,
+     "w": 660,
+     "h": 74.8
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 688.3125,
+    "w": 1174.796875,
+    "h": 2079.296875
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "card": "cut-field-3",
+ "template": "cut-field",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pay it once",
+   "rawText": "Pay it once",
+   "box": {
+    "x": 96.359375,
+    "y": 172.078125,
+    "w": 1177.4375,
+    "h": 2595.53125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 215,
+   "lineHeight": 215,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "94.25%",
+   "color": "rgb(240, 232, 214)",
+   "lines": 1,
+   "visible": true,
+   "ink": null,
+   "measured": false,
+   "unresolved": "block too large to isolate (1263x2682)"
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 436.3,
+    "y": 757.1,
+    "w": 1053.4,
+    "h": 2282.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 526.68,
+    "oy": 1141.46
+   }
+  }
+ ],
+ "unresolved": [
+  {
+   "element": "headline",
+   "index": 0,
+   "reason": "block too large to isolate (1263x2682)"
+  }
+ ],
+ "fails": []
+}

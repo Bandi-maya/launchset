@@ -1,0 +1,104 @@
+{
+ "card": "spill-5",
+ "template": "spill",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your squad is already on",
+   "rawText": "Your squad is already on",
+   "box": {
+    "x": 310.1875,
+    "y": 129.046875,
+    "w": 963.59375,
+    "h": 917.75
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 93,
+   "lineHeight": 93,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "91%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 12,
+    "x1": 846,
+    "y1": 174,
+    "count": 28324,
+    "probeW": 1044,
+    "probeH": 998,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 65.2,
+    "y": 1046.8,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 333.2,
+    "y": 1058.3,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 602.4,
+    "y": 1081.2,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 870.4,
+    "y": 1132.9,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,143 @@
+{
+ "card": "patch-4",
+ "template": "patch",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Four point eight",
+   "rawText": "Four point eight",
+   "box": {
+    "x": 221.09375,
+    "y": 229.4375,
+    "w": 877.796875,
+    "h": 458.875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 234,
+   "lineHeight": 252.721,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(246, 241, 226)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 6,
+    "y0": 36,
+    "x1": 885,
+    "y1": 262,
+    "count": 109082,
+    "probeW": 972,
+    "probeH": 553,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 79.2,
+    "y": 688.3,
+    "w": 464.6,
+    "h": 1008.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 232.312,
+    "oy": 504.133
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 739.2,
+    "y": 688.3,
+    "w": 464.6,
+    "h": 1008.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 232.312,
+    "oy": 504.133
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 7.2
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 877.8,
+    "boxH": 458.9,
+    "inkW": 879,
+    "inkH": 226,
+    "text": "Four point eight"
+   },
+   "box": {
+    "x": 221.09375,
+    "y": 229.4375,
+    "w": 877.796875,
+    "h": 458.875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 4,
+    "overlap": {
+     "x": 221.1,
+     "y": 688.3,
+     "w": 322.7,
+     "h": 0
+    }
+   },
+   "box": {
+    "x": 221.09375,
+    "y": 229.4375,
+    "w": 877.796875,
+    "h": 458.875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 4,
+    "overlap": {
+     "x": 739.2,
+     "y": 688.3,
+     "w": 359.7,
+     "h": 0
+    }
+   },
+   "box": {
+    "x": 221.09375,
+    "y": 229.4375,
+    "w": 877.796875,
+    "h": 458.875
+   }
+  }
+ ]
+}
