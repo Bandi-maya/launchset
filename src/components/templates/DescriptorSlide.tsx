@@ -213,7 +213,7 @@ const ALIGN: Record<PlacementId, 'left' | 'center' | 'right'> = { A: 'left', B: 
  * 390x844 layout and scales; a box that crops uses the library's cropPosition so
  * the header and hero stay in frame instead of being cut by a centred crop.
  */
-function SampleScreen({ id, w, h, crop }: { id: string; w: number; h: number; crop?: boolean }) {
+function SampleScreen({ id, w, h, crop, cropRect }: { id: string; w: number; h: number; crop?: boolean; cropRect?: { x: number; y: number; w: number; h: number } | null }) {
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = ref.current
@@ -226,18 +226,28 @@ function SampleScreen({ id, w, h, crop }: { id: string; w: number; h: number; cr
     const byWidth = w
     void (h * ASPECT)
     // Mount at the box's own width, which is the record's number unmodified.
-    const mountW = byWidth
+    // A cropRect is a window of the screenshot, in fractions of it. Mount the
+    // screen large enough that the window is exactly the box, then slide the
+    // window into place: the box shows that part of the screenshot and nothing
+    // else. No crop rect means mount at the box's width, as before.
+    const mountW = cropRect && cropRect.w > 0 ? w / cropRect.w : byWidth
     const rendered = mountScreen(el, id, mountW)
     const inner = el.firstElementChild as HTMLElement | null
     if (inner) {
       inner.style.width = `${mountW}px`
-      inner.style.marginLeft = `${-(mountW - w) / 2}px`
-      if (crop && rendered > h) {
-        const pct = parseFloat(cropPosition(id, { width: mountW, height: h }).split(' ')[1] || '0') / 100
-        inner.style.marginTop = `${-(rendered - h) * pct}px`
+      if (cropRect && cropRect.w > 0) {
+        const fullH = mountW * (844 / 390)
+        inner.style.marginLeft = `${-cropRect.x * mountW}px`
+        inner.style.marginTop = `${-cropRect.y * fullH}px`
+      } else {
+        inner.style.marginLeft = `${-(mountW - w) / 2}px`
+        if (crop && rendered > h) {
+          const pct = parseFloat(cropPosition(id, { width: mountW, height: h }).split(' ')[1] || '0') / 100
+          inner.style.marginTop = `${-(rendered - h) * pct}px`
+        }
       }
     }
-  }, [id, w, h, crop])
+  }, [id, w, h, crop, cropRect])
   return <div ref={ref} style={{ position: 'absolute', inset: 0, overflow: 'hidden' }} />
 }
 
@@ -504,10 +514,13 @@ export function DescriptorSlide({
           }}
         />
       ) : null}
-      {allBodies.map((b, i) => (
+      {allBodies.map((b, i) => {
+        const bb = b as { x: number; y: number; w: number; h: number | null; rotate: number; frame?: boolean; crop?: { x: number; y: number; w: number; h: number } | null }
+        const frameless = bb.frame === false || d.framed === false
+        return (
         <div
           key={i}
-          data-device="true"
+          data-device={frameless ? 'false' : 'true'}
           style={{
             position: 'absolute',
             left: b.x * W,
@@ -515,11 +528,11 @@ export function DescriptorSlide({
             width: b.w * W,
             height: b.h ? b.h * H : b.w * W * 2.17,
             transform: b.rotate ? `rotate(${b.rotate}deg)` : undefined,
-            borderRadius: d.framed === false ? 0 : W * 0.05,
+            borderRadius: frameless ? 0 : W * 0.05,
             overflow: 'hidden',
-            border: d.framed === false ? undefined : `${Math.max(2, W * 0.008)}px solid ${d.roles.frame}`,
+            border: frameless ? undefined : `${Math.max(2, W * 0.008)}px solid ${d.roles.frame}`,
             boxShadow:
-              d.framed === false
+              frameless
                 ? 'none'
                 : d.surface.kind === 'cloth' || d.surface.kind === 'photo'
                   ? `0 ${W * 0.05}px ${W * 0.12}px rgba(0,0,0,0.42), 0 ${W * 0.012}px ${W * 0.03}px rgba(0,0,0,0.3)`
@@ -536,10 +549,12 @@ export function DescriptorSlide({
               w={b.w * W}
               h={b.h ? b.h * H : b.w * W * 2.17}
               crop={d.framed === false}
+              cropRect={bb.crop ?? null}
             />
           ) : null}
         </div>
-      ))}
+        )
+      })}
       {g?.shapes?.map((sh, i) => (
         <div
           key={`sh${i}`}
