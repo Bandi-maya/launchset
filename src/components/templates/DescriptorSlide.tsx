@@ -915,9 +915,10 @@ export function DescriptorSlide({
         {text}
       </div>
       ) : (
-        <div data-placement-refused="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', color: d.roles.type, fontFamily: 'ui-monospace, monospace', fontSize: W * 0.03, zIndex: 9 }}>
-          placement {placement} refused: no clear box
-        </div>
+        // A refusal is a fact about the record, not something a customer should
+        // ever read off a screenshot: it stays on the DOM as an attribute and in
+        // the console, and the card draws nothing where the type would have gone.
+        <div data-placement-refused="true" data-refused-reason={`placement ${placement} refused: no clear box`} style={{ display: 'none' }} />
       )}
     </div>
   )

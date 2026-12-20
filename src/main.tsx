@@ -11,6 +11,7 @@ import { ExtractPage } from './dev/ExtractPage'
 import { BudgetPage } from './dev/BudgetPage'
 import { KitPage } from './dev/KitPage'
 import { AllPage } from './dev/AllPage'
+import { OnePage } from './dev/OnePage'
 import { BoxesPage } from './dev/BoxesPage'
 import { StoreProvider } from './state/store'
 import { ToastProvider } from './components/ui/ui'
@@ -27,6 +28,8 @@ createRoot(document.getElementById('root')!).render(
           <SimilarPage />
         ) : window.location.hash === '#/__all' ? (
           <AllPage />
+        ) : window.location.hash.startsWith('#/__one') ? (
+          <OnePage />
         ) : window.location.hash === '#/__kit' ? (
           <KitPage />
         ) : window.location.hash === '#/__budget' ? (
