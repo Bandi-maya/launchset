@@ -32,7 +32,6 @@ export const GROUND_PHOTO: Record<string, string> = {
   '77': '77',
   '82': '82',
   '88': '88',
-  '92': '92',
 }
 
 /** A CSS filter plus an optional overlay, per template. */
@@ -50,12 +49,12 @@ export const GROUND_GRADE: Record<string, { filter?: string; overlay?: string; n
   '77': { filter: 'grayscale(1) sepia(0.34) contrast(1.18) brightness(1.06)', note: 'monochrome sepia panel, treeline contrast raised, sky lifted' },
   '82': { filter: 'saturate(0.28) hue-rotate(196deg) brightness(1.03) contrast(1.12)', note: 'cooled to grey, warm cast dropped, fold edges raised' },
   '88': { filter: 'saturate(0.42) brightness(1.09)', note: 'beige lifted to cream and desaturated' },
-  '92': { filter: 'saturate(0.24) brightness(1.14)', note: 'brown desaturated to cream, weave kept' },
   '45': { note: 'kept as is' },
 }
 
 /** Left painted on purpose, with the reason. */
 export const GROUND_REVERTED: Record<string, string> = {
+  '92': 'coarse basket weave reads as visual noise at card scale, and the reference is a fabric with a label on it',
   '35': 'pale sheet with a printed grid the reference does not have, and too light to carry black type',
   '72': 'random scatter of mixed dots with no fade, reads as noise',
   '79': 'blurred multicolour pile rather than three offset sheets',

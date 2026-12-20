@@ -32510,10 +32510,8 @@
    }
   ],
   "surface": {
-   "kind": "ground",
-   "from": "#D0C8B8",
-   "photo": "92.jpg",
-   "gradeFilter": "saturate(0.24) brightness(1.14)"
+   "kind": "flat",
+   "from": "#D0C8B8"
   },
   "roles": {
    "base": "#D0C8B8",
