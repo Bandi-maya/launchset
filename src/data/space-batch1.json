@@ -1,0 +1,902 @@
+{
+ "atlas": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.002,
+    "y": 0.0,
+    "w": 1.004,
+    "h": 1.0,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "SAVE",
+    "x": 0.06,
+    "y": 0.06,
+    "w": 0.88,
+    "h": 0.2,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.894,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Archivo",
+  "sizePx": 1180.0800000000002,
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 4,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A1",
+  "name": "Atlas",
+  "cropRects": []
+ },
+ "edge": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.222,
+    "y": 0.0,
+    "w": 1.004,
+    "h": 1.0,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Real\nPeople.\nBrighter\nDays.",
+    "x": 0.06,
+    "y": 0.06,
+    "w": 0.88,
+    "h": 0.2,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.11717,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Saira",
+  "sizePx": 154.66,
+  "lineBudget": {
+   "maxLines": 5,
+   "charsPerLine": 8,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A1",
+  "name": "Half Off",
+  "cropRects": []
+ },
+ "blowup": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.077,
+    "y": 0.0,
+    "w": 1.004,
+    "h": 1.0,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "HIGHER\nTOGETHER",
+    "x": 0.06,
+    "y": 0.06,
+    "w": 0.88,
+    "h": 0.2,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.18433,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Instrument Sans",
+  "sizePx": 243.32,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 8,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A1",
+  "name": "Blowup",
+  "cropRects": []
+ },
+ "halo": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0683,
+    "y": 0.09,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A calmer, brighter you.",
+    "x": 0.06,
+    "y": 0.13,
+    "w": 0.88,
+    "h": 0.112,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.0705,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Archivo",
+  "sizePx": 93.06,
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 23,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Halo",
+  "cropRects": []
+ },
+ "monolith": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0883,
+    "y": 0.05,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "SOUND\nON",
+    "x": 0.03,
+    "y": 0.38,
+    "w": 0.94,
+    "h": 0.15,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.1855,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "League Gothic",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "League Gothic",
+  "sizePx": 244.86,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 5,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Monolith",
+  "cropRects": []
+ },
+ "frame": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0683,
+    "y": 0.04,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A Quieter\nWay of Seeing",
+    "x": 0.1,
+    "y": 0.3,
+    "w": 0.55,
+    "h": 0.175,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.079,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Anybody",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Anybody",
+  "sizePx": 104.28,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Frame",
+  "cropRects": []
+ },
+ "meridian": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.1517,
+    "y": 0.12,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "4.9\nTRUSTED BY MILLIONS",
+    "x": 0.05,
+    "y": 0.06,
+    "w": 0.45,
+    "h": 0.3,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.30833,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "League Gothic",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "League Gothic",
+  "sizePx": 407.00000000000006,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 19,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Meridian",
+  "cropRects": []
+ },
+ "signal": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0683,
+    "y": 0.07,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "GOOD FOOD FASTER",
+    "x": 0.02,
+    "y": 0.58,
+    "w": 0.96,
+    "h": 0.15,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.26517,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Launchset Compressed",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Launchset Compressed",
+  "sizePx": 350.02000000000004,
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 16,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Signal",
+  "cropRects": []
+ },
+ "patch": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.0117,
+    "y": 0.12,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "GOOD THINGS AHEAD",
+    "x": 0.03,
+    "y": 0.1,
+    "w": 0.3,
+    "h": 0.25,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.068,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "League Gothic",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "League Gothic",
+  "sizePx": 89.76,
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 17,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Patch",
+  "cropRects": []
+ },
+ "frost": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0403,
+    "y": 0.245,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Your money\nin focus",
+    "x": 0.145,
+    "y": 0.073,
+    "w": 0.71,
+    "h": 0.196,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.14533,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Instrument Sans",
+  "sizePx": 191.84000000000003,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 10,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Frost",
+  "cropRects": []
+ },
+ "hang": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0283,
+    "y": 0.175,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Small steps.\nA brighter you.",
+    "x": 0.09,
+    "y": 0.045,
+    "w": 0.63,
+    "h": 0.194,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.15017,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Saira",
+  "sizePx": 198.22,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 15,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Hung",
+  "cropRects": []
+ },
+ "through-line": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0723,
+    "y": 0.069,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "MOVE\nIN\nMONEY",
+    "x": 0.065,
+    "y": 0.212,
+    "w": 0.87,
+    "h": 0.3,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.11667,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Archivo",
+  "sizePx": 154.0,
+  "lineBudget": {
+   "maxLines": 3,
+   "charsPerLine": 5,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Through Line",
+  "cropRects": []
+ },
+ "margin-spec": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0683,
+    "y": 0.211,
+    "w": 0.8634,
+    "h": 0.86,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "API\nSHEET\nNO 04\nTYPE IS\nSET IN\nTHE\nMARGIN\nSCALE\n1:1",
+    "x": 0.065,
+    "y": 0.05,
+    "w": 0.215,
+    "h": 0.3,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.03455,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Martian Mono",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Martian Mono",
+  "sizePx": 45.6,
+  "lineBudget": {
+   "maxLines": 11,
+   "charsPerLine": 7,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Margin Spec",
+  "cropRects": []
+ },
+ "paper-rings": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.1767,
+    "y": 0.151,
+    "w": 0.6626,
+    "h": 0.66,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "KEEP THE BEAT\nNO SKIPS",
+    "x": 0.226,
+    "y": 0.157,
+    "w": 0.564,
+    "h": 0.3,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.36174,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Oswald",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Oswald",
+  "sizePx": 477.5,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A3",
+  "name": "Paper Rings",
+  "cropRects": []
+ },
+ "quarry": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.002,
+    "y": 0.0,
+    "w": 1.004,
+    "h": 1.0,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "01\nTRACK EVERY DAY",
+    "x": 0.05,
+    "y": 0.06,
+    "w": 0.55,
+    "h": 0.3,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.45583,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Anybody",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Anybody",
+  "sizePx": 601.7,
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 15,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A6",
+  "name": "Quarry",
+  "cropRects": [
+   {
+    "x": 0.2,
+    "y": 0.34,
+    "w": 0.6,
+    "h": 0.66
+   }
+  ]
+ },
+ "mosaic": {
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0666,
+    "y": 0.0,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.3996,
+    "y": 0.0,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.7326,
+    "y": 0.0,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.0666,
+    "y": 0.2,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.3996,
+    "y": 0.2,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.7326,
+    "y": 0.2,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.0666,
+    "y": 0.4,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.3996,
+    "y": 0.4,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.7326,
+    "y": 0.4,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.0666,
+    "y": 0.6,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.3996,
+    "y": 0.6,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.7326,
+    "y": 0.6,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.0666,
+    "y": 0.8,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.3996,
+    "y": 0.8,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   },
+   {
+    "x": 0.7326,
+    "y": 0.8,
+    "w": 0.2008,
+    "h": 0.2,
+    "rotate": 0
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "PHOTOS FOR A BRIGHTER TOMORROW",
+    "x": 0.1,
+    "y": 0.06,
+    "w": 0.8,
+    "h": 0.05,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.03705,
+    "weight": 700,
+    "lineHeight": 1.0,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "decoration": null,
+    "ruleBox": null
+   }
+  ],
+  "face": "Instrument Sans",
+  "sizePx": 48.9,
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 30,
+   "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+  },
+  "archetype": "A6",
+  "name": "Mosaic",
+  "cropRects": [
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.3,
+    "y": 0.0,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.6,
+    "y": 0.0,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.0,
+    "y": 0.18,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.3,
+    "y": 0.18,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.6,
+    "y": 0.18,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.0,
+    "y": 0.36,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.3,
+    "y": 0.36,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.6,
+    "y": 0.36,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.0,
+    "y": 0.54,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.3,
+    "y": 0.54,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.6,
+    "y": 0.54,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.0,
+    "y": 0.72,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.3,
+    "y": 0.72,
+    "w": 0.3,
+    "h": 0.18
+   },
+   {
+    "x": 0.6,
+    "y": 0.72,
+    "w": 0.3,
+    "h": 0.18
+   }
+  ]
+ }
+}

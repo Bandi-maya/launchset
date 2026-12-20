@@ -1,5 +1,6 @@
 import type { Descriptor } from '../components/templates/DescriptorSlide'
 import GENERATED from './descriptors.generated.json'
+import SPACE_BATCH1 from './space-batch1.json'
 import bloomCloth from '../assets/photos/bloom-cloth-crop.webp'
 import posterPhoto from '../assets/photos/poster.jpg'
 import veilPhoto from '../assets/photos/veil.jpg'
@@ -24,6 +25,30 @@ const ASSETS: Record<string, string> = {
 }
 
 export const DESCRIPTORS: Record<string, Descriptor> = GENERATED as unknown as Record<string, Descriptor>
+
+/**
+ * Re-authored geometry in the card's own space (9:19.5). A record that arrives
+ * here replaces its cover geometry wholesale: the boxes are the record's, not a
+ * correction of the old ones, and the old measured device list is cleared so
+ * nothing from the 3:4 space can leak back in.
+ */
+for (const [id, rec] of Object.entries(SPACE_BATCH1 as Record<string, {
+  space: string
+  bodies: Array<{ x: number; y: number; w: number; h: number; rotate: number }>
+  texts: unknown[]
+  face: string
+  sizePx: number
+}>)) {
+  const d = DESCRIPTORS[id] as unknown as Record<string, unknown> | undefined
+  if (!d) continue
+  d.space = rec.space
+  const cover = (d.cover ?? {}) as Record<string, unknown>
+  d.cover = { ...cover, devices: [] }
+  const geometry = (d.geometry ?? []) as Array<Record<string, unknown>>
+  const first = geometry[0] ?? {}
+  geometry[0] = { ...first, bodies: rec.bodies, texts: rec.texts }
+  d.geometry = geometry
+}
 
 for (const [id, d] of Object.entries(DESCRIPTORS)) {
   ;(d as unknown as { id: string }).id = id
