@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "1.0",
+ "batch": "1-atlas",
+ "what": "card 1 Atlas re-authored: the tall narrow column restored, the wide shallow band withdrawn",
+ "amendments": [
+  {
+   "id": 1,
+   "name": "Atlas",
+   "field": "typeBlock",
+   "from": {
+    "x": 0.06,
+    "y": 0.06,
+    "w": 0.88,
+    "h": 0.2
+   },
+   "to": {
+    "x": -0.345,
+    "y": 0.01,
+    "w": 0.52,
+    "h": 0.92
+   },
+   "why": "the 3:4 source block is a tall column at x -0.02 w 0.32 h 0.92; the 9:19.5 record had a wide shallow band, which is a different composition and is what put the word on the phone's status bar and through TOTAL BALANCE"
+  },
+  {
+   "id": 1,
+   "name": "Atlas",
+   "field": "cap.px1320x2868",
+   "from": 199.0,
+   "to": 739.2,
+   "why": "199 fitted the band that was wrong. The column carries the measured 739.2 and overflows the left edge, which is the composition"
+  }
+ ],
+ "templates_list": [
+  {
+   "id": 1,
+   "name": "Atlas",
+   "archetype": "A1",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.76,
+     "cy": 0.53,
+     "heightFrac": 0.95
+    },
+    "typeBlock": {
+     "x": -0.02,
+     "y": 0.01,
+     "w": 0.32,
+     "h": 0.92
+    },
+    "capPx": 336,
+    "lineBreaks": [
+     "SAVE"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.5,
+     "heightFrac": 1.0,
+     "widthFrac": 1.0,
+     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+    },
+    "typeBlock": {
+     "x": -0.345,
+     "y": 0.01,
+     "w": 0.52,
+     "h": 0.92,
+     "note": "the reference's tall narrow column carried through the crop window: height fractions cross straight over because the crop keeps the full height, and x and w divide by 0.6154 after subtracting the window's left edge at 0.1923. The block stays negative on x so the word still runs off the left edge"
+    },
+    "typeNote": "type overlaid in the top safe area, scrim or knockout to keep contrast",
+    "cap": {
+     "px1320x2868": 739.2,
+     "px600x800": 336.0,
+     "source": "eye-read against the reference when the 1 to 26 descriptors were written: 336 in the 600x800 space, 739.2 in the 1320 space. The 199 in the previous issue was a fit to a wide shallow band that was the wrong composition"
+    },
+    "face": {
+     "family": "League Gothic",
+     "capEm": 0.735,
+     "sizePx": 1005.7,
+     "note": "existing: the face table already lands Atlas on League Gothic; condensed heavy caps suit the cropped SAVE",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "requiredRatio": 3.0,
+     "measuredRatioNone": 1.0,
+     "ratioWithTreatment": 19.94,
+     "why": "A1, so the device is the card and the type lands on the screenshot. The reference's ink is #080808 and the screen band under the type is near-black, so as inked the type is invisible at 1.0:1; reversed out in white it measures 19.94:1"
+    },
+    "chromeCheck": {
+     "blockTop": 0.01,
+     "statusBar": "about 0.03 to 0.06 of the card on the screenshot",
+     "finding": "the column's top lands at 0.01, so the word crosses the screenshot's status bar at the left edge. That is where the reference puts it and the cut is the composition, so the knockout is what carries it. If the design wants the word clear of the chrome instead, the block moves to y 0.07 and loses the top cut, which is a different card"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 4,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  }
+ ]
+}

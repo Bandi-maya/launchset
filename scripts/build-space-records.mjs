@@ -14,7 +14,7 @@ const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.jso
 const KEYS = Object.keys(generated)
 const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
 
-const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json', 'content/atlas-reauthored.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
 
 const records = {}
 const declared = {}
