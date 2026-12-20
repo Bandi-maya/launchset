@@ -11,6 +11,7 @@ import { HEADLINE_BOXES } from '../../data/headline-boxes'
 import { DESCRIPTORS } from '../../data/descriptors'
 import SPACE_DECLARED from '../../data/space-declared.json'
 import TYPE_FIT from '../../data/type-fit.json'
+import CAPTION_PUSH from '../../data/type-caption-push.json'
 import FACE_TABLE from '../../data/face-table.json'
 import { HighlightedText } from '../canvas/HighlightedText'
 import type { Highlight } from '../../types'
@@ -978,7 +979,9 @@ export function DescriptorSlide({
                   position: 'absolute',
                   left: slot.anchor === 'right' && !ov ? undefined : (fitBox ? fitBox.x : (ov?.x ?? slot.x)) * W,
                   right: slot.anchor === 'right' ? slot.x * W : undefined,
-                  top: (ov?.top ?? slot.y + (ov?.dy ?? 0)) * H,
+                  top: ((slot.role === 'caption'
+                    ? ((CAPTION_PUSH as Record<string, number>)[`${selfId}:${index + 1}`] ?? (ov?.top ?? slot.y + (ov?.dy ?? 0)))
+                    : (ov?.top ?? slot.y + (ov?.dy ?? 0)))) * H,
                   width: (fitBox ? fitBox.w : (ov?.w ?? slot.w)) * W,
                   ...(fitBox?.h ? { height: fitBox.h * H } : null),
                   textAlign: slot.align,
