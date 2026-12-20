@@ -76,6 +76,14 @@ Dev pages are wired in `src/main.tsx` by hash: `#/__check`, `#/__diff`, `#/__sim
 2. **The type box field.** Measure the type block's box off all twenty-six references and place type in its box and devices in theirs. Mark any reference whose type is too thin or low-contrast to bound reliably, and use the card minus the device region for that one rather than inventing a number.
 3. **Re-render and re-run `check:fit`.** If the type box clears seven of the nine, the placement model is sound and the rest is data. If it clears two, the model is wrong at a deeper level and that is worth knowing before any more templates are converted.
 
+## Checks that were voided, and why
+
+`#/__all`, the board that draws all hundred cards, is 288,800 px tall. Chrome refuses to screenshot an element that far off-screen, so a render pass over it silently produced images for the first rows only: the pass reported "100 rendered" with 46 files on disk, because the loop counted iterations rather than files. Every verdict passed on the missing cards was passed without an image.
+
+**Voided on that basis:** the batch 1 sixteen-card verdicts ("9 of 16 do not ship"), the "4 ship, 3 ship with a note, 9 do not" verdict, and any record change that came out of them. Re-take them on a complete render pass; where a fix addressed a problem that turns out not to exist, revert it rather than leaving it in because it is harmless.
+
+**Fixed:** `npm run check:renders` compares the record count with the files on disk, requires every file to exist and to be larger than a trivial size, and exits non-zero when either fails. A render pass is not complete until that passes. The card-by-card render route (`#/__one?id=<slug>&s=<n>`) exists because a single card at the origin is the only thing a browser will screenshot reliably.
+
 ## Vendored files with local changes
 
 `src/lib/sample-screens.js` is vendored and is **not** to be edited casually, with one exception that is already in place:

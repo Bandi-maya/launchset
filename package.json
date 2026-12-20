@@ -28,6 +28,7 @@
     "deploy:build": "node scripts/build-deploy.mjs",
     "check:phone": "node phone.mjs",
     "gen:descriptors": "node scripts/gen-descriptors.mjs",
-    "verify:descriptors": "node scripts/verify-descriptors.mjs"
+    "verify:descriptors": "node scripts/verify-descriptors.mjs",
+    "check:renders": "node scripts/check-render-count.mjs /downloads/out/all100"
   }
 }
