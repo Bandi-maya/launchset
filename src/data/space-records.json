@@ -92,8 +92,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 91.7,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.06,
+     "y": 0.272,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": "#FFFFFF"
    }
   ],
@@ -627,8 +634,15 @@
     "italic": false,
     "family": "Saira",
     "stretch": 64.4,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.2,
+     "y": 0.1316,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -1101,8 +1115,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 94.2,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.1501,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -1219,8 +1240,15 @@
     "italic": false,
     "family": "Archivo",
     "stretch": 94.3,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.12,
+     "y": 0.1592,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -3371,8 +3399,15 @@
     "italic": false,
     "family": "Instrument Serif",
     "stretch": 100,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.27,
+     "y": 0.127,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -3809,8 +3844,15 @@
     "italic": false,
     "family": "Saira",
     "stretch": 117.8,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.1409,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -4073,8 +4115,15 @@
     "italic": false,
     "family": "Instrument Sans",
     "stretch": 98.6,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.12,
+     "y": 0.0902,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -4733,8 +4782,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 95.9,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.09,
+     "y": 0.104,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -4809,8 +4865,15 @@
     "italic": false,
     "family": "Archivo",
     "stretch": 72.2,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.23,
+     "y": 0.5643,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -4894,8 +4957,15 @@
     "italic": false,
     "family": "Saira",
     "stretch": 85.2,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.09,
+     "y": 0.104,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": "#FFFFFF"
    }
   ],
@@ -4979,8 +5049,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 81.9,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.16,
+     "y": 0.1777,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5067,8 +5144,15 @@
     "italic": false,
     "family": "Instrument Sans",
     "stretch": 90.1,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.09,
+     "y": 0.0948,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5246,8 +5330,15 @@
     "italic": false,
     "family": "Instrument Sans",
     "stretch": 99.2,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.23,
+     "y": 0.1454,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5331,8 +5422,15 @@
     "italic": false,
     "family": "Instrument Sans",
     "stretch": 91,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.44,
+     "y": 0.1224,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5425,8 +5523,15 @@
     "italic": false,
     "family": "Saira",
     "stretch": 89.1,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.3479,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5519,8 +5624,15 @@
     "italic": false,
     "family": "Anybody",
     "stretch": 53.2,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.23,
+     "y": 0.1178,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5613,8 +5725,15 @@
     "italic": false,
     "family": "Instrument Sans",
     "stretch": 91.7,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.15,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -5707,8 +5826,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 90.8,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.19,
+     "y": 0.1684,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -6016,8 +6142,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 81.4,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.1869,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -6258,8 +6391,15 @@
     "italic": false,
     "family": "Bricolage Grotesque",
     "stretch": 92.4,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.12,
+     "y": 0.081,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -6316,8 +6456,15 @@
     "italic": true,
     "family": "Instrument Serif",
     "stretch": 100,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.08,
+     "y": 0.1823,
+     "w": 0.1,
+     "h": 0.0025,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],
@@ -6481,8 +6628,15 @@
     "italic": false,
     "family": "Anybody",
     "stretch": 71.7,
-    "decoration": null,
-    "ruleBox": null,
+    "decoration": "rule",
+    "ruleBox": {
+     "x": 0.1,
+     "y": 0.1409,
+     "w": 0.1,
+     "h": 0.012,
+     "rotate": 0,
+     "anchor": "left"
+    },
     "color": null
    }
   ],

@@ -982,15 +982,15 @@ export function DescriptorSlide({
             if (!showAllSlots && si !== firstHeadline && body.trim() === text.trim()) return null
             return (
             <div key={si}>
-              {slot.decoration === 'rule' && slot.ruleBox && !ov?.rule ? (
+              {(slot.decoration === 'rule' && slot.ruleBox) || ov?.rule ? (
                 <div
                   style={{
                     position: 'absolute',
-                    left: slot.ruleBox.x * W,
-                    top: slot.ruleBox.y * H,
-                    width: slot.ruleBox.w * W,
-                    height: Math.max(1, (slot.ruleBox.h ?? 0.004) * H),
-                    background: d.roles.type,
+                    left: (ov?.ruleBox?.x ?? slot.ruleBox?.x ?? 0) * W,
+                    top: (ov?.ruleBox?.y ?? slot.ruleBox?.y ?? 0) * H,
+                    width: (ov?.ruleBox?.w ?? slot.ruleBox?.w ?? 0.1) * W,
+                    height: Math.max(1, ((ov?.ruleBox?.h ?? slot.ruleBox?.h) ?? 0.004) * H),
+                    background: d.roles.accent,
                     opacity: 0.85,
                     zIndex: 5,
                   }}
