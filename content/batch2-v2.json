@@ -37,11 +37,11 @@
    "card9x19p5": {
     "device": {
      "cx": 0.5,
-     "topEdgeScreen": 0.49,
-     "topEdgeFrame": 0.48,
-     "heightFrac": 0.57,
-     "widthFrac": 0.572,
-     "note": "the device height is the smaller of 1.63 times the reference and 1.06 minus the type block's bottom plus a 0.03 gap, so the block is clear of the device and the bottom still runs past the card edge"
+     "topEdgeScreen": 0.62,
+     "topEdgeFrame": 0.61,
+     "heightFrac": 0.3426,
+     "widthFrac": 0.343,
+     "note": "width is the reference's own width fraction (0.343) - a body is a proportion of the card, so it converts by the width ratio and is not multiplied. Height follows from the device aspect (0.343 * 1320 * 2.17 / 2868 = 0.3426). y converts by the height ratio, so the reference's 0.62 stays 0.62: the disc ends at 0.509 and the phone starts at 0.62, which is the air the reference shows."
     },
     "typeBlock": {
      "x": 0.22,
