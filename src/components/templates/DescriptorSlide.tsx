@@ -953,7 +953,16 @@ export function DescriptorSlide({
                   width: (ov?.w ?? slot.w) * W,
                   textAlign: slot.align,
                   color: slotColor,
-                  fontFamily: treatment ? (treatment.face.includes('serif') ? '"Playfair Display", Georgia, serif' : treatment.face.includes('mono') ? '"JetBrains Mono", ui-monospace, monospace' : slot.family) : slot.family,
+                  // The measured face wins. face-table.json assigns a family per
+                  // template and it was never reaching the page, so the set drew
+                  // in whatever family the geometry happened to carry.
+                  fontFamily: treatment
+                    ? treatment.face.includes('serif')
+                      ? '"Playfair Display", Georgia, serif'
+                      : treatment.face.includes('mono')
+                        ? '"JetBrains Mono", ui-monospace, monospace'
+                        : (faceRow?.family ?? slot.family)
+                    : (faceRow?.family ?? slot.family),
                   textTransform: treatment ? (treatment.case === 'UPPER' ? 'uppercase' : treatment.case === 'lower' ? 'lowercase' : 'none') : slot.transform,
                   fontStyle: treatment && treatment.face.includes('italic') ? 'italic' : slot.italic ? 'italic' : 'normal',
                   fontWeight: treatment
