@@ -23,6 +23,10 @@ const photoFor = (n) => {
 
 const kit = JSON.parse(readFileSync('src/data/kit-geometry.json', 'utf8'))
 const generated = JSON.parse(readFileSync('src/data/generated-records.json', 'utf8'))
+// The measured space record is the reference's geometry; where it has a device, the
+// descriptor takes that geometry by index. Extra devices on either side are kept and
+// reported, never deleted.
+const spaceRecords = JSON.parse(readFileSync('src/data/space-records.json', 'utf8'))
 
 /**
  * Templates 27-100: the kit geometry carries five slides of text and device
@@ -104,9 +108,30 @@ for (const [id, cover] of Object.entries(measured)) {
 
 const missing = Object.keys(records).filter((id) => !geometry[id] && !records[id].geometry)
 const noCover = Object.keys(records).filter((id) => !covers[id])
+mergeSpaceBodies(out)
 writeFileSync('src/data/descriptors.generated.json', JSON.stringify(out, null, 1))
 console.log(`descriptors generated: ${Object.keys(out).length}`)
 console.log(`no geometry: ${missing.length ? missing.join(', ') : 'none'}`)
 console.log(`no measured cover: ${noCover.length ? noCover.join(', ') : 'none'}`)
 console.log(`provisional (kit geometry, cover not measured): ${Object.keys(provisional).length - Object.keys(measured).length}`)
 console.log(`measured covers loaded: ${Object.keys(measured).length}`)
+
+
+function mergeSpaceBodies(out) {
+  let took = 0, kept = 0
+  for (const [slug, d] of Object.entries(out)) {
+    const rec = spaceRecords[slug]
+    if (!rec || !Array.isArray(rec.bodies) || !d.geometry) continue
+    for (const slide of d.geometry) {
+      if (!Array.isArray(slide.bodies)) continue
+      rec.bodies.forEach((b, i) => {
+        if (i < slide.bodies.length) {
+          slide.bodies[i] = { x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate ?? 0 }
+          took++
+        }
+      })
+      kept += Math.max(0, slide.bodies.length - rec.bodies.length)
+    }
+  }
+  console.log(`space record merged into descriptors: ${took} bodies taken, ${kept} descriptor-only bodies kept`)
+}
