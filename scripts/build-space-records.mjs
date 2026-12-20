@@ -14,7 +14,7 @@ const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.jso
 const KEYS = Object.keys(generated)
 const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
 
-const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json', 'content/atlas-reauthored.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json', 'content/atlas-reauthored.json', 'content/paper-rings-reauthored.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
 
 const records = {}
 const declared = {}
@@ -100,6 +100,15 @@ for (const batch of batches) {
           ? { color: treatment.colour, y: tb.y, h: tb.h }
           : null,
       capPx: cap ?? null,
+      // Arc text: one parametric ellipse and its arcs. The renderer places each
+      // character at its own point and angle; nothing here is approximate.
+      arcs: c.ring?.arcs ?? null,
+      ring: c.ring ? { cx: c.ring.centre[0], cy: c.ring.centre[1], rx: c.ring.rx, ry: c.ring.ry } : null,
+      arcSize: c.ring ? (size ? size / W : 0.05) : null,
+      arcFamily: assigned ? row.family : null,
+      arcWeight: assigned ? row.weight : null,
+      arcStretch: assigned ? row.wdth : null,
+      zOrder: typeof c.zOrder === 'string' ? c.zOrder : (c.zOrder?.direction ?? c.zOrder?.value ?? null),
       faceSource: assigned ? 'face table' : 'none',
       lineBudget: t.lineBudget9x19p5 ?? null,
     }

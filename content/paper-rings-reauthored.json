@@ -1,0 +1,131 @@
+{
+ "schemaVersion": "1.0",
+ "batch": "1-paper-rings",
+ "what": "card 86 Paper Rings re-authored: the ring expressed in card space, the block made to bound it, the cap carried across",
+ "amendments": [
+  {
+   "id": 86,
+   "field": "cap",
+   "from": null,
+   "to": 57.2,
+   "why": "the face table measured 26 on the 600x800 reference; the record carried null so the card fell back to the renderer's 0.05, 66px on a 1320 card, which reads as a caption"
+  },
+  {
+   "id": 86,
+   "field": "typeBlock",
+   "from": {
+    "x": 0.226,
+    "y": 0.157,
+    "w": 0.564,
+    "h": 0.3
+   },
+   "to": {
+    "x": 0.0983,
+    "y": 0.1787,
+    "w": 0.8034,
+    "h": 0.6026,
+    "note": "the block bounds the ring, not a patch of the screen: the ring's centre plus and minus each radius"
+   },
+   "why": "the old block bounded a patch of the phone's screen; the new one bounds the ring"
+  }
+ ],
+ "templates_list": [
+  {
+   "id": 86,
+   "name": "Paper Rings",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.508,
+     "cy": 0.481,
+     "heightFrac": 0.405
+    },
+    "typeBlock": {
+     "x": 0.226,
+     "y": 0.157,
+     "w": 0.564,
+     "h": 0.635
+    },
+    "capPx": 157,
+    "lineBreaks": [
+     "KEEP THE BEAT",
+     "NO SKIPS"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.508,
+     "cy": 0.481,
+     "heightFrac": 0.66,
+     "widthFrac": 0.662,
+     "note": "height grew from 0.405 to 0.66 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.0983,
+     "y": 0.1787,
+     "w": 0.8034,
+     "h": 0.6026,
+     "note": "the block bounds the ring, not a patch of the screen: the ring's centre plus and minus each radius"
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": 57.2,
+     "px600x800": 26.0,
+     "source": "the face table's measurement of this card: cap 26 on the 600x800 reference, letters at radius 241 around (300,384) across 84.1 degrees, with the bottom arc at 52.3 degrees checking it independently. 57.2 in the 1320 space"
+    },
+    "face": {
+     "family": "Oswald",
+     "capEm": 0.81,
+     "sizePx": 477.5,
+     "note": "picked: tall condensed caps on the card",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "none",
+     "requiredRatio": 4.5,
+     "why": "the type is dark and both surfaces it crosses are light, the phone's screen and the card's cream ground. The measured contrast inside the block was 4.55 against a required 4.5. No wash and no knockout"
+    },
+    "ring": {
+     "centre": [
+      0.5,
+      0.48
+     ],
+     "rx": 0.4017,
+     "ry": 0.3013,
+     "radiiInPx": {
+      "rx": 530.2,
+      "ry": 864.1
+     },
+     "note": "drawn on the 3:4 cover at radius 241 of 600 width around (300,384). The cover keeps its full height and 61.5 percent of its width, so the centre carries across as (0.5, 0.48) and a circle becomes an ellipse: 0.4017 of card width and 0.30125 of card height. A circle at 0.4017 of width is 530.3px across, which is only 0.1849 of the card height, so the two radii are not interchangeable",
+     "arcs": [
+      {
+       "text": "the main line",
+       "spanDeg": 84.1,
+       "centreDeg": -90,
+       "fromDeg": -132.05,
+       "toDeg": -47.95
+      },
+      {
+       "text": "NO SKIPS",
+       "spanDeg": 52.3,
+       "centreDeg": 90,
+       "fromDeg": 63.85,
+       "toDeg": 116.15
+      }
+     ]
+    },
+    "zOrder": {
+     "finding": "at the reference's radius the ring lies inside the phone's footprint: the ring spans x 0.098 to 0.902 and y 0.295 to 0.665, and the device spans x 0.177 to 0.839 and y 0.151 to 0.811. The top and bottom of the ring cross the screen, the sides cross the card. So the words do cross the device at the right size",
+     "consequence": "this card does not escape the z-order question. The record says the type is drawn over the device, which is what the reference shows"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  }
+ ]
+}

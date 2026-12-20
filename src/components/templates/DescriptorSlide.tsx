@@ -252,6 +252,62 @@ function SampleScreen({ id, w, h, crop, cropRect }: { id: string; w: number; h: 
   return <div ref={ref} style={{ position: 'absolute', inset: 0, overflow: 'hidden' }} />
 }
 
+
+/**
+ * Per-character placement on one parametric ellipse. Not a general path engine:
+ * one centre, two radii, an arc from one angle to another, each character turned
+ * to the tangent. Characters are spaced by arc length, not by tracking, so a long
+ * line and a short line both fill their arc without gaps or overlap.
+ */
+function placeOnArc(
+  arc: { text: string; fromDeg: number; toDeg: number },
+  cx: number,
+  cy: number,
+  rx: number,
+  ry: number,
+  W: number,
+  H: number,
+) {
+  const rad = (d: number) => (d * Math.PI) / 180
+  // A bottom arc reads left to right only if the sweep runs the other way: on the
+  // lower half of an ellipse, increasing angle moves right to left. The record's
+  // from/to is the span; the direction follows the half it sits in.
+  const mid = rad((arc.fromDeg + arc.toDeg) / 2)
+  const [fromDeg, toDeg] = Math.sin(mid) > 0 ? [arc.toDeg, arc.fromDeg] : [arc.fromDeg, arc.toDeg]
+  const point = (t: number) => ({ x: (cx + rx * Math.cos(t)) * W, y: (cy + ry * Math.sin(t)) * H })
+  const SAMPLES = 720
+  const lengths: number[] = [0]
+  let total = 0
+  let prev = point(rad(fromDeg))
+  for (let i = 1; i <= SAMPLES; i += 1) {
+    const t = rad(fromDeg + ((toDeg - fromDeg) * i) / SAMPLES)
+    const p = point(t)
+    total += Math.hypot(p.x - prev.x, p.y - prev.y)
+    lengths.push(total)
+    prev = p
+  }
+  const chars = [...arc.text]
+  const step = total / Math.max(1, chars.length)
+  const angleAt = (s: number) => {
+    // invert the arc-length table to an angle
+    let lo = 0
+    let hi = SAMPLES
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1
+      if (lengths[mid] < s) lo = mid + 1
+      else hi = mid
+    }
+    return fromDeg + ((toDeg - fromDeg) * lo) / SAMPLES
+  }
+  return chars.map((ch, i) => {
+    const t = rad(angleAt((i + 0.5) * step))
+    const p = point(t)
+    // tangent of the parametric ellipse
+    const rot = (Math.atan2(ry * Math.cos(t), -rx * Math.sin(t)) * 180) / Math.PI
+    return { ch, x: p.x, y: p.y, rot }
+  }).concat([{ ch: '', x: 0, y: 0, rot: 0, _step: step } as unknown as { ch: string; x: number; y: number; rot: number }])
+}
+
 export function DescriptorSlide({
   d,
   index,
@@ -567,7 +623,9 @@ export function DescriptorSlide({
                   ? `0 ${W * 0.05}px ${W * 0.12}px rgba(0,0,0,0.42), 0 ${W * 0.012}px ${W * 0.03}px rgba(0,0,0,0.3)`
                   : `0 ${W * 0.03}px ${W * 0.08}px rgba(0,0,0,0.3)`,
             background: '#fff',
-            zIndex: 3,
+            // The type paints last by default; a record may declare that its device
+            // sits in front instead. No card is named here.
+            zIndex: (g as unknown as { zOrder?: string } | undefined)?.zOrder === 'device-over-type' ? 13 : 3,
           }}
         >
           {image ? (
@@ -600,6 +658,53 @@ export function DescriptorSlide({
           }}
         />
       ))}
+      {(g as unknown as {
+        arcs?: Array<{ text: string; fromDeg: number; toDeg: number }> | null
+        ring?: { cx: number; cy: number; rx: number; ry: number } | null
+        arcSize?: number
+        arcColor?: string
+        arcFamily?: string
+        arcWeight?: number
+        arcStretch?: number
+      })?.arcs?.length
+        ? (() => {
+            const gg = g as unknown as {
+              arcs: Array<{ text: string; fromDeg: number; toDeg: number }>
+              ring: { cx: number; cy: number; rx: number; ry: number }
+              arcSize: number
+              arcColor?: string
+              arcFamily?: string
+              arcWeight?: number
+              arcStretch?: number
+            }
+            return (
+              <div data-arc="true" style={{ position: 'absolute', inset: 0, zIndex: 12 }}>
+                {gg.arcs.map((arc, ai) =>
+                  placeOnArc(arc, gg.ring.cx, gg.ring.cy, gg.ring.rx, gg.ring.ry, W, H).map((c, ci) => (
+                    <span
+                      key={`${ai}-${ci}`}
+                      style={{
+                        position: 'absolute',
+                        left: c.x,
+                        top: c.y,
+                        transform: `translate(-50%, -50%) rotate(${c.rot}deg)`,
+                        fontSize: gg.arcSize * W,
+                        color: gg.arcColor ?? readableSlotColor(d, gg.ring.cy, d.roles.type),
+                        fontFamily: gg.arcFamily ?? undefined,
+                        fontWeight: gg.arcWeight ?? undefined,
+                        fontStretch: gg.arcStretch ? `${gg.arcStretch}%` : undefined,
+                        lineHeight: 1,
+                        whiteSpace: 'pre',
+                      }}
+                    >
+                      {c.ch}
+                    </span>
+                  )),
+                )}
+              </div>
+            )
+          })()
+        : null}
       {(g as unknown as { band?: { color?: string; y: number; h: number } | null })?.band
         ? (() => {
             const bd = (g as unknown as { band: { color?: string; y: number; h: number } }).band
@@ -631,7 +736,7 @@ export function DescriptorSlide({
             )
           })()
         : null}
-      {g?.texts?.length ? (
+      {g?.texts?.length && !(g as unknown as { arcs?: unknown[] | null }).arcs?.length ? (
         <>
           {slots.map((slot, si) => {
             // A record that declares its space is authoritative: neither the measured

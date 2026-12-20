@@ -56,6 +56,13 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string,
     texts: rec.texts,
     scrim: scrim && head ? { x: head.x, y: head.y, w: head.w, h: head.h ?? 0.2, color: scrim.color ?? '#000000', alpha: scrim.alpha ?? 0.45 } : null,
     band: (rec as { band?: { color?: string; y: number; h: number } | null }).band ?? null,
+    arcs: (rec as { arcs?: unknown }).arcs ?? null,
+    ring: (rec as { ring?: unknown }).ring ?? null,
+    arcSize: (rec as { arcSize?: number | null }).arcSize ?? null,
+    arcFamily: (rec as { arcFamily?: string | null }).arcFamily ?? null,
+    arcWeight: (rec as { arcWeight?: number | null }).arcWeight ?? null,
+    arcStretch: (rec as { arcStretch?: number | null }).arcStretch ?? null,
+    zOrder: (rec as { zOrder?: string | null }).zOrder ?? null,
   }
   d.geometry = geometry
 }
