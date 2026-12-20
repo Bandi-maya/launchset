@@ -944,7 +944,9 @@ export function DescriptorSlide({
             // neither can drift: the box is the width the size actually uses.
             const fitBox = fitRow ? { x: fitRow.x, w: fitRow.w, h: (fitRow as { h?: number }).h } : null
             const requestedPx = slot.size * W
-            const reportedSize = (ov?.size ?? sizeFrac) * W
+            // The written fit is the spec for size, including on a cover where an override
+            // also carries a size: one place decides, everywhere else reads.
+            const reportedSize = (fitRow ? sizeFrac : (ov?.size ?? sizeFrac)) * W
             if (slot.role === 'headline') {
               // eslint-disable-next-line no-console
               console.info(
