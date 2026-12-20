@@ -23,6 +23,7 @@ import { FORMATS, FORMAT_BY_ID, FORMAT_FAMILIES } from '../../data/formats'
 import { useStore } from '../../state/store'
 import { Button, IconButton, cn, useToast } from '../ui/ui'
 import { CanvasStage } from './CanvasStage'
+import { DESCRIPTORS } from '../../data/descriptors'
 import { TEMPLATE_BY_ID } from '../../data/templates'
 import { materialiseTemplate } from '../../lib/materialise'
 import { MiniCanvas } from './MiniCanvas'
@@ -250,7 +251,10 @@ export function Editor({ onExit }: { onExit: () => void }) {
 
   const selected = Math.min(store.selection, doc.screens.length - 1)
 
-  const template = doc.templateId ? TEMPLATE_BY_ID[doc.templateId] : undefined
+  // A descriptor project draws from its record; the old materialise path turns a
+  // template into loose objects and would put the original twenty-six back on the
+  // renderer the descriptors replaced.
+  const template = doc.templateId && !DESCRIPTORS[doc.templateId] ? TEMPLATE_BY_ID[doc.templateId] : undefined
   const materialised = useRef<string | null>(null)
 
   // A template project becomes objects the first time it is opened; from then on

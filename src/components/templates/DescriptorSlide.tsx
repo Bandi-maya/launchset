@@ -223,9 +223,9 @@ function SampleScreen({ id, w, h, crop }: { id: string; w: number; h: number; cr
     const ASPECT = 390 / 844
     const byWidth = w
     const byHeight = h * ASPECT
-    // Fill the box in both cases: a measured device box is often taller than
-    // 390x844, and mounting by width alone left the lower half of the phone blank.
-    const mountW = Math.max(byWidth, byHeight)
+    // Fit inside, never cover: a screenshot is never cropped. The box is the
+    // phone's own 9:19.5 shape, so there is nothing left over to fill.
+    const mountW = Math.min(byWidth, byHeight)
     const rendered = mountScreen(el, id, mountW)
     const inner = el.firstElementChild as HTMLElement | null
     if (inner) {
@@ -306,11 +306,29 @@ export function DescriptorSlide({
   const counted = want && kept.length + extra.length < want ? placeArrangement(arrangement, want, params).bodies : []
   // The measured device box carries its own aspect, read off the reference: a
   // phone drawn at a fixed 2.17 was shorter than the box it was measured into.
+  /**
+   * A phone screenshot is 390x844, 9:19.5. Every device box is that shape, so a
+   * screenshot fits it exactly: no crop, no slack, nothing of the status bar lost.
+   * A measured box that came out wider or shorter than a phone is corrected here,
+   * and the device scales inside the corrected box rather than being cropped.
+   */
+  const phoneBox = (b: { x: number; y: number; w: number; h: number | null; rotate: number }) => {
+    const h = (b.w * W * 844) / (390 * H)
+    let w = b.w
+    let hh = h
+    if (hh > 0.96) {
+      w = (b.w * 0.96) / hh
+      hh = 0.96
+    }
+    let y = b.y
+    if (y + hh > 0.985) y = Math.max(0.01, 0.985 - hh)
+    return { x: b.x, y, w, h: hh, rotate: b.rotate }
+  }
   const measuredBodies = cm?.devices?.length
     ? cm.devices.map((b) =>
         Array.isArray(b)
-          ? { x: b[0], y: b[1], w: b[2], h: (b[2] * ((b[3] as number) ?? 2.17) * W) / H, rotate: 0 }
-          : { x: b.x, y: b.y, w: b.w, h: b.h ? (b.h * H) / H : (b.w * 2.17 * W) / H, rotate: b.rotate ?? 0 },
+          ? phoneBox({ x: b[0], y: b[1], w: b[2], h: null, rotate: 0 })
+          : phoneBox({ x: b.x, y: b.y, w: b.w, h: b.h ?? null, rotate: b.rotate ?? 0 }),
       )
     : null
   const allBodies = measuredBodies ?? [
