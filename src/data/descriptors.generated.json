@@ -14626,10 +14626,8 @@
    }
   ],
   "surface": {
-   "kind": "ground",
-   "from": "#F4E9D4",
-   "photo": "42.jpg",
-   "gradeFilter": "saturate(0.22) hue-rotate(228deg) brightness(0.96) contrast(1.06)"
+   "kind": "flat",
+   "from": "#F4E9D4"
   },
   "roles": {
    "base": "#F4E9D4",

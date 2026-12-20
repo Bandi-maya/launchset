@@ -24,7 +24,6 @@ export const GROUND_PHOTO: Record<string, string> = {
   '99': '99',
   // partial matches kept after the design agent checked them against their references
   '27': '27',
-  '42': '42',
   '45': '45',
   '68': '68',
   '70': '70',
