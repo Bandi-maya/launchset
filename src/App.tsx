@@ -5,6 +5,9 @@ import { Editor } from './components/editor/Editor'
 import { Hub } from './components/hub/Hub'
 import { Studio } from './components/studio/Studio'
 import { NotFound } from './components/hub/NotFound'
+import { ContentPage } from './components/content/ContentPage'
+import { Footer } from './components/content/Footer'
+import { PAGE_BY_ROUTE } from './data/content-pages'
 import { Skeleton } from './components/ui/ui'
 
 type Route =
@@ -12,6 +15,7 @@ type Route =
   | { kind: 'new' }
   | { kind: 'editor'; id: string }
   | { kind: 'studio'; id: string }
+  | { kind: 'content'; path: string }
   | { kind: 'missing'; path: string }
 
 function parse(hash: string): Route {
@@ -19,6 +23,7 @@ function parse(hash: string): Route {
   const clean = raw.split('?')[0]
   if (clean === '' || clean === '/' || clean === '/projects') return { kind: 'hub' }
   if (clean.startsWith('/new')) return { kind: 'new' }
+  if (PAGE_BY_ROUTE[clean.replace(/^\//, '')]) return { kind: 'content', path: clean }
   const studio = clean.match(/^\/p\/([^/]+)\/studio$/)
   if (studio) return { kind: 'studio', id: studio[1] }
   const editor = clean.match(/^\/p\/([^/]+)$/)
@@ -97,6 +102,10 @@ export function App() {
     )
   }
 
+  if (route.kind === 'content') {
+    return <ContentPage path={route.path} onHome={() => go('#/')} />
+  }
+
   if (route.kind === 'missing') {
     return <NotFound path={route.path} onHome={() => go('#/')} onBack={() => (window.history.length > 1 ? window.history.back() : go('#/'))} />
   }
@@ -138,10 +147,13 @@ export function App() {
   }
 
   return (
-    <Hub
-      onOpen={(id) => go(`#/p/${id}`)}
-      onStudio={(id) => go(`#/p/${id}/studio`)}
-      onCreate={() => go('#/new')}
-    />
+    <>
+      <Hub
+        onOpen={(id) => go(`#/p/${id}`)}
+        onStudio={(id) => go(`#/p/${id}/studio`)}
+        onCreate={() => go('#/new')}
+      />
+      <Footer onHome={() => go('#/')} />
+    </>
   )
 }

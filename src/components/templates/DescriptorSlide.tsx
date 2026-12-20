@@ -412,7 +412,12 @@ export function DescriptorSlide({
    * dropped, because the record's caption positions are defaults.
    */
   const coverOv = new Map<number, { x?: number; top?: number; w?: number; size?: number; rotate?: number; drop?: boolean; lines?: number; color?: string; rule?: boolean; dy?: number }>()
-  if (cm) {
+  /**
+   * The measured cover only has a say over a record that predates the card's own
+   * space. A record that declares the space is authoritative: letting a 3:4
+   * measurement move its type was how a correct block came out at x 0.645.
+   */
+  if (cm && !declaredCard) {
     const headIdx = slots.map((s2, i2) => ({ s2, i2 })).filter((o) => o.s2.role === 'headline').map((o) => o.i2)
     headIdx.forEach((si, k) => {
       const box = cm.type[Math.min(k, cm.type.length - 1)]

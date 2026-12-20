@@ -1,0 +1,151 @@
+{
+  "schema": "launchset.routes/1",
+  "updated": "2026-12-20",
+  "routing_note": "The app routes on the hash (src/App.tsx parse()). Hash routes need no server rewrite, so they work on GitHub Pages as is.",
+  "pages": [
+    {
+      "route": "#/guides",
+      "file": "pages/guides.md",
+      "title": "Guides",
+      "description": "Store sizes, upload rules and how to take screenshots that get installed, written for someone shipping their first app.",
+      "updated": "2026-12-20",
+      "words": 351
+    },
+    {
+      "route": "#/guides/app-store-screenshot-sizes",
+      "file": "pages/app-store-screenshot-sizes.md",
+      "title": "App Store screenshot sizes",
+      "description": "Every screenshot size App Store Connect accepts, how many you need, and the rules that get a file refused at upload.",
+      "updated": "2026-12-20",
+      "words": 1045
+    },
+    {
+      "route": "#/guides/iphone-duo-screenshot-sizes",
+      "file": "pages/iphone-duo-screenshot-sizes.md",
+      "title": "iPhone Duo screenshot sizes",
+      "description": "The two iPhone Duo screens, their exact pixel sizes, and the April 2027 deadline for apps built with the iOS 27.1 SDK.",
+      "updated": "2026-12-20",
+      "words": 616
+    },
+    {
+      "route": "#/guides/ipad-screenshot-sizes",
+      "file": "pages/ipad-screenshot-sizes.md",
+      "title": "iPad screenshot sizes",
+      "description": "The iPad screenshot sizes App Store Connect accepts, which one is required, and how the smaller sizes get filled in.",
+      "updated": "2026-12-20",
+      "words": 658
+    },
+    {
+      "route": "#/guides/google-play-screenshot-sizes",
+      "file": "pages/google-play-screenshot-sizes.md",
+      "title": "Google Play screenshot sizes",
+      "description": "The screenshot rules for every Google Play device type, with counts, pixel ranges, aspect limits and the alpha rule.",
+      "updated": "2026-12-20",
+      "words": 926
+    },
+    {
+      "route": "#/guides/google-play-feature-graphic",
+      "file": "pages/google-play-feature-graphic.md",
+      "title": "Google Play feature graphic",
+      "description": "The 1024 by 500 banner every Play listing needs, the icon rules next to it, and the mistakes that get the graphic cropped badly.",
+      "updated": "2026-12-20",
+      "words": 613
+    },
+    {
+      "route": "#/guides/app-preview-sizes",
+      "file": "pages/app-preview-sizes.md",
+      "title": "App preview video sizes",
+      "description": "Apple's app preview specification, Google Play's YouTube rule, and why a screen animation is not an app preview.",
+      "updated": "2026-12-20",
+      "words": 721
+    },
+    {
+      "route": "#/guides/transparency-and-alpha",
+      "file": "pages/transparency-and-alpha.md",
+      "title": "A PNG with an alpha channel",
+      "description": "How to tell whether a PNG carries transparency, why both stores refuse it, and three ways to remove it.",
+      "updated": "2026-12-20",
+      "words": 568
+    },
+    {
+      "route": "#/guides/wrong-dimensions",
+      "file": "pages/wrong-dimensions.md",
+      "title": "Wrong dimensions",
+      "description": "Why a near miss fails, the four pairs people confuse, and why resizing up never fixes it.",
+      "updated": "2026-12-20",
+      "words": 615
+    },
+    {
+      "route": "#/guides/why-submissions-get-rejected",
+      "file": "pages/why-submissions-get-rejected.md",
+      "title": "Why submissions get rejected",
+      "description": "The screenshot mistakes that come back as a rejection, what each store actually says, and how to fix them.",
+      "updated": "2026-12-20",
+      "words": 736
+    },
+    {
+      "route": "#/guides/screenshots-worth-shipping",
+      "file": "pages/screenshots-worth-shipping.md",
+      "title": "Screenshots worth shipping",
+      "description": "What to show first, how many to make, what to leave out, and how to crop without cutting the bar that tells people where they are.",
+      "updated": "2026-12-20",
+      "words": 994
+    },
+    {
+      "route": "#/guides/consistent-sets",
+      "file": "pages/consistent-sets.md",
+      "title": "Keeping a set consistent",
+      "description": "One background family, one type scale, one device angle, and the small drifts that make a set look unfinished.",
+      "updated": "2026-12-20",
+      "words": 808
+    },
+    {
+      "route": "#/guides/by-hand-or-here",
+      "file": "pages/by-hand-or-here.md",
+      "title": "By hand or here",
+      "description": "The design tool route and the browser route, what each costs you, and when the design tool is still the right answer.",
+      "updated": "2026-12-20",
+      "words": 759
+    },
+    {
+      "route": "#/guides/why-these-sizes",
+      "file": "pages/why-these-sizes.md",
+      "title": "Why the export sizes are what they are",
+      "description": "Where each number in the format list comes from, and why the export renders at 1:1 instead of scaling a big canvas down.",
+      "updated": "2026-12-20",
+      "words": 763
+    },
+    {
+      "route": "#/faq",
+      "file": "pages/faq.md",
+      "title": "Questions people ask",
+      "description": "Where your files go, what you get back, what it costs, and the limits of the tool.",
+      "updated": "2026-12-20",
+      "words": 697
+    },
+    {
+      "route": "#/terms",
+      "file": "pages/terms.md",
+      "title": "Terms",
+      "description": "The terms for using Launchset: what you may make, what we do not promise, and where the limits are.",
+      "updated": "2026-12-20",
+      "words": 523
+    },
+    {
+      "route": "#/privacy",
+      "file": "pages/privacy.md",
+      "title": "Privacy",
+      "description": "What Launchset stores, what it never sends, and how the nothing-leaves-your-browser claim was checked.",
+      "updated": "2026-12-20",
+      "words": 736
+    },
+    {
+      "route": "#/contact",
+      "file": "pages/contact.md",
+      "title": "Contact",
+      "description": "Where to report a bug, ask a question, or suggest a size.",
+      "updated": "2026-12-20",
+      "words": 317
+    }
+  ]
+}
