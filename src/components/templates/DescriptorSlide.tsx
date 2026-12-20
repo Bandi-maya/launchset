@@ -13,6 +13,7 @@ import SPACE_DECLARED from '../../data/space-declared.json'
 import TYPE_FIT from '../../data/type-fit.json'
 import CAPTION_PUSH from '../../data/type-caption-push.json'
 import FACE_TABLE from '../../data/face-table.json'
+import SPACE_RECORDS from '../../data/space-records.json'
 import { HighlightedText } from '../canvas/HighlightedText'
 import type { Highlight } from '../../types'
 import { useEffect, useRef } from 'react'
@@ -986,7 +987,13 @@ export function DescriptorSlide({
                     : (ov?.top ?? slot.y + (ov?.dy ?? 0)))) * H,
                   width: (fitBox ? fitBox.w : (ov?.w ?? slot.w)) * W,
                   ...(fitBox?.h ? { height: fitBox.h * H } : null),
-                  textAlign: slot.align,
+                  // The record's headline anchor is the spec for how the line sits;
+                  // the placement letter only decides where the block goes.
+                  textAlign:
+                    slot.role === 'headline'
+                      ? (((SPACE_RECORDS as unknown as Record<string, { texts?: Array<{ role: string; anchor?: string }> }>)[selfId]
+                          ?.texts?.find((x) => x.role === 'headline')?.anchor as 'left' | 'right' | undefined) ?? slot.align)
+                      : slot.align,
                   color: slotColor,
                   // The measured face wins. face-table.json assigns a family per
                   // template and it was never reaching the page, so the set drew
