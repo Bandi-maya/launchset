@@ -1,1 +1,695 @@
-{}
+{
+ "atlas": [
+  "Money, less worry",
+  "Saving, quietly",
+  "Every account,\none clear picture",
+  "Watch the interest add up",
+  "Know where it went, and why"
+ ],
+ "bloom": [
+  "Good food,\na calmer you",
+  "One pan, twenty minutes",
+  "Recipes that use what you have",
+  "Cook once,\neat well twice",
+  "Salmon tonight, no takeaway"
+ ],
+ "tandem": [
+  "Smarter spending, happier you",
+  "Your budget, before you spend",
+  "Bills, food, rent. All counted.",
+  "Two hundred left,\nnine days to go",
+  "Set the limit, then relax"
+ ],
+ "ledger": [
+  "Track expenses, live better",
+  "Every coffee, logged",
+  "Where last month actually went",
+  "Split the month by category",
+  "Your money, sorted before payday"
+ ],
+ "halo": [
+  "Built for mornings",
+  "Three habits done before nine",
+  "Show up daily",
+  "Small steps,\nevery day",
+  "Keep the streak alive"
+ ],
+ "monolith": [
+  "Sound on",
+  "Press play,\ngo quiet",
+  "One tap, and the room changes",
+  "Midnight, and one good album",
+  "Your whole library, offline"
+ ],
+ "stack": [
+  "A smarter way to travel",
+  "Three cities, one plan",
+  "Map it, then book it",
+  "Every day of the trip, written",
+  "No more screenshots in your notes"
+ ],
+ "frame": [
+  null,
+  "A quieter way\nof seeing",
+  "Eight essays, no feeds",
+  "Where you stopped, it opens",
+  "Fifty-six percent through"
+ ],
+ "orbit": [
+  "A calmer mind, a kinder day",
+  "Breathe in",
+  "Four seconds in, four out",
+  "Ten quiet minutes",
+  "Guided sessions for bad days"
+ ],
+ "column": [
+  "Notes for a calmer mind",
+  "Ideas for\na kinder day",
+  "Weekly reset,\nfour lines",
+  "Grateful,\nwritten down",
+  "Every note,\none place"
+ ],
+ "quarry": [
+  "Track every day",
+  "Forty-two minutes a day",
+  "A thousand minutes a month",
+  "The bar goes up, you keep going",
+  "Fourteen days without a gap"
+ ],
+ "drift": [
+  "Brighter tomorrows",
+  "Twelve degrees, and rising",
+  "Sunrise at 6:24",
+  "Pack for the afternoon",
+  "Two cities, one forecast"
+ ],
+ "poster": [
+  "MAKE ROOM",
+  "For the things\nyou'll keep",
+  "A bag you'll use every day",
+  "One bag,\neveryday carry",
+  "Buy less, keep longer"
+ ],
+ "relay": [
+  "A brighter you runs further",
+  "Five\nmiles",
+  "Splits that tell the truth",
+  "Eight minute pace",
+  "Distance, pace, and nothing else"
+ ],
+ "chorus": [
+  "Work, sorted\nPlans today. Progress tomorrow.",
+  "Today, then the week",
+  "Pick three, do three",
+  "Deadlines you can see coming",
+  "Close the day with nothing left"
+ ],
+ "meridian": [
+  "Trusted by millions",
+  "Your finances\nin focus",
+  "Top up, send, and see where it went",
+  "One balance, every account",
+  "Recent spending, at a glance"
+ ],
+ "loom": [
+  "Daily journal",
+  "A calmer morning, written down",
+  "One page a day",
+  "Grateful for\nsmall things",
+  "Two minutes at the end of the day"
+ ],
+ "foundry": [
+  "Trade\ndifferently",
+  "Your watchlist,\nyour rules",
+  "One chart, every number that matters",
+  "The ticker, and what moved it",
+  "Open, high, low, close"
+ ],
+ "mosaic": [
+  "Photos for brighter tomorrows",
+  "The library you never tidy",
+  "Filter, then find it",
+  "Every trip, in one grid",
+  "Your best shots, not buried"
+ ],
+ "signal": [
+  "Good food, faster",
+  "Ready in\nfour to six\nminutes",
+  "Cooking now,\nat your door soon",
+  "Three minutes\naway",
+  "Follow the courier to your door"
+ ],
+ "terrace": [
+  "A thoughtful way to drink wine",
+  "Learn the bottle before you open it",
+  "Barolo, 2019",
+  "Tasting notes",
+  "Pair it with dinner, not a guess"
+ ],
+ "patch": [
+  "Clean lines, everyday wear",
+  "Pick a size",
+  "Add to bag, no fuss",
+  "Four point eight",
+  "Sneakers you can wear all day"
+ ],
+ "pulse": [
+  "Control further",
+  "Your wallet, not their wallet",
+  "Bitcoin and Ethereum, in one place",
+  "Send it in two taps",
+  "Watch the number without the noise"
+ ],
+ "veil": [
+  "Explore, travel, belong",
+  "New York to London,\none search",
+  "Pick your seat before you pay",
+  "Departure times,\ngates, and\na window seat",
+  "JFK to LHR,\nThursday night"
+ ],
+ "atelier": [
+  "A kinder way to see more",
+  "A quieter coast",
+  "Small towns, slower days",
+  "Keep the trip on paper",
+  "Places, people, and what you ate"
+ ],
+ "cascade": [
+  "Your secrets\nstay yours.",
+  "One hundred\nand twenty-four\nlogins",
+  "Every account, one locked drawer",
+  "Generate it, forget it",
+  "Two taps and you're in"
+ ],
+ "plinth": [
+  "Your money.\nA calmer you.",
+  "Spend less, see more",
+  "Categories, counted",
+  "A calmer payday",
+  "Know the month early"
+ ],
+ "half-off": [
+  "Real people.\nBrighter days.",
+  "Follow people, not feeds",
+  "A slower weekend",
+  "Post what you did today",
+  "Good coffee, better days"
+ ],
+ "surfacing": [
+  "Small steps.\nReal progress.",
+  "7,420 steps today",
+  "Steps, calories, distance",
+  "Halfway to ten thousand",
+  "Move a little, most days"
+ ],
+ "two-edges": [
+  "Edit photos.\nYour way.",
+  "Crop it, warm it, keep it",
+  "Filters that stay subtle",
+  "One photo, five looks",
+  "Brighten, don't smooth"
+ ],
+ "flat-lay": [
+  "Ideas,\norganized.",
+  "Notes without the noise",
+  "Plan the week on paper",
+  "One page, four thoughts",
+  "Write it down, forget it"
+ ],
+ "frost": [
+  "Your money\nin focus",
+  "Every account, one view",
+  "See it before you spend",
+  "Balances that add up",
+  "Groceries, rent, the rest"
+ ],
+ "pool": [
+  "Music for\na deeper you.",
+  "Headphones on, world off",
+  "One album, start to finish",
+  "Lyrics you can read along",
+  "Your library, offline"
+ ],
+ "hung": [
+  "Small steps.\nA brighter you.",
+  "Lesson three, at the cafe",
+  "Ten minutes, every day",
+  "Order coffee in Italian",
+  "Phrases you will use"
+ ],
+ "nine-up": [
+  "Convert\neverything.",
+  "Length, weight, volume",
+  "Kilometres to miles, fast",
+  "Nine tools, one screen",
+  "No maths in your head"
+ ],
+ "blowup": [
+  "Higher\ntogether",
+  "Beat your own record",
+  "Nova is 24,320 ahead",
+  "Climb one place tonight",
+  "Play a round, then another"
+ ],
+ "spine": [
+  "Different days.\nSame connection.",
+  "Two phones, one thread",
+  "Pick up where you left off",
+  "Blue bubbles, no pressure",
+  "Say the small things too"
+ ],
+ "twin": [
+  "Less to think.\nMore to do.",
+  "Six tasks, one list",
+  "Tap once, it's done",
+  "The next thing only",
+  "Plan once, then go"
+ ],
+ "slant": [
+  "Better finds,\neveryday",
+  "Rib knit, size six",
+  "Add to bag in two taps",
+  "Fit notes on every item",
+  "Fewer pieces, worn more"
+ ],
+ "near-far": [
+  "Better\nphotos.",
+  "Original on the left",
+  "Crop without losing it",
+  "Straighten, then save",
+  "The shot you meant to take"
+ ],
+ "turn": [
+  "Edit videos.\nYour way.",
+  "Cut on the beat",
+  "Voiceover, then music",
+  "Trim, fade, done",
+  "Ten seconds that land"
+ ],
+ "fan": [
+  "Good food,\nbrighter days",
+  "Pasta in 25 minutes",
+  "Every ingredient, listed",
+  "Serves two, scales to six",
+  "Cook from what you have"
+ ],
+ "shuffle": [
+  "All your\npasswords.",
+  "Logins, cards,\nnotes",
+  "Grouped how\nyou work",
+  "Copy, paste,\nmove on",
+  "Nothing\non paper"
+ ],
+ "steps": [
+  "Better habits.\nA brighter you.",
+  "Read, move, meditate",
+  "Twelve pages a night",
+  "Twenty-one days in a row",
+  "Two out of three is fine"
+ ],
+ "carousel": [
+  "Good things.\nCloser now.",
+  "Ceramic mug, six pounds",
+  "Your cart, still saved",
+  "Free delivery from four",
+  "Shop the shelf, not the ad"
+ ],
+ "departure": [
+  "Music\nfor today.",
+  "Morning mix, no skips",
+  "Chill vibes till noon",
+  "Late night, low light",
+  "A mix for the walk home"
+ ],
+ "pyramid": [
+  "What's left to spend",
+  "$2,460 this month",
+  "Spending against budget",
+  "Housing took 49 percent",
+  "Food is the easy win"
+ ],
+ "shelf": [
+  "Brighter\nconversations",
+  "One essay before bed",
+  "Episode twelve, tonight",
+  "Read or listen, same page",
+  "Save it for the commute"
+ ],
+ "diamond": [
+  "Your week.\nYour way.",
+  "April, at a glance",
+  "Four days, three cities",
+  "Move a meeting in one drag",
+  "Keep Friday afternoon free"
+ ],
+ "row": [
+  "Forecast clarity.\nBrighter days ahead.",
+  "18 today, 20 tomorrow",
+  "Partly cloudy by three",
+  "Rain at four, bring a coat",
+  "Four days, one look"
+ ],
+ "checker": [
+  "See more.\nShoot better.",
+  "Frame it before you shoot",
+  "Grid on, guesswork off",
+  "The dog, mid-run",
+  "Twelve shots, one keeper"
+ ],
+ "waterfall": [
+  "Plan less.\nSee more.",
+  "Four cities, four days",
+  "Day one to four, written",
+  "Places worth the detour",
+  "Move a day, keep the trip"
+ ],
+ "ring": [
+  "Music\nyour way",
+  "Twelve tracks, no shuffle",
+  "Album art you can read",
+  "Queue it for the drive",
+  "Loud enough to forget"
+ ],
+ "spill": [
+  "Squad up.\nPlay now.",
+  "Four players, one drop",
+  "Last one standing wins",
+  "Land, loot, hold the line",
+  "Your squad is already on"
+ ],
+ "ladder": [
+  "Learn for\nwhat's next.",
+  "Course overview, week one",
+  "Two lessons a week",
+  "Finish before term starts",
+  "A certificate, not a tab"
+ ],
+ "bouquet": [
+  "Great food.\nNear you.",
+  "Grilled chicken bowl, $14",
+  "Pasta under twenty",
+  "Downtown, nine places",
+  "Order before you're hungry"
+ ],
+ "lean": [
+  "Better\nreading days.",
+  "A calmer mind, less noise",
+  "Two essays, one coffee",
+  "Small rituals, better days",
+  "Read one thing properly"
+ ],
+ "sash": [
+  "Five friends,\nno strangers",
+  "Photos from last summer",
+  "Comment like a person",
+  "A feed you'd show your mum",
+  "Real people, fewer ads"
+ ],
+ "rack": [
+  "Insights\nfor what's next.",
+  "Six numbers that matter",
+  "Spend, save, net worth",
+  "The trend, not the total",
+  "Goals you're actually near"
+ ],
+ "sweep": [
+  "Stays for\na better you",
+  "City loft, $120 a night",
+  "Skyline suite, $198",
+  "Book the room you saw",
+  "Check in without the queue"
+ ],
+ "contact-sheet": [
+  "Notes\nfor what's next.",
+  "Journal, reading, archive",
+  "Everything in one index",
+  "Search the note itself",
+  "Six notebooks, one shelf"
+ ],
+ "quilt": [
+  "Good food.\nLess effort.",
+  "Fresh produce, daily",
+  "The list writes itself",
+  "Bakery, dairy, pantry",
+  "Delivery slot before six"
+ ],
+ "vacancy": [
+  "Bigger\nbrains daily",
+  "Ten questions before work",
+  "Which planet is closest",
+  "Streak of nine, keep going",
+  "Learn one thing a round"
+ ],
+ "cut-field": [
+  "Spend less",
+  "One card,\nevery account",
+  "Pay it once",
+  "Total, always\nin view",
+  "No fees, ever"
+ ],
+ "paper-punch": [
+  "Study\nsmarter",
+  "Four weeks,\none habit",
+  "Lesson four\nof twelve",
+  "Fifteen\nminutes",
+  "Finish the\ncourse"
+ ],
+ "stamp-shape": [
+  "Find your\ntable",
+  "Book in\nseconds",
+  "Kottu roti,\nserves two",
+  "Twenty-five\nminutes",
+  "Table for\ntwo"
+ ],
+ "ink-bowl": [
+  "Rest\ndeeper",
+  "Eight hours\nand twelve",
+  "Move 82%",
+  "Four point two\nkilometres",
+  "Today,\nnot later"
+ ],
+ "arc-press": [
+  "Listen\ncloser",
+  "Side A,\ntrack one",
+  "Headphones,\nnot speakers",
+  "One album,\nall of it",
+  "Volume 04"
+ ],
+ "arc-plate": [
+  "Grow\nsteady",
+  "Four point two\npercent",
+  "Compounding,\nquietly",
+  "Eight years,\nno drama",
+  "Hold the\nline"
+ ],
+ "split-duotone": [
+  "Golden\nhour",
+  "Light that\nlasts",
+  "One tone,\ntwo ways",
+  "Shoot at\nseven",
+  "Keep the\nglow"
+ ],
+ "split-stone": [
+  "Play\nfast",
+  "Sixty\nframes",
+  "No ads,\nno waiting",
+  "84,120\npoints",
+  "One more\nrun"
+ ],
+ "dot-chorus": [
+  "Pulse",
+  "A rhythm\nyou keep",
+  "Night Drive,\ntwelve",
+  "Play it\nagain",
+  "Every beat\ncounts"
+ ],
+ "microtype-sheet": [
+  "Read\nless",
+  "Twelve hundred\nwords",
+  "Six\nminutes",
+  "Skim, then\nstop",
+  "Nothing\nextra"
+ ],
+ "sideways-press": [
+  "Hold\nthe line",
+  "Day\nnine",
+  "82 percent",
+  "Every day\nthis week",
+  "Keep\ngoing"
+ ],
+ "canvas-outline": [
+  "Open\ndaily",
+  "Seven days,\nno closing",
+  "Lunch at\ntwelve",
+  "Takeaway\nor sit",
+  "Still\nwarm"
+ ],
+ "cast-relief": [
+  "Still\nstanding",
+  "Six tasks\nleft",
+  "This week,\nnot someday",
+  "One piece,\nno gaps",
+  "Done by\nFriday"
+ ],
+ "behind-the-print": [
+  "See the\nview",
+  "Yellowstone,\nsix days",
+  "Six days,\nfour stops",
+  "Book the\ncabin",
+  "Go where\nthe view is"
+ ],
+ "through-line": [
+  "Move in\nmoney",
+  "Four accounts,\none",
+  "No branches",
+  "Moves at\nonce",
+  "Every account\nin one line"
+ ],
+ "colour-stack": [
+  "Stack your\nsavings",
+  "Three pots,\none goal",
+  "84,210\nsaved",
+  "Rent, travel,\ncushion",
+  "Add a little\nmonthly"
+ ],
+ "press-sheet": [
+  "Quiet\nmoney",
+  "No alerts,\nno noise",
+  "84,210,\nunbothered",
+  "One sheet,\nfour totals",
+  "Read it\nonce a month"
+ ],
+ "margin-spec": [
+  "Set in\nscale",
+  "Pick the\nfirst one",
+  "Six tasks,\nthis week",
+  "Order, not\nvolume",
+  "Short list,\nshort week"
+ ],
+ "plate-transparency": [
+  "Clear as\nday",
+  "Layered,\nnot cluttered",
+  "Every line,\nlegible",
+  "One view,\nno scrolling",
+  "See through\nthe noise"
+ ],
+ "edge-to-edge": [
+  "Edge to\nedge",
+  "New in,\nthis week",
+  "Four tiles,\nfour finds",
+  "Full frame,\nno border",
+  "Everything\nin view"
+ ],
+ "dense-field": [
+  "Sort\nless",
+  "One page,\nall week",
+  "Small type,\nclear day",
+  "Nothing to\nfile",
+  "No columns,\nno chaos"
+ ],
+ "painted-wall": [
+  "Stand\nstill",
+  "Recovery\nday",
+  "Four point\ntwo km",
+  "Every hour,\ncounted",
+  "Today's\nnumbers"
+ ],
+ "ink-shape": [
+  "Quiet\nwork",
+  "One shape,\none idea",
+  "Ten minutes\na day",
+  "No tabs,\nno noise",
+  "Wash it in,\nkeep it"
+ ],
+ "diagonal-plate": [
+  "Split\nsecond",
+  "Two sheets,\nno glass",
+  "One layer\nat a time",
+  "Cut once,\nclean edge",
+  "Nothing\nwasted"
+ ],
+ "giant-cut": [
+  "Earn\nmore",
+  "84,210\nthis month",
+  "Cut from\none sheet",
+  "No ink,\nno fees",
+  "Keep what\nyou earn"
+ ],
+ "tiled-spec": [
+  "One\nspec",
+  "38 GB\nof room",
+  "Every cell,\none rule",
+  "Scale it,\nkeep it",
+  "Room to\nspare"
+ ],
+ "over-the-photo": [
+  "Quiet\nhours",
+  "Kyoto,\nsix days",
+  "Go in\nNovember",
+  "Four stops,\nno queue",
+  "Fewer\npeople"
+ ],
+ "side-label": [
+  "Read the\nsmall print",
+  "Sizes on\nthe label",
+  "Fit notes,\nno guessing",
+  "Look closer,\nbuy once",
+  "Wash cold,\nkeep it"
+ ],
+ "clear-outline": [
+  "Open\nplan",
+  "Every figure,\nvisible",
+  "One weight,\nno fill",
+  "Reads at\na glance",
+  "All in\nplain sight"
+ ],
+ "between-words": [
+  "Pay less\nevery month",
+  "Later,\nnot now",
+  "By June,\nnot July",
+  "A gap left,\nnothing cut",
+  "Space to\nbreathe"
+ ],
+ "cast-depth": [
+  "Paid\nearly",
+  "Zero\npercent",
+  "No fee for\npaying early",
+  "Pay on\nthe day",
+  "Early is\ncheaper"
+ ],
+ "turned-spec": [
+  "Set once,\ncheck twice",
+  "One task\nat a time",
+  "Right the\nfirst time",
+  "Nothing\nmissed",
+  "No second\nlook"
+ ],
+ "block-shape": [
+  "Keep\ntime",
+  "Side B,\nno skips",
+  "On repeat,\nall day",
+  "Hold the\nbeat",
+  "Last track,\nloud"
+ ],
+ "sheet-on-wall": [
+  "Some\nwhere",
+  "Route,\nthen book",
+  "Four days,\nno rush",
+  "One sheet,\none trip",
+  "Pin it\nup"
+ ],
+ "copy-block": [
+  "Read\nfaster",
+  "Six minutes\na lesson",
+  "Last lesson,\nfinish it",
+  "One pass,\nnot three",
+  "Done in\none pass"
+ ],
+ "crop-word": [
+  "More",
+  "Restocked\nthis week",
+  "Two taps\nto the bag",
+  "Shop the\nedges",
+  "Nothing\nhidden"
+ ]
+}

@@ -396,7 +396,11 @@ export function DescriptorSlide({
   const copyFrom = (d as unknown as { copyFrom?: string }).copyFrom
   // A provisional record (27-100) has no copy of its own yet; it borrows a donor
   // of the same arrangement, and the record says so rather than shipping a blank.
-  const engine = index === 0 ? HEADLINES[selfId]?.[0] : undefined
+  // Every slide takes its headline from the copy seam, not just the cover: the
+  // seam already holds the engine's line per slide with authored copy winning
+  // slide by slide, so a card past the cover is no longer stuck with the
+  // record's placeholder sample.
+  const engine = HEADLINES[selfId]?.[index]
   const donor = copyFrom ? HEADLINES[copyFrom]?.[index] : undefined
   const text = headline ?? engine ?? donor ?? d.headline
   const slidesMode = (d as unknown as { slides?: 'measured' | 'derived' | 'kit' }).slides ?? 'measured'

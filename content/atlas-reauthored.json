@@ -56,11 +56,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.5,
-     "cy": 0.5,
-     "heightFrac": 1.0,
-     "widthFrac": 1.0,
-     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+     "cx": 0.77,
+     "cy": 0.2558,
+     "heightFrac": 0.3615,
+     "widthFrac": 0.36,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3615 = 0.3600 x 390/844 x 2868/1320); y is the reference's own y fraction; was 1.0 wide"
     },
     "typeBlock": {
      "x": -0.345,

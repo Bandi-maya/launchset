@@ -43,14 +43,18 @@
    "card9x19p5": {
     "devices": [
      {
-      "cx": 0.32,
-      "top": 0.333,
-      "h": 0.46
+      "cx": 0.265,
+      "top": 0.21,
+      "h": 0.3113,
+      "w": 0.31,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3113 = 0.3100 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.68,
-      "top": 0.288,
-      "h": 0.46
+      "cx": 0.7,
+      "top": 0.2,
+      "h": 0.3414,
+      "w": 0.34,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3414 = 0.3400 x 390/844 x 2868/1320); y is the reference's own y fraction"
      }
     ],
     "typeBlock": {
@@ -405,19 +409,25 @@
    "card9x19p5": {
     "devices": [
      {
-      "cx": 0.3,
-      "top": 0.085,
-      "h": 0.26
+      "cx": 0.3125,
+      "top": 0.02,
+      "h": 0.3163,
+      "w": 0.315,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3163 = 0.3150 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.38,
-      "top": 0.395,
-      "h": 0.26
+      "cx": 0.615,
+      "top": 0.27,
+      "h": 0.2912,
+      "w": 0.29,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2912 = 0.2900 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.33,
-      "top": 0.705,
-      "h": 0.26
+      "cx": 0.81,
+      "top": 0.47,
+      "h": 0.2611,
+      "w": 0.26,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2611 = 0.2600 x 390/844 x 2868/1320); y is the reference's own y fraction"
      }
     ],
     "typeBlock": {
@@ -853,19 +863,25 @@
    "card9x19p5": {
     "devices": [
      {
-      "cx": 0.2,
-      "top": 0.1,
-      "h": 0.26
+      "cx": 0.19,
+      "top": 0.17,
+      "h": 0.2611,
+      "w": 0.26,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2611 = 0.2600 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.5,
-      "top": 0.41,
-      "h": 0.26
+      "cx": 0.51,
+      "top": 0.35,
+      "h": 0.2611,
+      "w": 0.26,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2611 = 0.2600 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.8,
-      "top": 0.72,
-      "h": 0.26
+      "cx": 0.795,
+      "top": 0.55,
+      "h": 0.2711,
+      "w": 0.27,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2711 = 0.2700 x 390/844 x 2868/1320); y is the reference's own y fraction"
      }
     ],
     "typeBlock": {
@@ -942,19 +958,25 @@
    "card9x19p5": {
     "devices": [
      {
-      "cx": 0.21,
-      "top": 0.153,
-      "h": 0.35
+      "cx": 0.315,
+      "top": 0.02,
+      "h": 0.4519,
+      "w": 0.45,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.4519 = 0.4500 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.5,
-      "top": 0.197,
-      "h": 0.35
+      "cx": 0.685,
+      "top": 0.19,
+      "h": 0.3113,
+      "w": 0.31,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3113 = 0.3100 x 390/844 x 2868/1320); y is the reference's own y fraction"
      },
      {
-      "cx": 0.79,
-      "top": 0.547,
-      "h": 0.35
+      "cx": 0.815,
+      "top": 0.46,
+      "h": 0.231,
+      "w": 0.23,
+      "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.2310 = 0.2300 x 390/844 x 2868/1320); y is the reference's own y fraction"
      }
     ],
     "typeBlock": {

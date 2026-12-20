@@ -30,11 +30,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.5,
-     "cy": 0.5,
-     "heightFrac": 1.0,
-     "widthFrac": 1.0,
-     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+     "cx": 0.77,
+     "cy": 0.2558,
+     "heightFrac": 0.3615,
+     "widthFrac": 0.36,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3615 = 0.3600 x 390/844 x 2868/1320); y is the reference's own y fraction; was 1.0 wide"
     },
     "typeBlock": {
      "x": 0.06,
@@ -292,11 +292,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.52,
-     "cy": 0.48,
-     "heightFrac": 0.86,
-     "widthFrac": 0.863,
-     "note": "height grew from 0.72 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+     "cx": 0.555,
+     "cy": 0.3159,
+     "heightFrac": 0.4318,
+     "widthFrac": 0.43,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.4318 = 0.4300 x 390/844 x 2868/1320); y is the reference's own y fraction; was 0.863 wide"
     },
     "typeBlock": {
      "x": 0.03,
@@ -361,11 +361,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.5,
-     "cy": 0.47,
-     "heightFrac": 0.86,
-     "widthFrac": 0.863,
-     "note": "height grew from 0.78 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+     "cx": 0.47,
+     "cy": 0.41095,
+     "heightFrac": 0.4619,
+     "widthFrac": 0.46,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.4619 = 0.4600 x 390/844 x 2868/1320); y is the reference's own y fraction; was 0.863 wide"
     },
     "typeBlock": {
      "x": 0.1,
@@ -428,11 +428,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.28,
-     "cy": 0.68,
-     "heightFrac": 0.56,
-     "widthFrac": 0.562,
-     "note": "A3 derived cap: the height is the smaller of 1.63 times the reference and 1 minus the type block's bottom minus a 0.04 gap, with the device anchored under the type and 0.04 left at the bottom edge so the device stays inside the frame",
+     "cx": 0.465,
+     "cy": 0.3957,
+     "heightFrac": 0.3314,
+     "widthFrac": 0.33,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.3314 = 0.3300 x 390/844 x 2868/1320); y is the reference's own y fraction; was 0.562 wide",
      "topEdgeScreen": 0.4,
      "topEdgeFrame": 0.39
     },
@@ -558,11 +558,11 @@
    "card9x19p5": {
     "space": "1320x2868, 9:19.5",
     "device": {
-     "cx": 0.42,
-     "cy": 0.675,
-     "heightFrac": 0.57,
-     "widthFrac": 0.572,
-     "note": "A3 derived cap: the height is the smaller of 1.63 times the reference and 1 minus the type block's bottom minus a 0.04 gap, with the device anchored under the type and 0.04 left at the bottom edge so the device stays inside the frame",
+     "cx": 0.44,
+     "cy": 0.361,
+     "heightFrac": 0.482,
+     "widthFrac": 0.48,
+     "note": "width is the reference's own width fraction, unmultiplied; height follows from the device's own aspect (0.4820 = 0.4800 x 390/844 x 2868/1320); y is the reference's own y fraction; was 0.572 wide",
      "topEdgeScreen": 0.39,
      "topEdgeFrame": 0.38
     },
