@@ -99,9 +99,13 @@ function convert(md) {
 const pages = ROUTES.pages.map((p) => {
   const file = path.join(PAGES, path.basename(p.file))
   const raw = fs.readFileSync(file, 'utf8')
-  const body = raw.replace(/^---\n[\s\S]*?\n---\n/, '')
+  // The page title comes from the route file and is drawn by the page component,
+  // so a leading H1 in the markdown would print it twice.
+  const body = raw
+    .replace(/^---\n[\s\S]*?\n---\n/, '')
+    .replace(/^\s*#\s+.*\n/, '')
   return {
-    route: p.route.replace(/^#/, ''),
+    route: p.route.replace(/^#\/?/, ''),
     title: p.title,
     description: p.description,
     updated: p.updated,
