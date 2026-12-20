@@ -410,7 +410,10 @@ export function DescriptorSlide({
   // slide by slide, so a card past the cover is no longer stuck with the
   // record's placeholder sample.
   const engine = HEADLINES[selfId]?.[index]
-  const donor = copyFrom ? HEADLINES[copyFrom]?.[index] : undefined
+  // No card borrows another card's copy. A card with no line of its own keeps its own
+  // record's sample, and if that is empty it renders empty and says so - a blank is a
+  // bug report, another card's line is a lie.
+  const donor = undefined
   const text = headline ?? engine ?? donor ?? d.headline
   const slidesMode = (d as unknown as { slides?: 'measured' | 'derived' | 'kit' }).slides ?? 'measured'
   // A derived record has one measured picture: the cover. Its other slides reuse
