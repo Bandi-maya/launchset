@@ -260,7 +260,7 @@ function SampleScreen({ id, w, h, crop, cropRect }: { id: string; w: number; h: 
  * line and a short line both fill their arc without gaps or overlap.
  */
 function placeOnArc(
-  arc: { text: string; fromDeg: number; toDeg: number },
+  arc: { text: string; fromDeg: number; toDeg: number; upright?: boolean },
   cx: number,
   cy: number,
   rx: number,
@@ -304,10 +304,11 @@ function placeOnArc(
     const p = point(t)
     // tangent of the parametric ellipse
     let rot = (Math.atan2(ry * Math.cos(t), -rx * Math.sin(t)) * 180) / Math.PI
-    // On the lower half the tangent points the glyph's top at the ground. The words
-    // there stand up in the reference, so the glyph turns with the sweep, not just
-    // along it.
-    if (Math.sin(t) > 0) rot += 180
+    // Whether the glyphs stand up is a property of the arc, declared by the record.
+    // When the record is silent, the lower half defaults to standing up, because a
+    // tangent rotation there hangs the letters upside down.
+    const upright = arc.upright ?? Math.sin(t) > 0
+    if (upright && Math.sin(t) > 0) rot += 180
     return { ch, x: p.x, y: p.y, rot }
   }).concat([{ ch: '', x: 0, y: 0, rot: 0, _step: step } as unknown as { ch: string; x: number; y: number; rot: number }])
 }
@@ -693,12 +694,21 @@ export function DescriptorSlide({
                         top: c.y,
                         transform: `translate(-50%, -50%) rotate(${c.rot}deg)`,
                         fontSize: gg.arcSize * W,
-                        color: gg.arcColor ?? readableSlotColor(d, gg.ring.cy, d.roles.type),
+                        color:
+                          gg.arcColor ??
+                          (g as unknown as { typeColour?: string | null }).typeColour ??
+                          readableSlotColor(d, gg.ring.cy, d.roles.type),
                         fontFamily: gg.arcFamily ?? undefined,
                         fontWeight: gg.arcWeight ?? undefined,
                         fontStretch: gg.arcStretch ? `${gg.arcStretch}%` : undefined,
                         lineHeight: 1,
                         whiteSpace: 'pre',
+                        textShadow: (g as unknown as { shadow?: { offsetPx: [number, number]; colour: string; blurPx: number } | null }).shadow
+                          ? (() => {
+                              const sh = (g as unknown as { shadow: { offsetPx: [number, number]; colour: string; blurPx: number } }).shadow
+                              return `${sh.offsetPx[0]}px ${sh.offsetPx[1]}px ${sh.blurPx}px ${sh.colour}`
+                            })()
+                          : undefined,
                       }}
                     >
                       {c.ch}
@@ -709,6 +719,25 @@ export function DescriptorSlide({
             )
           })()
         : null}
+      {((g as unknown as { annuli?: Array<{ cx: number; cy: number; orx: number; ory: number; irx: number; iry: number; fill: string }> | null })?.annuli ?? []).map(
+        (an, ai) => (
+          <svg
+            key={`ann${ai}`}
+            data-annulus="true"
+            width={W}
+            height={H}
+            style={{ position: 'absolute', left: 0, top: 0, zIndex: 2 }}
+            viewBox={`0 0 ${W} ${H}`}
+          >
+            {/* One path, two ellipses, even-odd fill: a real annulus, not a border. */}
+            <path
+              fillRule="evenodd"
+              fill={an.fill}
+              d={`M ${an.cx * W} ${an.cy * H - an.ory * H} a ${an.orx * W} ${an.ory * H} 0 1 0 0.001 0 Z M ${an.cx * W} ${an.cy * H - an.iry * H} a ${an.irx * W} ${an.iry * H} 0 1 0 0.001 0 Z`}
+            />
+          </svg>
+        ),
+      )}
       {(g as unknown as { band?: { color?: string; y: number; h: number } | null })?.band
         ? (() => {
             const bd = (g as unknown as { band: { color?: string; y: number; h: number } }).band

@@ -1,0 +1,190 @@
+{
+ "schemaVersion": "1.0",
+ "batch": "1-paper-rings-v2",
+ "what": "card 86 Paper Rings re-authored against the reference image after the render showed it was not the card we drew",
+ "corrections": 6,
+ "templates_list": [
+  {
+   "id": 86,
+   "name": "Paper Rings",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.508,
+     "cy": 0.481,
+     "heightFrac": 0.405
+    },
+    "typeBlock": {
+     "x": 0.226,
+     "y": 0.157,
+     "w": 0.564,
+     "h": 0.635
+    },
+    "capPx": 157,
+    "lineBreaks": [
+     "KEEP THE BEAT",
+     "NO SKIPS"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "topEdgeScreen": 0.27,
+     "topEdgeFrame": 0.26,
+     "heightFrac": 0.41,
+     "widthFrac": 0.411,
+     "note": "the phone sits inside the annulus, centred, showing Night Drive. Height and centre carry across unchanged"
+    },
+    "typeBlock": {
+     "x": 0.147,
+     "y": 0.199,
+     "w": 0.706,
+     "h": 0.602,
+     "note": "the bounding box of the type path, not a rectangle the type sits in. The words are placed per character along the circle, so this box only locates them"
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": 93.0,
+     "px600x800": 26.0,
+     "source": "26 on the 600x800 reference, converted through the crop: 26 times 3.5772 equals 93.0. The previous record said 57.2 because it multiplied by 1320/600 instead of 1320/369, which is the same error as the radius"
+    },
+    "face": {
+     "family": "Oswald",
+     "capEm": 0.81,
+     "sizePx": 477.5,
+     "note": "picked: tall condensed caps on the card",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "shadow",
+     "requiredRatio": null,
+     "why": "the words are near-white #F6F3EA on a #D7CDBB ground, which is 1.42:1 and nowhere near any threshold. They are carried by a soft drop shadow, measured at about (105,102,93) under the letters, which is 5.1:1 against the type. This card is not a contrast card and the record says so rather than claiming a ratio it does not have",
+     "shadow": {
+      "offsetPx": [
+       6,
+       8
+      ],
+      "colour": "#69665D",
+      "blurPx": 10
+     }
+    },
+    "ground": {
+     "kind": "flat",
+     "colour": "#D7CDBB",
+     "note": "warm greige, measured off the reference at #D7CDBB"
+    },
+    "shapes": [
+     {
+      "role": "paper annulus",
+      "centre": [
+       0.5,
+       0.5
+      ],
+      "outer": {
+       "rx": 0.561,
+       "ry": 0.2587,
+       "px": {
+        "rx": 740.5,
+        "ry": 740.5
+       }
+      },
+      "inner": {
+       "rx": 0.4661,
+       "ry": 0.215,
+       "px": {
+        "rx": 615.3,
+        "ry": 615.3
+       }
+      },
+      "colour": "#F6F3EA",
+      "note": "measured on the 600x800 cover at centre (300,400), outer radius 207, inner 172, thickness 35, converted through the 61.5 percent crop: divide by 369, not by 600. The annulus is the card: the phone sits inside it and the words arc outside it"
+     }
+    ],
+    "typePath": {
+     "kind": "circle",
+     "centre": [
+      0.5,
+      0.5
+     ],
+     "radiusPx": 862.1,
+     "rx": 0.6531,
+     "ry": 0.3006,
+     "note": "the words sit OUTSIDE the ring on a circle of radius 241 on the cover, which is 241 times 3.5772 equals 862.1px on the card. Because the crop window is itself 9:19.5, a circle on the cover stays a circle on the card: rx 862.1 and ry 862.1, so the path is circular and not elliptical. The earlier record divided by 600 instead of 369 and put the words on the screen",
+     "arcs": [
+      {
+       "text": "KEEP THE BEAT",
+       "chars": 13,
+       "spanDeg": 84.1,
+       "centreDeg": -90,
+       "arcLengthPx": 1265.4,
+       "stepPx": 97.3,
+       "glyphs": "upright, reading left to right across the top"
+      },
+      {
+       "text": "NO SKIPS",
+       "chars": 8,
+       "spanDeg": 52.3,
+       "centreDeg": 90,
+       "arcLengthPx": 786.9,
+       "stepPx": 98.4,
+       "glyphs": "UPRIGHT, reading left to right across the bottom. Tangent rotation flips them at the bottom of a circle; the glyphs must be stood up"
+      }
+     ]
+    },
+    "typeColour": "#F6F3EA",
+    "smallCapsLine": {
+     "text": "CUT FROM CARD / ONE RING",
+     "x": 0.063,
+     "y": 0.065,
+     "capPx": 22.0,
+     "note": "top left, tracked caps, dark on the ground. It is part of the card and was missing from the record"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   },
+   "amendments": [
+    {
+     "field": "typePath.radius",
+     "from": "rx 0.4017 of width (241/600)",
+     "to": "rx 862.1px (241/369)",
+     "why": "the card shows 61.5 percent of the cover width, so the conversion divides by 369, not 600. This is why the words landed on the screen instead of around the phone"
+    },
+    {
+     "field": "cap",
+     "from": 57.2,
+     "to": 93.0,
+     "why": "the same crop conversion: 26 times 3.5772, not 26 times 2.2"
+    },
+    {
+     "field": "typeColour",
+     "from": "dark #212228",
+     "to": "#F6F3EA with a drop shadow",
+     "why": "there is no dark type on this card"
+    },
+    {
+     "field": "shapes",
+     "from": null,
+     "to": "paper annulus",
+     "why": "the white ring is the card and the record had no shape for it"
+    },
+    {
+     "field": "smallCapsLine",
+     "from": null,
+     "to": "CUT FROM CARD / ONE RING",
+     "why": "part of the card, missing from the record"
+    },
+    {
+     "field": "arcs[1].glyphs",
+     "from": "tangent",
+     "to": "upright",
+     "why": "NO SKIPS reads upright in the reference; tangent rotation flips it at the bottom of a circle"
+    }
+   ]
+  }
+ ]
+}

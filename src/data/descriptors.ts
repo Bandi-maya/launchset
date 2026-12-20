@@ -40,6 +40,9 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string,
   sizePx: number
   scrim?: { color?: string; alpha?: number } | null
   band?: { color?: string; y: number; h: number } | null
+  annuli?: unknown[]
+  shadow?: unknown
+  typeColour?: unknown
 }>)) {
   const d = DESCRIPTORS[id] as unknown as Record<string, unknown> | undefined
   if (!d) continue
@@ -57,6 +60,9 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string,
     scrim: scrim && head ? { x: head.x, y: head.y, w: head.w, h: head.h ?? 0.2, color: scrim.color ?? '#000000', alpha: scrim.alpha ?? 0.45 } : null,
     band: (rec as { band?: { color?: string; y: number; h: number } | null }).band ?? null,
     arcs: (rec as { arcs?: unknown }).arcs ?? null,
+    annuli: (rec as { annuli?: unknown }).annuli ?? null,
+    shadow: (rec as { shadow?: unknown }).shadow ?? null,
+    typeColour: (rec as { typeColour?: unknown }).typeColour ?? null,
     ring: (rec as { ring?: unknown }).ring ?? null,
     arcSize: (rec as { arcSize?: number | null }).arcSize ?? null,
     arcFamily: (rec as { arcFamily?: string | null }).arcFamily ?? null,

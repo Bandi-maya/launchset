@@ -14,7 +14,7 @@ const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.jso
 const KEYS = Object.keys(generated)
 const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
 
-const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json', 'content/atlas-reauthored.json', 'content/paper-rings-reauthored.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json', 'content/atlas-reauthored.json', 'content/paper-rings-v2.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
 
 const records = {}
 const declared = {}
@@ -102,9 +102,33 @@ for (const batch of batches) {
       capPx: cap ?? null,
       // Arc text: one parametric ellipse and its arcs. The renderer places each
       // character at its own point and angle; nothing here is approximate.
-      arcs: c.ring?.arcs ?? null,
-      ring: c.ring ? { cx: c.ring.centre[0], cy: c.ring.centre[1], rx: c.ring.rx, ry: c.ring.ry } : null,
-      arcSize: c.ring ? (size ? size / W : 0.05) : null,
+      // Arc text: the record declares the path, the arcs and whether the glyphs
+      // stand up; nothing about it is inferred from which card it is.
+      arcs: (c.typePath?.arcs ?? c.ring?.arcs ?? []).map((a) => ({
+        text: a.text,
+        fromDeg: a.fromDeg ?? a.centreDeg - a.spanDeg / 2,
+        toDeg: a.toDeg ?? a.centreDeg + a.spanDeg / 2,
+        upright: a.upright ?? /UPRIGHT/i.test(a.glyphs ?? ''),
+      })),
+      ring: c.typePath
+        ? { cx: c.typePath.centre[0], cy: c.typePath.centre[1], rx: c.typePath.rx, ry: c.typePath.ry }
+        : c.ring
+          ? { cx: c.ring.centre[0], cy: c.ring.centre[1], rx: c.ring.rx, ry: c.ring.ry }
+          : null,
+      annuli: (c.shapes ?? [])
+        .filter((sh) => sh.outer && sh.inner)
+        .map((sh) => ({
+          cx: sh.centre[0],
+          cy: sh.centre[1],
+          orx: sh.outer.rx,
+          ory: sh.outer.ry,
+          irx: sh.inner.rx,
+          iry: sh.inner.ry,
+          fill: sh.colour,
+        })),
+      shadow: c.treatment?.shadow ?? null,
+      typeColour: c.typeColour ?? null,
+      arcSize: c.typePath || c.ring ? (size ? size / W : 0.05) : null,
       arcFamily: assigned ? row.family : null,
       arcWeight: assigned ? row.weight : null,
       arcStretch: assigned ? row.wdth : null,
