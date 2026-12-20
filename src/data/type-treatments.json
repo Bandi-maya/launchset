@@ -1,0 +1,236 @@
+[
+ {
+  "template": "atlas",
+  "kind": "poster word",
+  "face": "grotesque bold",
+  "case": "uppercase",
+  "scale": "0.75",
+  "crop": "left edge, bottom",
+  "copy_shape": "one word"
+ },
+ {
+  "template": "bloom",
+  "kind": "sentence block + rule",
+  "face": "serif italic",
+  "case": "sentence case",
+  "scale": "0.55",
+  "crop": "none",
+  "copy_shape": "5-6 words, break after first two"
+ },
+ {
+  "template": "tandem",
+  "kind": "stacked grotesque",
+  "face": "grotesque heavy",
+  "case": "sentence case",
+  "scale": "0.55",
+  "crop": "none",
+  "copy_shape": "3 short stacked lines"
+ },
+ {
+  "template": "ledger",
+  "kind": "small caps over rule",
+  "face": "sans caps",
+  "case": "uppercase",
+  "scale": "0.22",
+  "crop": "none",
+  "copy_shape": "2-4 words"
+ },
+ {
+  "template": "halo",
+  "kind": "single line",
+  "face": "sans bold",
+  "case": "sentence case",
+  "scale": "0.5",
+  "crop": "none",
+  "copy_shape": "4-6 words"
+ },
+ {
+  "template": "monolith",
+  "kind": "split word",
+  "face": "grotesque heavy",
+  "case": "uppercase",
+  "scale": "0.8 total",
+  "crop": "split around device",
+  "copy_shape": "two words, one each side"
+ },
+ {
+  "template": "stack",
+  "kind": "stacked sentence",
+  "face": "sans bold",
+  "case": "sentence case",
+  "scale": "0.45",
+  "crop": "none",
+  "copy_shape": "3 short lines"
+ },
+ {
+  "template": "frame",
+  "kind": "vertical caps",
+  "face": "condensed",
+  "case": "uppercase",
+  "scale": "0.07 column",
+  "crop": "right margin, runs off top",
+  "copy_shape": "2-4 words"
+ },
+ {
+  "template": "orbit",
+  "kind": "serif sentence",
+  "face": "serif italic",
+  "case": "sentence case",
+  "scale": "0.5",
+  "crop": "none",
+  "copy_shape": "4-6 words"
+ },
+ {
+  "template": "column",
+  "kind": "vertical column",
+  "face": "grotesque bold",
+  "case": "uppercase",
+  "scale": "0.12 column",
+  "crop": "right, full height",
+  "copy_shape": "3-5 words"
+ },
+ {
+  "template": "quarry",
+  "kind": "numeral + label",
+  "face": "grotesque numeral",
+  "case": "uppercase label",
+  "scale": "0.5",
+  "crop": "none",
+  "copy_shape": "number then 2-3 words"
+ },
+ {
+  "template": "drift",
+  "kind": "lowercase lines",
+  "face": "sans",
+  "case": "lowercase",
+  "scale": "0.5",
+  "crop": "none",
+  "copy_shape": "4-6 words, lowercase"
+ },
+ {
+  "template": "poster",
+  "kind": "caps in circle mask",
+  "face": "grotesque bold",
+  "case": "uppercase",
+  "scale": "0.5",
+  "crop": "masked by circle",
+  "copy_shape": "two words"
+ },
+ {
+  "template": "relay",
+  "kind": "single line caps",
+  "face": "sans caps",
+  "case": "uppercase",
+  "scale": "0.3",
+  "crop": "none",
+  "copy_shape": "3-5 words"
+ },
+ {
+  "template": "chorus",
+  "kind": "serif + label",
+  "face": "serif italic",
+  "case": "sentence case",
+  "scale": "0.4",
+  "crop": "none",
+  "copy_shape": "4-5 words"
+ },
+ {
+  "template": "meridian",
+  "kind": "numeral",
+  "face": "grotesque numeral",
+  "case": "n/a",
+  "scale": "0.45",
+  "crop": "none",
+  "copy_shape": "a number, one decimal"
+ },
+ {
+  "template": "loom",
+  "kind": "label",
+  "face": "serif small caps",
+  "case": "uppercase",
+  "scale": "0.25",
+  "crop": "none",
+  "copy_shape": "2-3 words"
+ },
+ {
+  "template": "foundry",
+  "kind": "outlined display",
+  "face": "outlined grotesque",
+  "case": "uppercase",
+  "scale": "0.6",
+  "crop": "none",
+  "copy_shape": "2-3 words"
+ },
+ {
+  "template": "mosaic",
+  "kind": "small caps",
+  "face": "sans caps",
+  "case": "uppercase",
+  "scale": "0.3",
+  "crop": "none",
+  "copy_shape": "3-4 words"
+ },
+ {
+  "template": "signal",
+  "kind": "caps in colour bar",
+  "face": "grotesque bold",
+  "case": "uppercase",
+  "scale": "0.8",
+  "crop": "bar crosses card",
+  "copy_shape": "3-4 words"
+ },
+ {
+  "template": "terrace",
+  "kind": "serif lines",
+  "face": "serif",
+  "case": "sentence case",
+  "scale": "0.45",
+  "crop": "none",
+  "copy_shape": "3 lines, 6-8 words"
+ },
+ {
+  "template": "patch",
+  "kind": "two lines",
+  "face": "sans bold",
+  "case": "sentence case",
+  "scale": "0.5",
+  "crop": "none",
+  "copy_shape": "4-5 words"
+ },
+ {
+  "template": "pulse",
+  "kind": "caps two lines",
+  "face": "grotesque bold",
+  "case": "uppercase",
+  "scale": "0.55",
+  "crop": "none",
+  "copy_shape": "3-4 words"
+ },
+ {
+  "template": "veil",
+  "kind": "wide tracked caps",
+  "face": "sans caps wide",
+  "case": "uppercase",
+  "scale": "0.35",
+  "crop": "none",
+  "copy_shape": "3 words"
+ },
+ {
+  "template": "atelier",
+  "kind": "serif display",
+  "face": "serif",
+  "case": "sentence case",
+  "scale": "0.45",
+  "crop": "none",
+  "copy_shape": "6-8 words, 3 lines"
+ },
+ {
+  "template": "cascade",
+  "kind": "mono label",
+  "face": "mono",
+  "case": "uppercase",
+  "scale": "0.3",
+  "crop": "none",
+  "copy_shape": "2-3 words"
+ }
+]

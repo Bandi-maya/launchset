@@ -1,0 +1,8 @@
+node_modules
+dist
+shots
+tmp
+fixtures
+*.mjs
+.DS_Store
+refs27

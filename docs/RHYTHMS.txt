@@ -1,0 +1,185 @@
+TEMPLATE RHYTHMS: 26 templates, five slides each.
+
+The order is fixed. Every slide inside a template is its own composition: the device count, alignment and crop change from slide to slide while the template's headline and background treatments stay recognisable.
+
+01 Atlas  [Alternate]
+    S1  Cover: device right, type left
+    S2  Mirror: device left, type right, same scale
+    S3  Type only: full-bleed statement line on the bare background
+    S4  Detail: one screen cropped, caption bottom left
+    S5  End card: device centred small, one line above, icon and name below
+
+02 Bloom  [Editorial]
+    S1  Type only: headline on the bare background, no device
+    S2  Device small in the right margin, type left
+    S3  Device across the lower half, type above
+    S4  Pull-quote line with a small device bottom right
+    S5  End card: centred icon, name, one line
+
+03 Tandem  [Escalate]
+    S1  One device small and high, type below
+    S2  Two devices side by side, type above
+    S3  Three devices overlapping, type set inline between them
+    S4  One device cropped by the bottom edge, type at the top
+    S5  End card: type only, no device, icon and one line
+
+04 Ledger  [Tiles]
+    S1  Two tiles split vertically, one screen each
+    S2  Four tiles in a grid, one caption
+    S3  One tile enlarged to two thirds, two small tiles stacked beside
+    S4  Two detail crops side by side with a caption row
+    S5  End card: one full-width tile, icon and name
+
+05 Halo  [Descend]
+    S1  Device top-heavy, cropped by the top edge, type bottom
+    S2  Device bottom, type top, same scale
+    S3  Device rotated left, type right
+    S4  Device rotated right, type left
+    S5  End card: device centred upright, type above and below
+
+06 Monolith  [Alternate]
+    S1  Cover: device right, type left
+    S2  Mirror: device left, type right, same scale
+    S3  Type only: full-bleed statement line on the bare background
+    S4  Detail: one screen cropped, caption bottom left
+    S5  End card: device centred small, one line above, icon and name below
+
+07 Stack  [Escalate]
+    S1  One device small and high, type below
+    S2  Two devices side by side, type above
+    S3  Three devices overlapping, type set inline between them
+    S4  One device cropped by the bottom edge, type at the top
+    S5  End card: type only, no device, icon and one line
+
+08 Frame  [Editorial]
+    S1  Type only: headline on the bare background, no device
+    S2  Device small in the right margin, type left
+    S3  Device across the lower half, type above
+    S4  Pull-quote line with a small device bottom right
+    S5  End card: centred icon, name, one line
+
+09 Orbit  [Film]
+    S1  Five-screen strip across the bottom, type top
+    S2  One chosen screen large, type beside it
+    S3  Crop of that screen, caption underneath
+    S4  Pair of screens, type between them
+    S5  End card: the strip again at small scale, icon and name
+
+10 Column  [Descend]
+    S1  Device top-heavy, cropped by the top edge, type bottom
+    S2  Device bottom, type top, same scale
+    S3  Device rotated left, type right
+    S4  Device rotated right, type left
+    S5  End card: device centred upright, type above and below
+
+11 Quarry  [Tiles]
+    S1  Two tiles split vertically, one screen each
+    S2  Four tiles in a grid, one caption
+    S3  One tile enlarged to two thirds, two small tiles stacked beside
+    S4  Two detail crops side by side with a caption row
+    S5  End card: one full-width tile, icon and name
+
+12 Drift  [Escalate]
+    S1  One device small and high, type below
+    S2  Two devices side by side, type above
+    S3  Three devices overlapping, type set inline between them
+    S4  One device cropped by the bottom edge, type at the top
+    S5  End card: type only, no device, icon and one line
+
+13 Poster  [Editorial]
+    S1  Type only: headline on the bare background, no device
+    S2  Device small in the right margin, type left
+    S3  Device across the lower half, type above
+    S4  Pull-quote line with a small device bottom right
+    S5  End card: centred icon, name, one line
+
+14 Relay  [Film]
+    S1  Five-screen strip across the bottom, type top
+    S2  One chosen screen large, type beside it
+    S3  Crop of that screen, caption underneath
+    S4  Pair of screens, type between them
+    S5  End card: the strip again at small scale, icon and name
+
+15 Chorus  [Escalate]
+    S1  One device small and high, type below
+    S2  Two devices side by side, type above
+    S3  Three devices overlapping, type set inline between them
+    S4  One device cropped by the bottom edge, type at the top
+    S5  End card: type only, no device, icon and one line
+
+16 Meridian  [Alternate]
+    S1  Cover: device right, type left
+    S2  Mirror: device left, type right, same scale
+    S3  Type only: full-bleed statement line on the bare background
+    S4  Detail: one screen cropped, caption bottom left
+    S5  End card: device centred small, one line above, icon and name below
+
+17 Loom  [Descend]
+    S1  Device top-heavy, cropped by the top edge, type bottom
+    S2  Device bottom, type top, same scale
+    S3  Device rotated left, type right
+    S4  Device rotated right, type left
+    S5  End card: device centred upright, type above and below
+
+18 Foundry  [Alternate]
+    S1  Cover: device right, type left
+    S2  Mirror: device left, type right, same scale
+    S3  Type only: full-bleed statement line on the bare background
+    S4  Detail: one screen cropped, caption bottom left
+    S5  End card: device centred small, one line above, icon and name below
+
+19 Mosaic  [Tiles]
+    S1  Two tiles split vertically, one screen each
+    S2  Four tiles in a grid, one caption
+    S3  One tile enlarged to two thirds, two small tiles stacked beside
+    S4  Two detail crops side by side with a caption row
+    S5  End card: one full-width tile, icon and name
+
+20 Signal  [Editorial]
+    S1  Type only: headline on the bare background, no device
+    S2  Device small in the right margin, type left
+    S3  Device across the lower half, type above
+    S4  Pull-quote line with a small device bottom right
+    S5  End card: centred icon, name, one line
+
+21 Terrace  [Descend]
+    S1  Device top-heavy, cropped by the top edge, type bottom
+    S2  Device bottom, type top, same scale
+    S3  Device rotated left, type right
+    S4  Device rotated right, type left
+    S5  End card: device centred upright, type above and below
+
+22 Patch  [Film]
+    S1  Five-screen strip across the bottom, type top
+    S2  One chosen screen large, type beside it
+    S3  Crop of that screen, caption underneath
+    S4  Pair of screens, type between them
+    S5  End card: the strip again at small scale, icon and name
+
+23 Pulse  [Tiles]
+    S1  Two tiles split vertically, one screen each
+    S2  Four tiles in a grid, one caption
+    S3  One tile enlarged to two thirds, two small tiles stacked beside
+    S4  Two detail crops side by side with a caption row
+    S5  End card: one full-width tile, icon and name
+
+24 Veil  [Escalate]
+    S1  One device small and high, type below
+    S2  Two devices side by side, type above
+    S3  Three devices overlapping, type set inline between them
+    S4  One device cropped by the bottom edge, type at the top
+    S5  End card: type only, no device, icon and one line
+
+25 Atelier  [Editorial]
+    S1  Type only: headline on the bare background, no device
+    S2  Device small in the right margin, type left
+    S3  Device across the lower half, type above
+    S4  Pull-quote line with a small device bottom right
+    S5  End card: centred icon, name, one line
+
+26 Cascade  [Alternate]
+    S1  Cover: device right, type left
+    S2  Mirror: device left, type right, same scale
+    S3  Type only: full-bleed statement line on the bare background
+    S4  Detail: one screen cropped, caption bottom left
+    S5  End card: device centred small, one line above, icon and name below

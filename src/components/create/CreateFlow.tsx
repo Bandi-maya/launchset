@@ -1,0 +1,293 @@
+import { useMemo, useState } from 'react'
+import { ArrowLeft, ArrowRight, Check, ShieldCheck } from 'lucide-react'
+import type { DeviceClass, Doc, FormatId, ImageMeta } from '../../types'
+import { useStore } from '../../state/store'
+import { Button, cn, useToast } from '../ui/ui'
+import { StepCreate, CREATE_TYPES, type CreateType } from './StepCreate'
+import { StepInputs } from './StepInputs'
+import { StepDetails } from './StepDetails'
+import { StepSetup } from './StepSetup'
+import { newDoc, screensFrom } from '../../lib/project'
+import { readIntent, type Intent } from '../../lib/intent'
+import { aggregatePlatform, detectDeviceClass, MAX_FILES, MIN_FILES } from '../../lib/image'
+import { applyHeadlines } from '../../lib/copy'
+import { takeSeed } from '../../lib/seed'
+import { TEMPLATE_BY_ID, RHYTHM_LAYOUTS, paletteFromRoles, fontIdFor } from '../../data/templates'
+
+const STEPS = ['Create', 'Inputs', 'Details', 'Setup'] as const
+
+export function CreateFlow({
+  onOpenEditor,
+  onExit,
+}: {
+  onOpenEditor: (id: string, area?: string) => void
+  onExit: () => void
+}) {
+  const store = useStore()
+  const toast = useToast()
+  const [seeded] = useState(() => takeSeed())
+  const [step, setStep] = useState(seeded?.image ? 1 : 0)
+  const [prompt, setPrompt] = useState('')
+  const [type, setType] = useState<CreateType>('screenshots')
+  const [typeMenu, setTypeMenu] = useState(false)
+  const [intent, setIntent] = useState<Intent>({ matched: [] })
+  const [images, setImages] = useState<ImageMeta[]>(seeded?.image ? [seeded.image] : [])
+  const [deviceClass, setDeviceClass] = useState<DeviceClass | null>(null)
+  const [draft, setDraft] = useState<Doc | null>(null)
+
+  const imageMap = useMemo(() => Object.fromEntries(images.map((i) => [i.id, i])), [images])
+
+  const applyIntent = (patch: Partial<Doc>): Partial<Doc> => {
+    const next = { ...patch }
+    if (intent.layoutId) next.layoutId = intent.layoutId
+    if (intent.paletteId) next.paletteId = intent.paletteId
+    if (intent.fontId) next.fontId = intent.fontId
+    if (intent.gradient !== undefined) next.gradient = intent.gradient
+    return next
+  }
+
+  const buildDraft = (): Doc => {
+    const platform = aggregatePlatform(images)
+    const template = seeded ? TEMPLATE_BY_ID[seeded.templateId] : undefined
+    const klass = deviceClass ?? detectDeviceClass(images)
+    const formatForClass =
+      klass === 'tablet' ? (platform === 'android' ? 'android-10' : 'ipad-13') : klass === 'desktop' ? 'x-post' : undefined
+    const styled: Partial<Doc> = template
+      ? {
+          layoutId: RHYTHM_LAYOUTS[template.rhythm][0],
+          paletteId: 'custom',
+          customPalette: paletteFromRoles(template),
+          fontId: fontIdFor(template.head),
+          gradient: template.field === 'gradient-v' || template.field === 'vignette',
+          deviceStyle: template.device.shape === 'none' ? 'bare' : 'framed',
+          templateId: template.id,
+          name: template.name,
+        }
+      : {}
+    const base = newDoc({ appName: '', prompt, platform, images })
+    if (draft) {
+      return {
+        ...draft,
+        ...applyIntent({}),
+        ...styled,
+        platform,
+        deviceClass: klass,
+        ...(formatForClass ? { formatId: formatForClass as FormatId } : {}),
+        screens: screensFrom(images).map((s, i) => ({
+          ...s,
+          headline: draft.screens[i]?.headline ?? template?.sample.headlines[i % 5] ?? s.headline,
+          layoutId: template ? RHYTHM_LAYOUTS[template.rhythm][i % 5] : s.layoutId,
+        })),
+      }
+    }
+    const built = {
+      ...base,
+      ...applyIntent({}),
+      ...styled,
+      deviceClass: klass,
+      ...(formatForClass ? { formatId: formatForClass as FormatId } : {}),
+    }
+    if (template) {
+      built.screens = built.screens.map((s, i) => ({
+        ...s,
+        layoutId: RHYTHM_LAYOUTS[template.rhythm][i % 5],
+        headline: template.sample.headlines[i % 5],
+      }))
+    }
+    if (seeded?.headline && built.screens[0]) {
+      built.screens = built.screens.map((s, i) => (i === 0 ? { ...s, headline: seeded.headline! } : s))
+    }
+    return built
+  }
+
+  const patchDraft = (patch: Partial<Doc>) => setDraft((d) => (d ? { ...d, ...patch } : d))
+
+  const canContinue = () => {
+    if (step === 0) return Boolean(type)
+    if (step === 1) return images.length >= MIN_FILES && images.length <= MAX_FILES
+    if (step === 2) return Boolean(draft)
+    return Boolean(draft)
+  }
+
+  const next = () => {
+    if (step === 1) {
+      const built = buildDraft()
+      setDraft(built)
+      setStep(2)
+      return
+    }
+    if (step === 2 && draft) {
+      const lines = applyHeadlines(draft, draft.screens.length)
+      setDraft({
+        ...draft,
+        screens: draft.screens.map((s, i) => ({
+          ...s,
+          headline: lines[i]?.headline ?? s.headline,
+          sub: lines[i]?.sub || s.sub,
+        })),
+      })
+      setStep(3)
+      return
+    }
+    if (step === 3) {
+      if (!draft) return
+      const finalDoc: Doc = { ...draft, updatedAt: new Date().toISOString() }
+      void store.start(finalDoc, imageMap).then((id) => {
+        toast('Project saved on this device', 'success')
+        onOpenEditor(id, type === 'screenshots' ? undefined : type)
+      })
+      return
+    }
+    setStep((s) => Math.min(3, s + 1))
+  }
+
+  const back = () => setStep((s) => Math.max(0, s - 1))
+
+  const hint = () => {
+    if (step === 0) return type ? 'Screenshot layouts selected' : 'Pick a project type to continue'
+    if (step === 1)
+      return images.length >= MIN_FILES
+        ? `${images.length} screens ready`
+        : `${Math.max(0, MIN_FILES - images.length)} more to reach the minimum of ${MIN_FILES}`
+    if (step === 2) return 'Writes a headline per screen from your app name, category and context'
+    return 'Opens the editor with your set'
+  }
+
+  return (
+    <div className="flex min-h-dvh flex-col bg-[#f5f5f7]">
+      <header className="sticky top-0 z-30 border-b border-[#e2e8f0] bg-white/85 backdrop-blur-xl">
+        <div className="mx-auto flex h-14 max-w-[1200px] items-center gap-3 px-4 sm:h-16 sm:px-6">
+          <button onClick={onExit} className="flex items-center gap-2 rounded-lg px-1 py-1 hover:bg-[#f1f5f9]" aria-label="Back to projects">
+            <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#0f172a]">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden>
+                <path d="M8 5.5l10 6.5-10 6.5z" fill="#fff" />
+              </svg>
+            </span>
+            <span className="text-[14px] font-semibold tracking-[-0.01em] text-[#0f172a]">
+              Launch<span className="text-[#2563eb]">set</span>
+            </span>
+          </button>
+          <span className="hidden h-5 w-px bg-[#e2e8f0] sm:block" />
+          <span className="hidden text-[13px] font-medium text-[#475569] sm:block">Create new project</span>
+          <div className="ml-auto flex items-center gap-1.5 rounded-full border border-[#e2e8f0] bg-white px-2.5 py-1">
+            <ShieldCheck size={13} className="text-[#15803d]" aria-hidden />
+            <span className="text-[11px] font-medium text-[#475569]">Runs in your browser</span>
+          </div>
+        </div>
+      </header>
+
+      <div className="mx-auto w-full max-w-[1200px] px-4 pt-4 sm:px-6">
+        <ol className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:justify-center" aria-label="Progress">
+          {STEPS.map((label, i) => {
+            const state = i === step ? 'current' : i < step ? 'done' : 'todo'
+            return (
+              <li key={label} className="relative flex items-center gap-1.5">
+                <button
+                  onClick={() => {
+                    if (i === 0) setTypeMenu((v) => !v)
+                    else if (i < step) setStep(i)
+                  }}
+                  aria-expanded={i === 0 ? typeMenu : undefined}
+                  aria-label={i === 0 ? `${CREATE_TYPES.find((t) => t.id === type)?.label ?? label}, change creation type` : label}
+                  className={cn(
+                    'flex h-7 items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 text-[11.5px] font-medium transition-colors',
+                    state === 'current' && 'bg-[#2563eb] text-white',
+                    state === 'done' && 'bg-[#eff6ff] text-[#2563eb]',
+                    state === 'todo' && 'bg-[#eef1f5] text-[#64748b]',
+                  )}
+                  aria-current={state === 'current' ? 'step' : undefined}
+                >
+                  {state === 'done' ? (
+                    <Check size={11} strokeWidth={3} aria-hidden />
+                  ) : (
+                    <span className={cn('text-[10px] tabular-nums', state === 'todo' && 'opacity-70')}>{i + 1}</span>
+                  )}
+                  {i === 0 ? CREATE_TYPES.find((t) => t.id === type)?.label ?? label : label}
+                  {i === 0 ? <span aria-hidden className="ml-0.5 text-[9px]">▾</span> : null}
+                </button>
+                {i === 0 && typeMenu ? (
+                  <div className="absolute z-40 mt-1 w-[220px] rounded-xl border border-[#e2e8f0] bg-white p-1 shadow-[0_16px_40px_-16px_rgba(15,23,42,0.35)]" style={{ top: '100%' }}>
+                    {CREATE_TYPES.map((t) => (
+                      <button
+                        key={t.id}
+                        onClick={() => {
+                          setType(t.id)
+                          setTypeMenu(false)
+                        }}
+                        className={cn(
+                          'flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-[11.5px]',
+                          t.id === type ? 'bg-[#eff6ff] font-medium text-[#1e3a8a]' : 'text-[#334155] hover:bg-[#f8fafc]',
+                        )}
+                      >
+                        {t.label}
+                        {t.id === type ? <Check size={11} aria-hidden /> : null}
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+                {i < STEPS.length - 1 && <span className="h-px w-3 bg-[#dbe1e9] sm:w-5" aria-hidden />}
+              </li>
+            )
+          })}
+        </ol>
+      </div>
+
+      <main className="flex-1">
+        {step === 0 && (
+          <StepCreate
+            prompt={prompt}
+            onPrompt={(value) => {
+              setPrompt(value)
+              setIntent(readIntent(value))
+              if (value.trim()) setIntent(readIntent(value))
+            }}
+            intent={intent}
+            onClearIntent={() => {
+              setIntent({ matched: [] })
+              setPrompt('')
+            }}
+            onSubmitPrompt={() => {
+              setIntent(readIntent(prompt))
+              setStep(1)
+            }}
+          />
+        )}
+        {step === 1 && (
+          <StepInputs
+            images={images}
+            onChange={setImages}
+            onError={(m) => toast(m, 'error')}
+            deviceClass={deviceClass ?? detectDeviceClass(images)}
+            onDeviceClass={setDeviceClass}
+          />
+        )}
+        {step === 2 && draft && (
+          <StepDetails draft={draft} onPatch={patchDraft} />
+        )}
+        {step === 3 && draft && (
+          <StepSetup
+            draft={draft}
+            onFormat={(id: FormatId) => patchDraft({ formatId: id })}
+            onGradient={(v) => patchDraft({ gradient: v })}
+            onLocales={(locales) => patchDraft({ locales })}
+            onPatch={patchDraft}
+          />
+        )}
+      </main>
+
+      <div className="sticky bottom-0 z-30 border-t border-[#e2e8f0] bg-white/90 backdrop-blur-xl">
+        <div className="mx-auto flex max-w-[1200px] items-center gap-3 px-4 py-3 sm:px-6">
+          <Button variant="ghost" onClick={back} disabled={step === 0} className="shrink-0">
+            <ArrowLeft size={14} aria-hidden />
+            Back
+          </Button>
+          <p className="hidden flex-1 truncate text-[11.5px] text-[#64748b] sm:block">{hint()}</p>
+          <Button variant="primary" onClick={next} disabled={!canContinue()} className="ml-auto sm:ml-0">
+            {step === 3 ? 'Open editor' : step === 2 ? 'Generate screenshots' : 'Continue'}
+            <ArrowRight size={14} aria-hidden />
+          </Button>
+        </div>
+      </div>
+    </div>
+  )
+}

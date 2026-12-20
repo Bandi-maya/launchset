@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2362" height="3050" viewBox="0 0 2362 3050"
+     role="img" aria-label="iPad 13 inch, portrait frame, transparent screen">
+  <title>iPad 13&quot; device frame, transparent screen</title>
+  <defs>
+    <linearGradient id="ipad-13-body" x1="0" y1="0" x2="0.72" y2="1"><stop offset="0" stop-color="#565c66"/><stop offset="0.07" stop-color="#31363d"/><stop offset="0.3" stop-color="#3d434b"/><stop offset="0.55" stop-color="#2a2e34"/><stop offset="0.8" stop-color="#232730"/><stop offset="1" stop-color="#14161a"/></linearGradient>
+    <linearGradient id="ipad-13-rim" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.16" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="ipad-13-button" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#585f68"/>
+      <stop offset="0.55" stop-color="#2c3138"/>
+      <stop offset="1" stop-color="#191c21"/>
+    </linearGradient>
+    <linearGradient id="ipad-13-seat" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#05060a"/>
+      <stop offset="1" stop-color="#0d1015"/>
+    </linearGradient>
+    <filter id="ipad-13-shadow" x="-20%" y="-15%" width="140%" height="132%"
+            color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="19.3" stdDeviation="22.7"
+                    flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <clipPath id="ipad-13-screen-clip">
+      <rect x="149" y="149" width="2064"
+            height="2752" rx="111"/>
+    </clipPath>
+  </defs>
+  <defs>
+    <clipPath id="ipad-13-screen-clip">
+      <rect x="149" y="149" width="2064" height="2752" rx="111"/>
+    </clipPath>
+    <mask id="ipad-13-hole-mask" maskUnits="userSpaceOnUse" x="0" y="0"
+          width="2362" height="3050">
+      <rect x="0" y="0" width="2362" height="3050" fill="#ffffff"/>
+      <rect x="149" y="149" width="2064" height="2752"
+            rx="111" fill="#000000"/>
+    </mask>
+  </defs>
+  <g mask="url(#ipad-13-hole-mask)">
+    <g id="ipad-13-shadow">
+      <rect x="87" y="87" width="2188" height="2876"
+            rx="173" fill="#000000" filter="url(#ipad-13-shadow)"/>
+    </g>
+    <g id="ipad-13-buttons">
+    <rect x="2269" y="260" width="16" height="144" rx="8" fill="url(#ipad-13-button)"/>
+    <rect x="2269" y="260" width="16" height="144" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="2269" y="461" width="16" height="101" rx="8" fill="url(#ipad-13-button)"/>
+    <rect x="2269" y="461" width="16" height="101" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="2269" y="590" width="16" height="101" rx="8" fill="url(#ipad-13-button)"/>
+    <rect x="2269" y="590" width="16" height="101" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    </g>
+    <g id="ipad-13-body">
+      <rect x="87" y="87" width="2188" height="2876"
+            rx="173" fill="url(#ipad-13-body)"/>
+      <rect x="87" y="87" width="2188" height="2876"
+            rx="173" fill="none" stroke="url(#ipad-13-rim)" stroke-width="2"/>
+      <rect x="89" y="89" width="2184"
+            height="2872" rx="171" fill="none"
+            stroke="#000000" stroke-opacity="0.5" stroke-width="1.5"/>
+      <rect x="145" y="145" width="2072" height="2760"
+            rx="115" fill="url(#ipad-13-seat)"/>
+    </g>
+  </g>
+  <!-- inner glass hairline, above the hole -->
+  <rect id="ipad-13-screen-edge" x="151" y="151" width="2060"
+        height="2748" rx="109" fill="none" stroke="#ffffff"
+        stroke-opacity="0.07" stroke-width="1.5"/>
+  <g id="ipad-13-screen-overlay">
+    <g id="ipad-13-front-camera">
+      <circle cx="2244" cy="1525" r="7" fill="#08090c"/>
+      <circle cx="2244" cy="1525" r="7" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

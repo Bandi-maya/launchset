@@ -1,0 +1,39 @@
+PHOTOGRAPHS SUPPLIED WITH THIS KIT
+
+Four templates are photography-led. One real photograph is supplied for each, all CC0 (public domain dedication), free for commercial use, no attribution required (credited here anyway). Nothing paid, nothing AI-generated.
+
+Template 02 Bloom
+  file        photos/bloom.jpg
+  title       Canvas shadows, Alcazaba gardens, Almeria, Spain
+  creator     Jebulon
+  licence     CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  source page https://commons.wikimedia.org/wiki/File:Canvas_shadows,_Alcazaba_gardens,_Almeria,_Spain.jpg
+  direct file https://upload.wikimedia.org/wikipedia/commons/5/55/Canvas_shadows%2C_Alcazaba_gardens%2C_Almeria%2C_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  use         Background photograph behind the serif italic headline. Duotone to the template base (forest green and cream), light falloff kept.
+
+Template 13 Poster
+  file        photos/poster.jpg
+  title       Shadow on the Wall (Unsplash)
+  creator     Sam Burriss samburriss
+  licence     CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  source page https://commons.wikimedia.org/wiki/File:Shadow_on_the_Wall_(Unsplash).jpg
+  direct file https://upload.wikimedia.org/wikipedia/commons/d/d6/Shadow_on_the_Wall_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  use         Background photograph behind the masked circle. Kept warm grey with its hard shadow so the knockout reads.
+
+Template 17 Loom
+  file        photos/loom.jpg
+  title       Pottery and craft (Unsplash)
+  creator     Alex Jones alexjones
+  licence     CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  source page https://commons.wikimedia.org/wiki/File:Pottery_and_craft_(Unsplash).jpg
+  direct file https://upload.wikimedia.org/wikipedia/commons/4/41/Pottery_and_craft_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  use         Background photograph behind the hand-held device composition. Graded warm, shallow depth kept.
+
+Template 24 Veil
+  file        photos/veil.jpg
+  title       2006 November, fog in Strasbourg 10
+  creator     Syced
+  licence     CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  source page https://commons.wikimedia.org/wiki/File:2006_November,_fog_in_Strasbourg_10.jpg
+  direct file https://upload.wikimedia.org/wikipedia/commons/6/66/2006_November%2C_fog_in_Strasbourg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  use         Background photograph behind the ghosted device outline. Desaturated toward dusk blue, haze kept.

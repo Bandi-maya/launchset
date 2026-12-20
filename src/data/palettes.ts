@@ -1,0 +1,136 @@
+import type { Palette } from '../types'
+
+export const PALETTES: Palette[] = [
+  {
+    id: 'midnight',
+    name: 'Midnight',
+    bg: ['#0B0C10', '#1F2937'],
+    angle: 165,
+    ink: '#FFFFFF',
+    inkSoft: 'rgba(255,255,255,0.68)',
+    accent: '#60A5FA',
+    device: '#08090B',
+    glow: 'rgba(96,165,250,0.30)',
+    tone: 'dark',
+  },
+  {
+    id: 'porcelain',
+    name: 'Porcelain',
+    bg: ['#FFFFFF', '#EDF1F6'],
+    angle: 170,
+    ink: '#0F172A',
+    inkSoft: '#5B6577',
+    accent: '#2563EB',
+    device: '#111827',
+    glow: 'rgba(37,99,235,0.16)',
+    tone: 'light',
+  },
+  {
+    id: 'lagoon',
+    name: 'Lagoon',
+    bg: ['#0B3B4A', '#0E7490'],
+    angle: 160,
+    ink: '#ECFEFF',
+    inkSoft: 'rgba(236,254,255,0.72)',
+    accent: '#67E8F9',
+    device: '#062A36',
+    glow: 'rgba(103,232,249,0.30)',
+    tone: 'dark',
+  },
+  {
+    id: 'ember',
+    name: 'Ember',
+    bg: ['#4C1D0B', '#C2410C'],
+    angle: 155,
+    ink: '#FFF7ED',
+    inkSoft: 'rgba(255,247,237,0.74)',
+    accent: '#FDBA74',
+    device: '#2A1206',
+    glow: 'rgba(253,186,116,0.32)',
+    tone: 'dark',
+  },
+  {
+    id: 'forest',
+    name: 'Forest',
+    bg: ['#052E16', '#166534'],
+    angle: 165,
+    ink: '#F0FDF4',
+    inkSoft: 'rgba(240,253,244,0.72)',
+    accent: '#86EFAC',
+    device: '#04220F',
+    glow: 'rgba(134,239,172,0.26)',
+    tone: 'dark',
+  },
+  {
+    id: 'sand',
+    name: 'Sand',
+    bg: ['#FBF6F0', '#E8D9C5'],
+    angle: 175,
+    ink: '#3B2A1A',
+    inkSoft: '#6B5745',
+    accent: '#B45309',
+    device: '#2E2114',
+    glow: 'rgba(180,83,9,0.16)',
+    tone: 'light',
+  },
+  {
+    id: 'slate',
+    name: 'Slate',
+    bg: ['#0F172A', '#334155'],
+    angle: 160,
+    ink: '#F8FAFC',
+    inkSoft: 'rgba(248,250,252,0.70)',
+    accent: '#93C5FD',
+    device: '#080D18',
+    glow: 'rgba(147,197,253,0.26)',
+    tone: 'dark',
+  },
+  {
+    id: 'blush',
+    name: 'Blush',
+    bg: ['#FFF1F2', '#FECDD3'],
+    angle: 170,
+    ink: '#4C0519',
+    inkSoft: '#7F1D2E',
+    accent: '#BE123C',
+    device: '#2A0812',
+    glow: 'rgba(190,18,60,0.16)',
+    tone: 'light',
+  },
+  {
+    id: 'sky',
+    name: 'Sky',
+    bg: ['#EFF6FF', '#DBEAFE'],
+    angle: 175,
+    ink: '#0C1E3E',
+    inkSoft: '#3B5477',
+    accent: '#1D4ED8',
+    device: '#0C1E3E',
+    glow: 'rgba(37,99,235,0.18)',
+    tone: 'light',
+  },
+  {
+    id: 'graphite',
+    name: 'Graphite',
+    bg: ['#000000', '#1F2937'],
+    angle: 180,
+    ink: '#FFFFFF',
+    inkSoft: 'rgba(255,255,255,0.66)',
+    accent: '#A3A3A3',
+    device: '#000000',
+    glow: 'rgba(255,255,255,0.18)',
+    tone: 'dark',
+  },
+]
+
+export const PALETTE_BY_ID = Object.fromEntries(PALETTES.map((p) => [p.id, p])) as Record<string, Palette>
+
+export function resolvePalette(doc: { paletteId: string; customPalette: Palette | null }): Palette {
+  if (doc.paletteId === 'custom' && doc.customPalette) return doc.customPalette
+  return PALETTE_BY_ID[doc.paletteId] ?? PALETTES[0]
+}
+
+export function gradientCss(p: Palette, gradient: boolean): string {
+  if (!gradient) return p.bg[0]
+  return `linear-gradient(${p.angle}deg, ${p.bg[0]} 0%, ${p.bg[1]} 100%)`
+}

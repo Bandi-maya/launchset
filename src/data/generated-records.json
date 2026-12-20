@@ -1,0 +1,5794 @@
+[
+ {
+  "n": 27,
+  "name": "Plinth",
+  "surface": {
+   "kind": "flat",
+   "from": "#EFE7D8"
+  },
+  "roles": {
+   "base": "#EFE7D8",
+   "type": "#14110E",
+   "accent": "#B4643C",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "S",
+   "A",
+   "S",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Settle S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Settle S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Settle S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Settle S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Settle S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 28,
+  "name": "Edge",
+  "surface": {
+   "kind": "flat",
+   "from": "#C9CCCE"
+  },
+  "roles": {
+   "base": "#C9CCCE",
+   "type": "#14110E",
+   "accent": "#B6D42A",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "R",
+   "A",
+   "R",
+   "B",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Arrive S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Arrive S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Arrive S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Arrive S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Arrive S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": {
+   "edge": "left",
+   "visible": 0.6
+  },
+  "slideCrops": [
+   {
+    "edge": "left",
+    "outside": 0.5
+   },
+   null,
+   null,
+   null,
+   {
+    "edge": "right",
+    "outside": 0.5
+   }
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 29,
+  "name": "Rise",
+  "surface": {
+   "kind": "flat",
+   "from": "#12301F"
+  },
+  "roles": {
+   "base": "#12301F",
+   "type": "#F2EBDD",
+   "accent": "#D89A2B",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Climb S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Climb S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Climb S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Climb S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Climb S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   2,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   {
+    "edge": "bottom",
+    "visible": 0.3333333333333333
+   },
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 30,
+  "name": "Corner",
+  "surface": {
+   "kind": "flat",
+   "from": "#DCC8A8"
+  },
+  "roles": {
+   "base": "#DCC8A8",
+   "type": "#14110E",
+   "accent": "#A8501E",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "R",
+   "L",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Approach S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Approach S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Approach S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Approach S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Approach S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 31,
+  "name": "Table",
+  "surface": {
+   "kind": "flat",
+   "from": "#D9C4A0"
+  },
+  "roles": {
+   "base": "#D9C4A0",
+   "type": "#14110E",
+   "accent": "#93A38C",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "R",
+   "L",
+   "K",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Rotate S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Rotate S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Rotate S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Rotate S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Rotate S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 32,
+  "name": "Frost",
+  "surface": {
+   "kind": "flat",
+   "from": "#E9EDEF"
+  },
+  "roles": {
+   "base": "#E9EDEF",
+   "type": "#4A5A66",
+   "accent": "#2B4FB8",
+   "frame": "#4A5A66"
+  },
+  "placements": [
+   "L",
+   "C",
+   "O",
+   "K",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 33,
+  "name": "Pool",
+  "surface": {
+   "kind": "flat",
+   "from": "#1B2226"
+  },
+  "roles": {
+   "base": "#1B2226",
+   "type": "#F2EBDD",
+   "accent": "#157A78",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "L",
+   "S",
+   "L",
+   "S",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Mirror S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Mirror S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Mirror S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Mirror S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Mirror S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 34,
+  "name": "Hang",
+  "surface": {
+   "kind": "flat",
+   "from": "#F6F4F0"
+  },
+  "roles": {
+   "base": "#F6F4F0",
+   "type": "#14110E",
+   "accent": "#6E7040",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "R",
+   "S",
+   "L",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 35,
+  "name": "Many",
+  "surface": {
+   "kind": "flat",
+   "from": "#9A9A98"
+  },
+  "roles": {
+   "base": "#9A9A98",
+   "type": "#14110E",
+   "accent": "#E07A2B",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "L",
+   "A",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 9,
+    "arrangement": "grid",
+    "bodies": 9,
+    "comp": "Thin S1"
+   },
+   {
+    "slide": 6,
+    "arrangement": "grid",
+    "bodies": 6,
+    "comp": "Thin S2"
+   },
+   {
+    "slide": 4,
+    "arrangement": "grid",
+    "bodies": 4,
+    "comp": "Thin S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Thin S4"
+   },
+   {
+    "slide": 9,
+    "arrangement": "grid",
+    "bodies": 9,
+    "comp": "Thin S5"
+   }
+  ],
+  "deviceCounts": [
+   9,
+   6,
+   4,
+   1,
+   9
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 29,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 36,
+  "name": "Blowup",
+  "surface": {
+   "kind": "flat",
+   "from": "#121212"
+  },
+  "roles": {
+   "base": "#121212",
+   "type": "#F2EBDD",
+   "accent": "#C8232C",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "B",
+   "A",
+   "S",
+   "B",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "macro-crop",
+    "bodies": 1,
+    "comp": "Zoom S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "macro-crop",
+    "bodies": 1,
+    "comp": "Zoom S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "macro-crop",
+    "bodies": 1,
+    "comp": "Zoom S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "macro-crop",
+    "bodies": 1,
+    "comp": "Zoom S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "macro-crop",
+    "bodies": 1,
+    "comp": "Zoom S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 10,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 37,
+  "name": "Spine",
+  "surface": {
+   "kind": "flat",
+   "from": "#F2EBDD"
+  },
+  "roles": {
+   "base": "#F2EBDD",
+   "type": "#14110E",
+   "accent": "#3B3B8F",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "S",
+   "C",
+   "L",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Close S1"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Close S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Close S3"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Close S4"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Close S5"
+   }
+  ],
+  "deviceCounts": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 38,
+  "name": "Twin",
+  "surface": {
+   "kind": "flat",
+   "from": "#C3BDB4"
+  },
+  "roles": {
+   "base": "#C3BDB4",
+   "type": "#14110E",
+   "accent": "#157A78",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "L",
+   "B",
+   "A",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 2,
+    "arrangement": "stack",
+    "bodies": 2,
+    "comp": "Stack S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Stack S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Stack S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Stack S4"
+   },
+   {
+    "slide": 2,
+    "arrangement": "stack",
+    "bodies": 2,
+    "comp": "Stack S5"
+   }
+  ],
+  "deviceCounts": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 39,
+  "name": "Slant",
+  "surface": {
+   "kind": "flat",
+   "from": "#B4643C"
+  },
+  "roles": {
+   "base": "#B4643C",
+   "type": "#F4E9D4",
+   "accent": "#5A2A44",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "L",
+   "A",
+   "C",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 2,
+    "arrangement": "diagonal",
+    "bodies": 2,
+    "comp": "Slide S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "diagonal",
+    "bodies": 1,
+    "comp": "Slide S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "diagonal",
+    "bodies": 1,
+    "comp": "Slide S3"
+   },
+   {
+    "slide": 2,
+    "arrangement": "diagonal",
+    "bodies": 2,
+    "comp": "Slide S4"
+   },
+   {
+    "slide": 2,
+    "arrangement": "diagonal",
+    "bodies": 2,
+    "comp": "Slide S5"
+   }
+  ],
+  "deviceCounts": [
+   2,
+   1,
+   1,
+   2,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 8,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 40,
+  "name": "Depth",
+  "surface": {
+   "kind": "flat",
+   "from": "#33475E"
+  },
+  "roles": {
+   "base": "#33475E",
+   "type": "#F4E9D4",
+   "accent": "#D89A2B",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "L",
+   "K",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Focus S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Focus S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Focus S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Focus S4"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Focus S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   2,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 41,
+  "name": "Turn",
+  "surface": {
+   "kind": "flat",
+   "from": "#DCEFE4"
+  },
+  "roles": {
+   "base": "#DCEFE4",
+   "type": "#14110E",
+   "accent": "#E2604A",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "R",
+   "L",
+   "B",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Flip S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Flip S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Flip S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "pair",
+    "bodies": 1,
+    "comp": "Flip S4"
+   },
+   {
+    "slide": 2,
+    "arrangement": "pair",
+    "bodies": 2,
+    "comp": "Flip S5"
+   }
+  ],
+  "deviceCounts": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 42,
+  "name": "Fan",
+  "surface": {
+   "kind": "flat",
+   "from": "#F4E9D4"
+  },
+  "roles": {
+   "base": "#F4E9D4",
+   "type": "#14110E",
+   "accent": "#A44A32",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "L",
+   "C",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Spread S1"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Spread S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "fan",
+    "bodies": 2,
+    "comp": "Spread S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Spread S4"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Spread S5"
+   }
+  ],
+  "deviceCounts": [
+   3,
+   3,
+   2,
+   3,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 14,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 43,
+  "name": "Shuffle",
+  "surface": {
+   "kind": "flat",
+   "from": "#2A2A2C"
+  },
+  "roles": {
+   "base": "#2A2A2C",
+   "type": "#F2EBDD",
+   "accent": "#B6D42A",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "R",
+   "L",
+   "A",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 3,
+    "arrangement": "stack",
+    "bodies": 3,
+    "comp": "Deal S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Deal S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Deal S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "stack",
+    "bodies": 1,
+    "comp": "Deal S4"
+   },
+   {
+    "slide": 3,
+    "arrangement": "stack",
+    "bodies": 3,
+    "comp": "Deal S5"
+   }
+  ],
+  "deviceCounts": [
+   3,
+   1,
+   1,
+   1,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 44,
+  "name": "Steps",
+  "surface": {
+   "kind": "flat",
+   "from": "#D8C6A6"
+  },
+  "roles": {
+   "base": "#D8C6A6",
+   "type": "#14110E",
+   "accent": "#1B2A4A",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "B",
+   "A",
+   "B",
+   "L",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Rise S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Rise S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Rise S3"
+   },
+   {
+    "slide": 2,
+    "arrangement": "row",
+    "bodies": 2,
+    "comp": "Rise S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Rise S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 6,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 45,
+  "name": "Carousel",
+  "surface": {
+   "kind": "flat",
+   "from": "#0F3A3A"
+  },
+  "roles": {
+   "base": "#0F3A3A",
+   "type": "#F4E9D4",
+   "accent": "#D8C6A6",
+   "frame": "#F4E9D4"
+  },
+  "placements": [
+   "L",
+   "L",
+   "R",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Revolve S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Revolve S2"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Revolve S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Revolve S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Revolve S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   5,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 46,
+  "name": "Exit",
+  "surface": {
+   "kind": "flat",
+   "from": "#F6F4F0"
+  },
+  "roles": {
+   "base": "#F6F4F0",
+   "type": "#14110E",
+   "accent": "#6A3FB5",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "L",
+   "L",
+   "L",
+   "C",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Recede S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Recede S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Recede S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Recede S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Recede S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 47,
+  "name": "Pyramid",
+  "surface": {
+   "kind": "flat",
+   "from": "#FAF7F2"
+  },
+  "roles": {
+   "base": "#FAF7F2",
+   "type": "#14110E",
+   "accent": "#157A78",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "L",
+   "B",
+   "A",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Invert S1"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Invert S2"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Invert S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Invert S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Invert S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   3,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 48,
+  "name": "Shelf",
+  "surface": {
+   "kind": "flat",
+   "from": "#D6E6F2"
+  },
+  "roles": {
+   "base": "#D6E6F2",
+   "type": "#14110E",
+   "accent": "#E07A2B",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Tilt S1"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Tilt S2"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Tilt S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Tilt S4"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Tilt S5"
+   }
+  ],
+  "deviceCounts": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 15,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 49,
+  "name": "Diamond",
+  "surface": {
+   "kind": "flat",
+   "from": "#14110E"
+  },
+  "roles": {
+   "base": "#14110E",
+   "type": "#F2EBDD",
+   "accent": "#D89A2B",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "A",
+   "R",
+   "R",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "scatter",
+    "bodies": 1,
+    "comp": "Square S1"
+   },
+   {
+    "slide": 4,
+    "arrangement": "scatter",
+    "bodies": 4,
+    "comp": "Square S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "scatter",
+    "bodies": 2,
+    "comp": "Square S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "scatter",
+    "bodies": 1,
+    "comp": "Square S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "scatter",
+    "bodies": 1,
+    "comp": "Square S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   2,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 50,
+  "name": "Line",
+  "surface": {
+   "kind": "flat",
+   "from": "#F2EBDD"
+  },
+  "roles": {
+   "base": "#F2EBDD",
+   "type": "#14110E",
+   "accent": "#6E7040",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "L",
+   "O",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Stretch S1"
+   },
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Stretch S2"
+   },
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Stretch S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Stretch S4"
+   },
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Stretch S5"
+   }
+  ],
+  "deviceCounts": [
+   4,
+   4,
+   4,
+   1,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 17,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 51,
+  "name": "Checker",
+  "surface": {
+   "kind": "flat",
+   "from": "#CFC8BC"
+  },
+  "roles": {
+   "base": "#CFC8BC",
+   "type": "#14110E",
+   "accent": "#C8232C",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 4,
+    "arrangement": "grid",
+    "bodies": 4,
+    "comp": "Alternate S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Alternate S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Alternate S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Alternate S4"
+   },
+   {
+    "slide": 4,
+    "arrangement": "grid",
+    "bodies": 4,
+    "comp": "Alternate S5"
+   }
+  ],
+  "deviceCounts": [
+   4,
+   1,
+   1,
+   1,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 52,
+  "name": "Fall",
+  "surface": {
+   "kind": "flat",
+   "from": "#3A1E2E"
+  },
+  "roles": {
+   "base": "#3A1E2E",
+   "type": "#F4E9D4",
+   "accent": "#D8C6A6",
+   "frame": "#F4E9D4"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 4,
+    "arrangement": "diagonal",
+    "bodies": 4,
+    "comp": "Descend S1"
+   },
+   {
+    "slide": 2,
+    "arrangement": "diagonal",
+    "bodies": 2,
+    "comp": "Descend S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "diagonal",
+    "bodies": 2,
+    "comp": "Descend S3"
+   },
+   {
+    "slide": 4,
+    "arrangement": "diagonal",
+    "bodies": 4,
+    "comp": "Descend S4"
+   },
+   {
+    "slide": 4,
+    "arrangement": "diagonal",
+    "bodies": 4,
+    "comp": "Descend S5"
+   }
+  ],
+  "deviceCounts": [
+   4,
+   2,
+   2,
+   4,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 16,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 53,
+  "name": "Ring",
+  "surface": {
+   "kind": "flat",
+   "from": "#2A2A2C"
+  },
+  "roles": {
+   "base": "#2A2A2C",
+   "type": "#F2EBDD",
+   "accent": "#28B8C8",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "C",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Orbit S1"
+   },
+   {
+    "slide": 2,
+    "arrangement": "row",
+    "bodies": 2,
+    "comp": "Orbit S2"
+   },
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Orbit S3"
+   },
+   {
+    "slide": 4,
+    "arrangement": "row",
+    "bodies": 4,
+    "comp": "Orbit S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Orbit S5"
+   }
+  ],
+  "deviceCounts": [
+   4,
+   2,
+   4,
+   4,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 15,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 54,
+  "name": "Spill",
+  "surface": {
+   "kind": "flat",
+   "from": "#D8C6A6"
+  },
+  "roles": {
+   "base": "#D8C6A6",
+   "type": "#14110E",
+   "accent": "#1E4A32",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "R",
+   "L",
+   "A",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Overflow S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Overflow S2"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Overflow S3"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Overflow S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Overflow S5"
+   }
+  ],
+  "deviceCounts": [
+   4,
+   1,
+   2,
+   4,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 5,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 55,
+  "name": "Ladder",
+  "surface": {
+   "kind": "flat",
+   "from": "#F2EBDD"
+  },
+  "roles": {
+   "base": "#F2EBDD",
+   "type": "#14110E",
+   "accent": "#2F5FD0",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "L",
+   "R",
+   "L",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Scroll S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Scroll S2"
+   },
+   {
+    "slide": 3,
+    "arrangement": "row",
+    "bodies": 3,
+    "comp": "Scroll S3"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Scroll S4"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Scroll S5"
+   }
+  ],
+  "deviceCounts": [
+   5,
+   1,
+   3,
+   5,
+   5
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 19,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 56,
+  "name": "Bouquet",
+  "surface": {
+   "kind": "flat",
+   "from": "#F4E9D4"
+  },
+  "roles": {
+   "base": "#F4E9D4",
+   "type": "#14110E",
+   "accent": "#B4643C",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "R",
+   "L",
+   "A",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "fan",
+    "bodies": 1,
+    "comp": "Open S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "fan",
+    "bodies": 1,
+    "comp": "Open S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "fan",
+    "bodies": 1,
+    "comp": "Open S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "fan",
+    "bodies": 3,
+    "comp": "Open S4"
+   },
+   {
+    "slide": 1,
+    "arrangement": "fan",
+    "bodies": 1,
+    "comp": "Open S5"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 57,
+  "name": "Lean",
+  "surface": {
+   "kind": "flat",
+   "from": "#C3BDB4"
+  },
+  "roles": {
+   "base": "#C3BDB4",
+   "type": "#14110E",
+   "accent": "#C9A227",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "R",
+   "R",
+   "L",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Sway S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Sway S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Sway S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "Sway S4"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Sway S5"
+   }
+  ],
+  "deviceCounts": [
+   5,
+   1,
+   1,
+   1,
+   5
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 6,
+  "bodies": 13,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 1
+ },
+ {
+  "n": 58,
+  "name": "Band",
+  "surface": {
+   "kind": "flat",
+   "from": "#14110E"
+  },
+  "roles": {
+   "base": "#14110E",
+   "type": "#F2EBDD",
+   "accent": "#E58AA8",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Rock S1"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Rock S2"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Rock S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "row",
+    "bodies": 3,
+    "comp": "Rock S4"
+   },
+   {
+    "slide": 5,
+    "arrangement": "row",
+    "bodies": 5,
+    "comp": "Rock S5"
+   }
+  ],
+  "deviceCounts": [
+   5,
+   5,
+   5,
+   3,
+   5
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 23,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 59,
+  "name": "Rack",
+  "surface": {
+   "kind": "flat",
+   "from": "#F2EBDD"
+  },
+  "roles": {
+   "base": "#F2EBDD",
+   "type": "#14110E",
+   "accent": "#2E8B57",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "L",
+   "B",
+   "A",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 6,
+    "arrangement": "grid",
+    "bodies": 6,
+    "comp": "Fold S1"
+   },
+   {
+    "slide": 6,
+    "arrangement": "grid",
+    "bodies": 6,
+    "comp": "Fold S2"
+   },
+   {
+    "slide": 6,
+    "arrangement": "grid",
+    "bodies": 6,
+    "comp": "Fold S3"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Fold S4"
+   },
+   {
+    "slide": 6,
+    "arrangement": "grid",
+    "bodies": 6,
+    "comp": "Fold S5"
+   }
+  ],
+  "deviceCounts": [
+   6,
+   6,
+   6,
+   1,
+   6
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 25,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 60,
+  "name": "Sweep",
+  "surface": {
+   "kind": "flat",
+   "from": "#F6DCCB"
+  },
+  "roles": {
+   "base": "#F6DCCB",
+   "type": "#14110E",
+   "accent": "#6B1F24",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "R",
+   "L",
+   "A",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 6,
+    "arrangement": "fan",
+    "bodies": 6,
+    "comp": "Bend S1"
+   },
+   {
+    "slide": 6,
+    "arrangement": "fan",
+    "bodies": 6,
+    "comp": "Bend S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "fan",
+    "bodies": 1,
+    "comp": "Bend S3"
+   },
+   {
+    "slide": 6,
+    "arrangement": "fan",
+    "bodies": 6,
+    "comp": "Bend S4"
+   },
+   {
+    "slide": 6,
+    "arrangement": "fan",
+    "bodies": 6,
+    "comp": "Bend S5"
+   }
+  ],
+  "deviceCounts": [
+   6,
+   6,
+   1,
+   6,
+   6
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 25,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 61,
+  "name": "Contact",
+  "surface": {
+   "kind": "flat",
+   "from": "#D8D8D6"
+  },
+  "roles": {
+   "base": "#D8D8D6",
+   "type": "#14110E",
+   "accent": "#2B4FB8",
+   "frame": "#14110E"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "R",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 7,
+    "arrangement": "row",
+    "bodies": 7,
+    "comp": "March S1"
+   },
+   {
+    "slide": 7,
+    "arrangement": "row",
+    "bodies": 7,
+    "comp": "March S2"
+   },
+   {
+    "slide": 1,
+    "arrangement": "row",
+    "bodies": 1,
+    "comp": "March S3"
+   },
+   {
+    "slide": 3,
+    "arrangement": "row",
+    "bodies": 3,
+    "comp": "March S4"
+   },
+   {
+    "slide": 7,
+    "arrangement": "row",
+    "bodies": 7,
+    "comp": "March S5"
+   }
+  ],
+  "deviceCounts": [
+   7,
+   7,
+   1,
+   3,
+   7
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 25,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 62,
+  "name": "Quilt",
+  "surface": {
+   "kind": "flat",
+   "from": "#3B3B22"
+  },
+  "roles": {
+   "base": "#3B3B22",
+   "type": "#F4E9D4",
+   "accent": "#E2604A",
+   "frame": "#F4E9D4"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Patch S1"
+   },
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Patch S2"
+   },
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Patch S3"
+   },
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Patch S4"
+   },
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Patch S5"
+   }
+  ],
+  "deviceCounts": [
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 7,
+  "bodies": 40,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 2
+ },
+ {
+  "n": 63,
+  "name": "Vacancy",
+  "surface": {
+   "kind": "flat",
+   "from": "#2A2A2C"
+  },
+  "roles": {
+   "base": "#2A2A2C",
+   "type": "#F2EBDD",
+   "accent": "#B6D42A",
+   "frame": "#F2EBDD"
+  },
+  "placements": [
+   "A",
+   "S",
+   "A",
+   "O",
+   "E"
+  ],
+  "arrangements": [
+   {
+    "slide": 9,
+    "arrangement": "grid",
+    "bodies": 9,
+    "comp": "Vacate S1"
+   },
+   {
+    "slide": 1,
+    "arrangement": "grid",
+    "bodies": 1,
+    "comp": "Vacate S2"
+   },
+   {
+    "slide": 8,
+    "arrangement": "grid",
+    "bodies": 8,
+    "comp": "Vacate S3"
+   },
+   {
+    "slide": 9,
+    "arrangement": "grid",
+    "bodies": 9,
+    "comp": "Vacate S4"
+   },
+   {
+    "slide": 9,
+    "arrangement": "grid",
+    "bodies": 9,
+    "comp": "Vacate S5"
+   }
+  ],
+  "deviceCounts": [
+   9,
+   1,
+   8,
+   9,
+   9
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": false,
+  "slots": 8,
+  "bodies": 36,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 3
+ },
+ {
+  "n": 64,
+  "name": "Cut Field",
+  "surface": {
+   "kind": "flat",
+   "from": "#17352B"
+  },
+  "roles": {
+   "base": "#17352B",
+   "type": "#F0E8D6",
+   "accent": "#92AE9B",
+   "frame": "#0C0E0D"
+  },
+  "placements": [
+   "A",
+   "O",
+   "A",
+   "A",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Field"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Flood"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Undertow"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Gauge"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Residue"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   2,
+   4,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 65,
+  "name": "Paper Punch",
+  "surface": {
+   "kind": "panel",
+   "from": "#E8DFCB",
+   "to": "#1E1B17"
+  },
+  "roles": {
+   "base": "#E8DFCB",
+   "type": "#1E1B17",
+   "accent": "#1E1B17",
+   "frame": "#1E1B17"
+  },
+  "placements": [
+   "A",
+   "O",
+   "L",
+   "L",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "First Punch"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Register"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Slip"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Sheet Edge"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Underneath"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 66,
+  "name": "Stamp Shape",
+  "surface": {
+   "kind": "panel",
+   "from": "#D2C0A2",
+   "to": "#2C3429"
+  },
+  "roles": {
+   "base": "#D2C0A2",
+   "type": "#2C3429",
+   "accent": "#964A30",
+   "frame": "#262220"
+  },
+  "placements": [
+   "A",
+   "O",
+   "B",
+   "O",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "One Stamp"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Double Strike"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Fan"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Off Register"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Row of Marks"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   1,
+   1,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 25,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 67,
+  "name": "Ink Bowl",
+  "surface": {
+   "kind": "flat",
+   "from": "#F3EDE2"
+  },
+  "roles": {
+   "base": "#F3EDE2",
+   "type": "#F0E9DB",
+   "accent": "#1C1916",
+   "frame": "#14120F"
+  },
+  "placements": [
+   "A",
+   "B",
+   "O",
+   "S",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Pool"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Spread"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Soak"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Ragged Edge"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Ghost"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   1,
+   2,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 68,
+  "name": "Arc Press",
+  "surface": {
+   "kind": "flat",
+   "from": "#F6EEDE"
+  },
+  "roles": {
+   "base": "#F6EEDE",
+   "type": "#DE522C",
+   "accent": "#213E8C",
+   "frame": "#18181A"
+  },
+  "placements": [
+   "A",
+   "B",
+   "B",
+   "R",
+   "S"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "One Ink"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Second Pass"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Half Turn"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Bleed Off"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Overprint"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   1,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 69,
+  "name": "Arc Plate",
+  "surface": {
+   "kind": "flat",
+   "from": "#CECFCB"
+  },
+  "roles": {
+   "base": "#CECFCB",
+   "type": "#F8F8F4",
+   "accent": "#343432",
+   "frame": "#40403E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "A",
+   "B",
+   "S"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Etch"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Polish"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Series"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Reflection"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Strike"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   4,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 70,
+  "name": "Split Duotone",
+  "surface": {
+   "kind": "flat",
+   "from": "#F3E0C6"
+  },
+  "roles": {
+   "base": "#F3E0C6",
+   "type": "#381A10",
+   "accent": "#0C282E",
+   "frame": "#141618"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "B",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Two Grades"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Shift"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Break"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Low Cut"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Single Grade"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   1,
+   3,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 71,
+  "name": "Split Stone",
+  "surface": {
+   "kind": "flat",
+   "from": "#A8A195"
+  },
+  "roles": {
+   "base": "#A8A195",
+   "type": "#1A1916",
+   "accent": "#262420",
+   "frame": "#121212"
+  },
+  "placements": [
+   "A",
+   "R",
+   "O",
+   "L",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Split"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Shear"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Offset"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Stacked"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Joint"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   2,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 8,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 72,
+  "name": "Dot Chorus",
+  "surface": {
+   "kind": "flat",
+   "from": "#F1EADB"
+  },
+  "roles": {
+   "base": "#F1EADB",
+   "type": "#1A181E",
+   "accent": "#484440",
+   "frame": "#1A181E"
+  },
+  "placements": [
+   "A",
+   "O",
+   "B",
+   "O",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "One Voice"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Chorus"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Drop Out"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Two Bands"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "All Dots"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   2,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 73,
+  "name": "Microtype Sheet",
+  "surface": {
+   "kind": "panel",
+   "from": "#EEE5D1",
+   "to": "#201E1B"
+  },
+  "roles": {
+   "base": "#EEE5D1",
+   "type": "#201E1B",
+   "accent": "#4A463E",
+   "frame": "#22201C"
+  },
+  "placements": [
+   "A",
+   "B",
+   "O",
+   "O",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Column"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Tighten"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Wrap"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Grey Field"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Single Column"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   3,
+   4,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 16,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 74,
+  "name": "Sideways Press",
+  "surface": {
+   "kind": "flat",
+   "from": "#8C8C89"
+  },
+  "roles": {
+   "base": "#8C8C89",
+   "type": "#181818",
+   "accent": "#3A3A38",
+   "frame": "#121212"
+  },
+  "placements": [
+   "L",
+   "L",
+   "O",
+   "B",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Turn"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Quarter"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Print Through"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Inverted"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Upright"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   1,
+   3,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 5,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 75,
+  "name": "Canvas Outline",
+  "surface": {
+   "kind": "flat",
+   "from": "#D0C8B8"
+  },
+  "roles": {
+   "base": "#D0C8B8",
+   "type": "#262826",
+   "accent": "#B04A2A",
+   "frame": "#302C28"
+  },
+  "placements": [
+   "A",
+   "O",
+   "O",
+   "B",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Contour"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Weight"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Stitch"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Fill"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Loose Thread"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   4,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 12,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 76,
+  "name": "Cast Relief",
+  "surface": {
+   "kind": "flat",
+   "from": "#9E9A92"
+  },
+  "roles": {
+   "base": "#9E9A92",
+   "type": "#343330",
+   "accent": "#5C5953",
+   "frame": "#282725"
+  },
+  "placements": [
+   "A",
+   "L",
+   "B",
+   "B",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Cast"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Light Swing"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Deep Cut"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Shadow Only"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Reverse"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   4,
+   2,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 77,
+  "name": "Behind the Print",
+  "surface": {
+   "kind": "flat",
+   "from": "#EEE4D2"
+  },
+  "roles": {
+   "base": "#EEE4D2",
+   "type": "#1C222A",
+   "accent": "#B05634",
+   "frame": "#242220"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "B",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Cover"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Slide"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Panel Edge"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Lift"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Full Bleed"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   4,
+   4,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 12,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 78,
+  "name": "Through Line",
+  "surface": {
+   "kind": "flat",
+   "from": "#923E26"
+  },
+  "roles": {
+   "base": "#923E26",
+   "type": "#F6EEDE",
+   "accent": "#E2C6B0",
+   "frame": "#141414"
+  },
+  "placements": [
+   "S",
+   "A",
+   "L",
+   "O",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Word Space"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Pass"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Two Lines"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Over"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "One Word"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   4,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 79,
+  "name": "Colour Stack",
+  "surface": {
+   "kind": "panel",
+   "from": "#ECE6D8",
+   "to": "#B04222"
+  },
+  "roles": {
+   "base": "#ECE6D8",
+   "type": "#B04222",
+   "accent": "#121A4A",
+   "frame": "#1C1C1E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "O",
+   "B",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "First Sheet"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Stack"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Cut Through"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Edge"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Flat"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   4,
+   3,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 15,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 80,
+  "name": "Press Sheet",
+  "surface": {
+   "kind": "panel",
+   "from": "#968E80",
+   "to": "#F0EADC"
+  },
+  "roles": {
+   "base": "#968E80",
+   "type": "#F0EADC",
+   "accent": "#1E1E20",
+   "frame": "#1E1E20"
+  },
+  "placements": [
+   "A",
+   "L",
+   "A",
+   "O",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Feed"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Registration"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Trim"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Double Hit"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Offcut"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   1,
+   4,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 12,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 81,
+  "name": "Margin Spec",
+  "surface": {
+   "kind": "flat",
+   "from": "#122C50"
+  },
+  "roles": {
+   "base": "#122C50",
+   "type": "#BAD6F4",
+   "accent": "#4E76A8",
+   "frame": "#96BEE6"
+  },
+  "placements": [
+   "L",
+   "O",
+   "B",
+   "A",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Callout"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Dimension"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Scale"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Plan"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Detail"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   3,
+   2,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 50,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 82,
+  "name": "Plate Transparency",
+  "surface": {
+   "kind": "flat",
+   "from": "#CECECA"
+  },
+  "roles": {
+   "base": "#CECECA",
+   "type": "#F8F4EC",
+   "accent": "#808080",
+   "frame": "#1A1A1A"
+  },
+  "placements": [
+   "O",
+   "A",
+   "A",
+   "L",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Plate"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Sheet"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Two Planes"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Step Up"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Single Plane"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   4,
+   4,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 35,
+  "bodies": 14,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 83,
+  "name": "Edge to Edge",
+  "surface": {
+   "kind": "flat",
+   "from": "#F0EADE"
+  },
+  "roles": {
+   "base": "#F0EADE",
+   "type": "#222222",
+   "accent": "#EEE8DC",
+   "frame": "#1C1C1E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "O",
+   "A",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Frame"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Inset"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Cross"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Wide"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Closed"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   4,
+   4,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 14,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 84,
+  "name": "Dense Field",
+  "surface": {
+   "kind": "flat",
+   "from": "#1A1E1A"
+  },
+  "roles": {
+   "base": "#1A1E1A",
+   "type": "#ECE8DA",
+   "accent": "#B0B0A2",
+   "frame": "#141414"
+  },
+  "placements": [
+   "A",
+   "O",
+   "B",
+   "A",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Copy Fill"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Pull"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Weld"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Grey"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Clip"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 8,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 85,
+  "name": "Painted Wall",
+  "surface": {
+   "kind": "flat",
+   "from": "#B2AC9E"
+  },
+  "roles": {
+   "base": "#B2AC9E",
+   "type": "#EEEADE",
+   "accent": "#E8E2D6",
+   "frame": "#181818"
+  },
+  "placements": [
+   "A",
+   "L",
+   "A",
+   "S",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "First Coat"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Second Word"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Undercoat"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Full Wall"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Sand Back"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   1,
+   4,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 86,
+  "name": "Paper Rings",
+  "surface": {
+   "kind": "panel",
+   "from": "#D6CCBA",
+   "to": "#FAF7EE"
+  },
+  "roles": {
+   "base": "#D6CCBA",
+   "type": "#FAF7EE",
+   "accent": "#6C6456",
+   "frame": "#1A1A1E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "S",
+   "O",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "One Ring"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Nested"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Cut Gap"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Overlap"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Flattened"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   3,
+   3,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 13,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 87,
+  "name": "Ink Shape",
+  "surface": {
+   "kind": "flat",
+   "from": "#EEE8DA"
+  },
+  "roles": {
+   "base": "#EEE8DA",
+   "type": "#F0EADC",
+   "accent": "#222834",
+   "frame": "#181A1E"
+  },
+  "placements": [
+   "A",
+   "B",
+   "O",
+   "A",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Panel"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Drain"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Wash Across"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Edge Only"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Full Ink"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   4,
+   4,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 14,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 88,
+  "name": "Diagonal Plate",
+  "surface": {
+   "kind": "flat",
+   "from": "#F0ECE2"
+  },
+  "roles": {
+   "base": "#F0ECE2",
+   "type": "#18181C",
+   "accent": "#2E2C32",
+   "frame": "#1C1C1E"
+  },
+  "placements": [
+   "A",
+   "A",
+   "B",
+   "O",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Sheet Drop"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Drag"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Half"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Double"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Clear"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   1,
+   2,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 9,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 89,
+  "name": "Giant Cut",
+  "surface": {
+   "kind": "panel",
+   "from": "#E8E2D2",
+   "to": "#FAF6EC"
+  },
+  "roles": {
+   "base": "#E8E2D2",
+   "type": "#FAF6EC",
+   "accent": "#4A463E",
+   "frame": "#181818"
+  },
+  "placements": [
+   "A",
+   "O",
+   "O",
+   "B",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Two Words"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Assembly"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Single Letter"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Loose"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Scrap"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   4,
+   2,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 90,
+  "name": "Tiled Spec",
+  "surface": {
+   "kind": "flat",
+   "from": "#102A4E"
+  },
+  "roles": {
+   "base": "#102A4E",
+   "type": "#E8EEF6",
+   "accent": "#4670A0",
+   "frame": "#0C1422"
+  },
+  "placements": [
+   "A",
+   "O",
+   "B",
+   "L",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Grid"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Zoom"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Pull Back"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Cell Count"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Spec"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   1,
+   1,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 40,
+  "bodies": 7,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 91,
+  "name": "Over the Photo",
+  "surface": {
+   "kind": "flat",
+   "from": "#F6F4EE"
+  },
+  "roles": {
+   "base": "#F6F4EE",
+   "type": "#18181A",
+   "accent": "#3C3C3E",
+   "frame": "#121214"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "L",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Sky"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Horizon"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Water"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Four Up"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Full Contrast"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   1,
+   4,
+   4
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 92,
+  "name": "Side Label",
+  "surface": {
+   "kind": "flat",
+   "from": "#D0C8B8"
+  },
+  "roles": {
+   "base": "#D0C8B8",
+   "type": "#2C2A28",
+   "accent": "#968E80",
+   "frame": "#1A1A1C"
+  },
+  "placements": [
+   "R",
+   "R",
+   "S",
+   "B",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Label"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Unspool"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Fold"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Cut"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Seam"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   4,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 25,
+  "bodies": 13,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 93,
+  "name": "Clear Outline",
+  "surface": {
+   "kind": "flat",
+   "from": "#1C262E"
+  },
+  "roles": {
+   "base": "#1C262E",
+   "type": "#EEEADE",
+   "accent": "#96AAB4",
+   "frame": "#78848C"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "O",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Outline"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Sheet Down"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Slide Off"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Double Stroke"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Filled"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   1,
+   3,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 94,
+  "name": "Between Words",
+  "surface": {
+   "kind": "panel",
+   "from": "#F0E8D6",
+   "to": "#1E1C1A"
+  },
+  "roles": {
+   "base": "#F0E8D6",
+   "type": "#1E1C1A",
+   "accent": "#6E6658",
+   "frame": "#1C1E1C"
+  },
+  "placements": [
+   "S",
+   "L",
+   "B",
+   "A",
+   "O"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Gap"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Four Gaps"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Ragged"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Short Copy"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Two Columns"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   4,
+   2,
+   1,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 30,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 95,
+  "name": "Cast Depth",
+  "surface": {
+   "kind": "flat",
+   "from": "#CECFCC"
+  },
+  "roles": {
+   "base": "#CECFCC",
+   "type": "#1E2024",
+   "accent": "#96989C",
+   "frame": "#4E5052"
+  },
+  "placements": [
+   "A",
+   "L",
+   "A",
+   "A",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Relief"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Angle"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Buff"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Deep"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Machined"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   2,
+   1,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 96,
+  "name": "Turned Spec",
+  "surface": {
+   "kind": "flat",
+   "from": "#102A4E"
+  },
+  "roles": {
+   "base": "#102A4E",
+   "type": "#E8EEF6",
+   "accent": "#80AAD2",
+   "frame": "#0A121E"
+  },
+  "placements": [
+   "A",
+   "O",
+   "A",
+   "L",
+   "B"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Drawn Sideways"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Measure"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Rotate"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Blown Up"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Turned Sheet"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   1,
+   3,
+   3,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 20,
+  "bodies": 10,
+  "shapes": 0,
+  "rotatedText": 5,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 97,
+  "name": "Block Shape",
+  "surface": {
+   "kind": "flat",
+   "from": "#F2ECD8"
+  },
+  "roles": {
+   "base": "#F2ECD8",
+   "type": "#F4F0E4",
+   "accent": "#1E3A8C",
+   "frame": "#18181C"
+  },
+  "placements": [
+   "S",
+   "O",
+   "L",
+   "A",
+   "S"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Block"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Two Blocks"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Cleave"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "To the Trim"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Trued Up"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   2,
+   4,
+   2
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 98,
+  "name": "Sheet on Wall",
+  "surface": {
+   "kind": "flat",
+   "from": "#969288"
+  },
+  "roles": {
+   "base": "#969288",
+   "type": "#202022",
+   "accent": "#D8D4CC",
+   "frame": "#1E1E20"
+  },
+  "placements": [
+   "A",
+   "O",
+   "L",
+   "L",
+   "A"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Taped"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Curl"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Two Sheets"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Torn"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Off the Wall"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   4,
+   3,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 5,
+  "bodies": 11,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 0
+ },
+ {
+  "n": 99,
+  "name": "Copy Block",
+  "surface": {
+   "kind": "flat",
+   "from": "#EEE8D8"
+  },
+  "roles": {
+   "base": "#EEE8D8",
+   "type": "#22201E",
+   "accent": "#4A4640",
+   "frame": "#1E201E"
+  },
+  "placements": [
+   "A",
+   "O",
+   "L",
+   "O",
+   "S"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Set Solid"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Screen"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Dot Gain"
+   },
+   {
+    "slide": 4,
+    "arrangement": "single",
+    "bodies": 4,
+    "comp": "Knock"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Even Tone"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   2,
+   3,
+   4,
+   3
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 10,
+  "bodies": 13,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ },
+ {
+  "n": 100,
+  "name": "Crop Word",
+  "surface": {
+   "kind": "flat",
+   "from": "#EEEADE"
+  },
+  "roles": {
+   "base": "#EEEADE",
+   "type": "#1A1A1C",
+   "accent": "#605C54",
+   "frame": "#1E1E20"
+  },
+  "placements": [
+   "A",
+   "L",
+   "O",
+   "L",
+   "L"
+  ],
+  "arrangements": [
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Single Word"
+   },
+   {
+    "slide": 3,
+    "arrangement": "single",
+    "bodies": 3,
+    "comp": "Crop Left"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Full"
+   },
+   {
+    "slide": 2,
+    "arrangement": "single",
+    "bodies": 2,
+    "comp": "Split Lines"
+   },
+   {
+    "slide": 1,
+    "arrangement": "single",
+    "bodies": 1,
+    "comp": "Margin"
+   }
+  ],
+  "deviceCounts": [
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "sample": null,
+  "copy": null,
+  "app": null,
+  "edgeCrop": null,
+  "slideCrops": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hasGeometry": true,
+  "measuredCover": true,
+  "slots": 15,
+  "bodies": 8,
+  "shapes": 0,
+  "rotatedText": 0,
+  "multiSlotSlides": 5
+ }
+]

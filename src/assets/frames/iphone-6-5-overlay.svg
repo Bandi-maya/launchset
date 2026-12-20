@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1436" height="2882" viewBox="0 0 1436 2882"
+     role="img" aria-label="iPhone 6.5 inch, portrait frame, transparent screen">
+  <title>iPhone 6.5&quot; device frame, transparent screen</title>
+  <defs>
+    <linearGradient id="iphone-6-5-body" x1="0" y1="0" x2="0.72" y2="1"><stop offset="0" stop-color="#565c66"/><stop offset="0.07" stop-color="#31363d"/><stop offset="0.3" stop-color="#3d434b"/><stop offset="0.55" stop-color="#2a2e34"/><stop offset="0.8" stop-color="#232730"/><stop offset="1" stop-color="#14161a"/></linearGradient>
+    <linearGradient id="iphone-6-5-rim" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.16" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="iphone-6-5-button" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#585f68"/>
+      <stop offset="0.55" stop-color="#2c3138"/>
+      <stop offset="1" stop-color="#191c21"/>
+    </linearGradient>
+    <linearGradient id="iphone-6-5-seat" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#05060a"/>
+      <stop offset="1" stop-color="#0d1015"/>
+    </linearGradient>
+    <filter id="iphone-6-5-shadow" x="-20%" y="-15%" width="140%" height="132%"
+            color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18.8" stdDeviation="13.7"
+                    flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <clipPath id="iphone-6-5-screen-clip">
+      <rect x="97" y="97" width="1242"
+            height="2688" rx="120"/>
+    </clipPath>
+  </defs>
+  <defs>
+    <clipPath id="iphone-6-5-screen-clip">
+      <rect x="97" y="97" width="1242" height="2688" rx="120"/>
+    </clipPath>
+    <mask id="iphone-6-5-hole-mask" maskUnits="userSpaceOnUse" x="0" y="0"
+          width="1436" height="2882">
+      <rect x="0" y="0" width="1436" height="2882" fill="#ffffff"/>
+      <rect x="97" y="97" width="1242" height="2688"
+            rx="120" fill="#000000"/>
+    </mask>
+  </defs>
+  <g mask="url(#iphone-6-5-hole-mask)">
+    <g id="iphone-6-5-shadow">
+      <rect x="52" y="52" width="1332" height="2778"
+            rx="165" fill="#000000" filter="url(#iphone-6-5-shadow)"/>
+    </g>
+    <g id="iphone-6-5-buttons">
+    <rect x="46" y="408" width="12" height="50" rx="6" fill="url(#iphone-6-5-button)"/>
+    <rect x="46" y="408" width="12" height="50" rx="6" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="46" y="621" width="12" height="125" rx="6" fill="url(#iphone-6-5-button)"/>
+    <rect x="46" y="621" width="12" height="125" rx="6" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="46" y="802" width="12" height="125" rx="6" fill="url(#iphone-6-5-button)"/>
+    <rect x="46" y="802" width="12" height="125" rx="6" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="1378" y="677" width="12" height="167" rx="6" fill="url(#iphone-6-5-button)"/>
+    <rect x="1378" y="677" width="12" height="167" rx="6" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    </g>
+    <g id="iphone-6-5-body">
+      <rect x="52" y="52" width="1332" height="2778"
+            rx="165" fill="url(#iphone-6-5-body)"/>
+      <rect x="52" y="52" width="1332" height="2778"
+            rx="165" fill="none" stroke="url(#iphone-6-5-rim)" stroke-width="2"/>
+      <rect x="54" y="54" width="1328"
+            height="2774" rx="163" fill="none"
+            stroke="#000000" stroke-opacity="0.5" stroke-width="1.5"/>
+      <rect x="93" y="93" width="1250" height="2696"
+            rx="124" fill="url(#iphone-6-5-seat)"/>
+    </g>
+  </g>
+  <!-- inner glass hairline, above the hole -->
+  <rect id="iphone-6-5-screen-edge" x="99" y="99" width="1238"
+        height="2684" rx="118" fill="none" stroke="#ffffff"
+        stroke-opacity="0.07" stroke-width="1.5"/>
+  <g id="iphone-6-5-screen-overlay">
+    <g id="iphone-6-5-notch">
+      <path d="M 407.5 97 H 1028.5 V 165 A 28 28 0 0 1 1000.5 193 H 435.5 A 28 28 0 0 1 407.5 165 Z" fill="#000000"/>
+      <path d="M 407.5 97 H 1028.5 V 165 A 28 28 0 0 1 1000.5 193 H 435.5 A 28 28 0 0 1 407.5 165 Z" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+      <rect x="631.06" y="150.76" width="136.62" height="13.44" rx="6.72" fill="#14171c"/>
+      <circle cx="823.57" cy="148.84" r="10.56" fill="#0b0e13"/>
+    </g>
+    <rect id="iphone-6-5-home-indicator" x="517" y="2746" width="402" height="15" rx="7.5" fill="#ffffff" fill-opacity="0.88"/>
+  </g>
+</svg>

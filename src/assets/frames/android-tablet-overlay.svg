@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1846" height="2842" viewBox="0 0 1846 2842"
+     role="img" aria-label="Android tablet, portrait frame, transparent screen">
+  <title>Android tablet device frame, transparent screen</title>
+  <defs>
+    <linearGradient id="android-tablet-body" x1="0" y1="0" x2="0.72" y2="1"><stop offset="0" stop-color="#565c66"/><stop offset="0.07" stop-color="#31363d"/><stop offset="0.3" stop-color="#3d434b"/><stop offset="0.55" stop-color="#2a2e34"/><stop offset="0.8" stop-color="#232730"/><stop offset="1" stop-color="#14161a"/></linearGradient>
+    <linearGradient id="android-tablet-rim" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.16" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="android-tablet-button" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#585f68"/>
+      <stop offset="0.55" stop-color="#2c3138"/>
+      <stop offset="1" stop-color="#191c21"/>
+    </linearGradient>
+    <linearGradient id="android-tablet-seat" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#05060a"/>
+      <stop offset="1" stop-color="#0d1015"/>
+    </linearGradient>
+    <filter id="android-tablet-shadow" x="-20%" y="-15%" width="140%" height="132%"
+            color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="17.9" stdDeviation="17.6"
+                    flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <clipPath id="android-tablet-screen-clip">
+      <rect x="123" y="131" width="1600"
+            height="2560" rx="48"/>
+    </clipPath>
+  </defs>
+  <defs>
+    <clipPath id="android-tablet-screen-clip">
+      <rect x="123" y="131" width="1600" height="2560" rx="48"/>
+    </clipPath>
+    <mask id="android-tablet-hole-mask" maskUnits="userSpaceOnUse" x="0" y="0"
+          width="1846" height="2842">
+      <rect x="0" y="0" width="1846" height="2842" fill="#ffffff"/>
+      <rect x="123" y="131" width="1600" height="2560"
+            rx="48" fill="#000000"/>
+    </mask>
+  </defs>
+  <g mask="url(#android-tablet-hole-mask)">
+    <g id="android-tablet-shadow">
+      <rect x="67" y="67" width="1712" height="2708"
+            rx="104" fill="#000000" filter="url(#android-tablet-shadow)"/>
+    </g>
+    <g id="android-tablet-buttons">
+    <rect x="1773" y="229" width="14" height="162" rx="7" fill="url(#android-tablet-button)"/>
+    <rect x="1773" y="229" width="14" height="162" rx="7" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="1773" y="446" width="14" height="122" rx="7" fill="url(#android-tablet-button)"/>
+    <rect x="1773" y="446" width="14" height="122" rx="7" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    </g>
+    <g id="android-tablet-body">
+      <rect x="67" y="67" width="1712" height="2708"
+            rx="104" fill="url(#android-tablet-body)"/>
+      <rect x="67" y="67" width="1712" height="2708"
+            rx="104" fill="none" stroke="url(#android-tablet-rim)" stroke-width="2"/>
+      <rect x="69" y="69" width="1708"
+            height="2704" rx="102" fill="none"
+            stroke="#000000" stroke-opacity="0.5" stroke-width="1.5"/>
+      <rect x="119" y="127" width="1608" height="2568"
+            rx="52" fill="url(#android-tablet-seat)"/>
+    </g>
+  </g>
+  <!-- inner glass hairline, above the hole -->
+  <rect id="android-tablet-screen-edge" x="125" y="133" width="1596"
+        height="2556" rx="46" fill="none" stroke="#ffffff"
+        stroke-opacity="0.07" stroke-width="1.5"/>
+  <g id="android-tablet-screen-overlay">
+    <g id="android-tablet-front-camera">
+      <circle cx="923" cy="100.28" r="11" fill="#08090c"/>
+      <circle cx="923" cy="100.28" r="11" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

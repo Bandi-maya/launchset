@@ -1,0 +1,564 @@
+import type { ArrangementId, ArrangementParams, PlacementId } from '../../data/axes'
+import { placeArrangement, resolvePlacement } from '../../data/axes'
+import { ClothGround } from './ClothGround'
+import COUNTS from '../../data/device-counts.json'
+import TREATMENTS from '../../data/type-treatments.json'
+import COVER from '../../data/cover-measurements.json'
+import { mountScreen, cropPosition } from '../../lib/sample-screens.js'
+import { screenFor } from '../../data/screens'
+import { HEADLINES } from '../../data/copy-headlines'
+import { useEffect, useRef } from 'react'
+
+/** Approved geometry for one slide, measured from the signed-off render. */
+export interface SlideGeometry {
+  /** Font size as a fraction of card width. */
+  size: number
+  weight: number
+  /** Unitless line height. */
+  lineHeight: number
+  /** Letter spacing in em. */
+  letterSpacing: number
+  /** Left edge as a fraction of card width. */
+  x: number
+  /** Top edge as a fraction of card height. */
+  y: number
+  /** Layout width as a fraction of card width. */
+  w: number
+  align: 'left' | 'center' | 'right'
+  transform: 'none' | 'uppercase' | 'lowercase'
+  italic: boolean
+  family: string
+  /** Degrees, for a rotated lockup (a margin strip, a vertical column). */
+  rotate?: number
+  /** Which edge x refers to when the type is right-anchored. */
+  anchor?: 'left' | 'right'
+  /** Device boxes measured from the approved render, in card fractions. */
+  bodies?: Array<{ x: number; y: number; w: number; h: number | null; rotate: number }>
+  /** Text slots, in the order the approved render draws them. */
+  texts?: SlotBox[]
+  /** Shapes the type is printed inside, such as a cover's circle mask. */
+  shapes?: Array<{ kind: 'circle'; x: number; y: number; w: number; h: number; fill: string }>
+}
+
+/** One text slot: a box, its type, and any decoration drawn inside it. */
+export interface SlotBox {
+  role: string
+  sample: string
+  x: number
+  y: number
+  w: number
+  h: number | null
+  rotate: number
+  anchor: 'left' | 'right'
+  size: number
+  weight: number
+  lineHeight: number
+  letterSpacing: number
+  align: 'left' | 'center' | 'right'
+  transform: 'none' | 'uppercase' | 'lowercase'
+  italic: boolean
+  family: string
+  decoration: 'rule' | null
+  /** Whether the text wraps inside its box, as the approved render set it. */
+  wrap?: boolean
+  ruleBox?: { x: number; y: number; w: number; h: number | null; rotate: number; anchor: 'left' | 'right' } | null
+}
+
+export interface Descriptor {
+  /** Type treatment for this template: how the headline is set. */
+  treatment?: 'oversized' | 'serif-italic' | 'stacked-bold'
+  arrangement: ArrangementId
+  params: ArrangementParams
+  /** One placement per slide, five slides in swipe order. */
+  placements: PlacementId[]
+  /** Arrangement per slide, when the template's rhythm changes its cluster. */
+  perSlide?: Array<{ arrangement: ArrangementId; params?: ArrangementParams; bodies?: number }>
+  captions?: string[]
+  /** Surface: a flat field, a gradient, or a photograph. */
+  surface: {
+    kind: 'flat' | 'gradient' | 'gradient-v' | 'panel' | 'split-v' | 'vignette' | 'photo' | 'cloth'
+    from: string
+    /** The second colour: the gradient end, the panel inset, the lower split. */
+    to?: string
+    photo?: string
+    /** A cropped material sample the ground is built on. */
+    base?: string
+    /** Reference luminance in the type zone and the device zone, 0-255. */
+    typeZone?: number
+    deviceZone?: number
+  }
+  roles: { base: string; type: string; accent: string; frame: string; base2?: string }
+  headline: string
+  app: string
+  /** Framed draws a phone with bezel and shadow; unframed fills the box and is cropped by it. */
+  framed?: boolean
+  /** Which mock screen the device shows. */
+  screen?: 'feed' | 'cards' | 'photo' | 'chart' | 'grid' | 'map' | 'player' | 'donut' | 'reader' | 'list'
+  accentFill?: string
+  /** One entry per slide, five in swipe order: the approved type geometry. */
+  geometry?: SlideGeometry[]
+  /**
+   * Corrections to the approved render, keyed `slide:slot`. Used where the
+   * approved render has a defect: a type colour that vanishes into its own
+   * surface, or a caption that repeats the headline.
+   */
+  overrides?: Array<{
+    slide: number
+    slot: number
+    color?: string
+    drop?: boolean
+    dy?: number
+    dx?: number
+    w?: number
+    size?: number
+    rule?: boolean
+    /** Absolute top of the block as a fraction of the card, measured not nudged. */
+    top?: number
+    /** How many lines the copy is set to, so the rule can sit under the block. */
+    lines?: number
+    /** Left edge, when the block is moved to a measured box. */
+    x?: number
+    /** Rotation, when the block is set vertically. */
+    rotate?: number
+  }>
+  /** A device the reference has and the record does not. */
+  extraBodies?: Record<number, Array<{ x: number; y: number; w: number; h?: number }>>
+  /** Slides whose recorded device boxes are replaced by the reference's. */
+  dropBodies?: number[]
+}
+
+
+/** Relative luminance of a #rrggbb colour. */
+function lum(hex: string): number {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim())
+  if (!m) return 0.5
+  const n = parseInt(m[1], 16)
+  const f = (v: number) => {
+    const c = v / 255
+    return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)
+  }
+  return 0.2126 * f((n >> 16) & 255) + 0.7152 * f((n >> 8) & 255) + 0.0722 * f(n & 255)
+}
+
+/** WCAG contrast ratio between two #rrggbb colours. */
+function contrast(a: string, b: string): number {
+  const la = lum(a)
+  const lb = lum(b)
+  return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05)
+}
+
+/** Mix two #rrggbb colours, t from 0 to 1. */
+function mix(a: string, b: string, t: number): string {
+  const p = (h: string) => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(h.trim())
+    if (!m) return [0, 0, 0]
+    const n = parseInt(m[1], 16)
+    return [(n >> 16) & 255, (n >> 8) & 255, n & 255]
+  }
+  const [r1, g1, b1] = p(a)
+  const [r2, g2, b2] = p(b)
+  const c = (x: number, y: number) => Math.round(x + (y - x) * Math.max(0, Math.min(1, t)))
+  return `#${[c(r1, r2), c(g1, g2), c(b1, b2)].map((v) => v.toString(16).padStart(2, '0')).join('')}`
+}
+
+/** The surface colour behind a given height on the card, as fractions. */
+function surfaceAt(d: Descriptor, y: number): string {
+  const second = d.surface.to ?? d.roles.base
+  switch (d.surface.kind) {
+    case 'flat':
+      return d.roles.base
+    case 'gradient':
+    case 'gradient-v':
+      // A gradient is a colour per height, not a choice of two: sample it.
+      return mix(d.surface.from, second, y)
+    case 'vignette':
+      return Math.abs(y - 0.42) < 0.3 ? second : d.surface.from
+    case 'split-v':
+      return y < 0.58 ? d.surface.from : second
+    case 'panel':
+      return y > 0.055 && y < 0.945 ? second : d.surface.from
+    default:
+      return d.roles.base
+  }
+}
+
+/**
+ * A slot's colour is resolved against what is actually behind it on that slide,
+ * so a template whose surface changes across the card cannot hide its own type.
+ */
+function readableSlotColor(d: Descriptor, y: number, preferred: string): string {
+  const bg = surfaceAt(d, y)
+  if (contrast(preferred, bg) >= 4.5) return preferred
+  const pool = [d.roles.type, d.roles.base2, d.roles.accent, '#FFFFFF', '#111111'].filter(Boolean) as string[]
+  for (const c of pool) if (contrast(c, bg) >= 4.5) return c
+  return preferred
+}
+
+const ALIGN: Record<PlacementId, 'left' | 'center' | 'right'> = { A: 'left', B: 'left', O: 'left', S: 'left', L: 'left', R: 'left', C: 'center', K: 'left', E: 'center' }
+
+
+/**
+ * The descriptor path: a slide drawn from its axes rather than from a family
+ * switch. Placement comes from placeArrangement, type position from the letter,
+ * surface from the template's own surface.
+ */
+
+/**
+ * One sample app screen, mounted at the box's own width. The library keeps its
+ * 390x844 layout and scales; a box that crops uses the library's cropPosition so
+ * the header and hero stay in frame instead of being cut by a centred crop.
+ */
+function SampleScreen({ id, w, h, crop }: { id: string; w: number; h: number; crop?: boolean }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const rendered = mountScreen(el, id, w)
+    const inner = el.firstElementChild as HTMLElement | null
+    if (inner) {
+      inner.style.width = `${w}px`
+      if (crop && rendered > h) {
+        const pct = parseFloat(cropPosition(id, { width: w, height: h }).split(' ')[1] || '0') / 100
+        inner.style.marginTop = `${-(rendered - h) * pct}px`
+      }
+    }
+  }, [id, w, h, crop])
+  return <div ref={ref} style={{ position: 'absolute', inset: 0, overflow: 'hidden' }} />
+}
+
+export function DescriptorSlide({
+  d,
+  index,
+  W,
+  H,
+  image,
+  headline,
+  showAllSlots,
+}: {
+  d: Descriptor
+  index: number
+  W: number
+  H: number
+  image?: string
+  /** Override copy, so a check can push a long headline through the same path. */
+  headline?: string
+  /**
+   * Draw every slot the template has, including one whose copy repeats another.
+   * The measurement baseline needs the whole set; the card itself does not.
+   */
+  showAllSlots?: boolean
+}) {
+  const text = headline ?? (index === 0 ? HEADLINES[(d as unknown as { id?: string }).id ?? '']?.[0] : undefined) ?? d.headline
+  const g = d.geometry?.[index]
+  const placement = d.placements[index % d.placements.length]
+  const step = d.perSlide?.[index]
+  const arrangement = step?.arrangement ?? d.arrangement
+  const params = step?.params ?? d.params
+  const generated = placeArrangement(arrangement, step?.bodies ?? 1, params)
+  // Approved body boxes win over generated ones: the arrangement is the
+  // generator for a template with no extraction, not a replacement for one.
+  // The tables are the spec where they have a value for this template.
+  const tid = (d as unknown as { id?: string }).id
+  const want = tid ? (COUNTS as Record<string, number>)[tid] : undefined
+  const treatment = tid ? (TREATMENTS as any[]).find((t) => t.template === tid) : undefined
+  type CoverMeasure = {
+    intent: boolean | null
+    bleed?: boolean
+    lines: number
+    rotate: number
+    align: 'left' | 'center'
+    type: number[][]
+    devices: number[][]
+  }
+  const cm = index === 0 ? ((COVER as Record<string, CoverMeasure>)[tid ?? ''] ?? undefined) : undefined
+  const extra = d.extraBodies?.[index] ?? []
+  const bodies = g?.bodies?.length
+    ? g.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate }))
+    : generated.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: null as number | null, rotate: b.rotate }))
+  const kept = d.dropBodies?.includes(index) ? [] : bodies
+  // A count from the table wins when the geometry carries fewer devices.
+  const counted = want && kept.length + extra.length < want ? placeArrangement(arrangement, want, params).bodies : []
+  // The measured device box carries its own aspect, read off the reference: a
+  // phone drawn at a fixed 2.17 was shorter than the box it was measured into.
+  const measuredBodies = cm?.devices?.length
+    ? cm.devices.map((b) => ({ x: b[0], y: b[1], w: b[2], h: (b[2] * (b[3] ?? 2.17) * W) / H, rotate: 0 }))
+    : null
+  const allBodies = measuredBodies ?? [
+    ...kept,
+    ...extra.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h ?? null, rotate: 0 })),
+    ...counted.slice(kept.length + extra.length).map((b) => ({ x: b.x, y: b.y, w: b.w, h: null as number | null, rotate: b.rotate })),
+  ]
+  // Type goes through the resolver, which refuses rather than overlapping.
+  const resolved = resolvePlacement(placement, bodies, { margin: 0.035, typeHeight: 0.26 })
+  const t = resolved
+    ? { x: resolved.x * W, y: resolved.y * H, w: resolved.w * W, align: ALIGN[placement] }
+    : null
+  const slots = g?.texts ?? []
+  const firstHeadline = slots.findIndex((x) => x.role === 'headline')
+  /**
+   * Every slot draws its own text. The first headline slot takes the copy; a
+   * second headline fragment is its own slot with its own copy, and is never
+   * filled by dividing one string at a space.
+   */
+  const headlineSlots = slots.filter((x) => x.role === 'headline').length
+  // One headline slot takes the copy. A slide that sets its headline in more
+  // than one fragment keeps each fragment's own copy: the renderer never
+  // divides one string between slots.
+  const slotText = (si: number) => (headlineSlots === 1 && si === firstHeadline ? text : slots[si].sample)
+  /**
+   * The cover is placed from its reference, not from the record: the measured
+   * type box and the measured device boxes. Everything else on the cover is
+   * dropped, because the record's caption positions are defaults.
+   */
+  const coverOv = new Map<number, { x?: number; top?: number; w?: number; size?: number; rotate?: number; drop?: boolean; lines?: number; color?: string; rule?: boolean; dy?: number }>()
+  if (cm) {
+    const headIdx = slots.map((s2, i2) => ({ s2, i2 })).filter((o) => o.s2.role === 'headline').map((o) => o.i2)
+    headIdx.forEach((si, k) => {
+      const box = cm.type[Math.min(k, cm.type.length - 1)]
+      if (!box || (k > 0 && cm.type.length === 1)) {
+        coverOv.set(si, { drop: true })
+        return
+      }
+      const body = slotText(si)
+      const lh = slots[si].lineHeight || 1
+      // The copy's own breaks decide the line count; the reference's line count
+      // is only a fallback for copy that arrives unbroken.
+      const lines = Math.max(1, body.includes('\n') ? body.split('\n').length : cm.lines || 1)
+      const longest = Math.max(4, ...body.split('\n').map((l) => l.length))
+      const byH = (box[3] * H) / (lines * lh) / W
+      const byW = (box[2] * 0.96) / (longest * 0.64)
+      if (cm.rotate) {
+        // A vertical strip: the box width is the strip, the box height is the run.
+        const byStrip = (box[2] * 0.92) / 1.25
+        const byRun = (box[3] * 0.98) / (longest * 0.64)
+        // rotate(-90) runs the block upward from its anchor, rotate(90) runs it
+        // down; either way the anchor is the strip's right edge, so the block
+        // lands inside the measured box instead of above the card.
+        const anchorX = box[0] + box[2]
+        const anchorY = cm.rotate < 0 ? box[1] + box[3] : box[1]
+        coverOv.set(si, { x: anchorX, top: anchorY, w: box[3], size: Math.min(byStrip, byRun), rotate: cm.rotate, lines })
+      } else {
+        coverOv.set(si, { x: box[0], top: box[1], w: box[2], size: Math.min(byH, byW), rotate: cm.rotate, lines })
+      }
+    })
+    slots.forEach((s2, si) => {
+      if (s2.role !== 'headline') coverOv.set(si, { drop: true })
+    })
+  }
+
+  const second = d.surface.to ?? d.roles.base
+  const surface =
+    d.surface.kind === 'gradient'
+      ? `radial-gradient(ellipse at 50% 42%, ${d.surface.from} 0%, ${second} 72%)`
+      : d.surface.kind === 'gradient-v'
+        ? `linear-gradient(180deg, ${d.surface.from} 0%, ${second} 100%)`
+        : d.surface.kind === 'vignette'
+          ? `radial-gradient(ellipse at 50% 42%, ${second} 0%, ${d.surface.from} 72%)`
+          : d.roles.base
+
+  return (
+    <div
+      data-intent={cm ? String(cm.intent) : undefined}
+      data-copy={index === 0 && !headline && HEADLINES[(d as unknown as { id?: string }).id ?? '']?.[0] ? 'engine' : undefined}
+      data-bleed={cm?.bleed ? 'true' : undefined}
+      style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: surface }}
+    >
+      {d.surface.kind === 'cloth' ? (
+        <ClothGround W={W} H={H} tint={d.surface.from} base={d.surface.base} typeZone={d.surface.typeZone} deviceZone={d.surface.deviceZone} />
+      ) : null}
+      {d.surface.kind === 'panel' ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: W * 0.06,
+            top: H * 0.055,
+            width: W * 0.88,
+            height: H - H * 0.11,
+            borderRadius: W * 0.05,
+            background: second,
+          }}
+        />
+      ) : null}
+      {d.surface.kind === 'split-v' ? (
+        <>
+          <div style={{ position: 'absolute', inset: 0, background: d.surface.from, clipPath: 'inset(0 0 42% 0)' }} />
+          <div style={{ position: 'absolute', inset: 0, background: second, clipPath: 'inset(58% 0 0 0)' }} />
+        </>
+      ) : null}
+      {d.surface.kind === 'photo' && d.surface.photo ? (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundImage: `url(${d.surface.photo})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            filter: 'grayscale(1) contrast(1.08) brightness(0.9)',
+            mixBlendMode: 'luminosity',
+          }}
+        />
+      ) : null}
+      {allBodies.map((b, i) => (
+        <div
+          key={i}
+          data-device="true"
+          style={{
+            position: 'absolute',
+            left: b.x * W,
+            top: b.y * H,
+            width: b.w * W,
+            height: b.h ? b.h * H : b.w * W * 2.17,
+            transform: b.rotate ? `rotate(${b.rotate}deg)` : undefined,
+            borderRadius: d.framed === false ? 0 : W * 0.05,
+            overflow: 'hidden',
+            border: d.framed === false ? undefined : `${Math.max(2, W * 0.008)}px solid ${d.roles.frame}`,
+            boxShadow:
+              d.framed === false
+                ? 'none'
+                : d.surface.kind === 'cloth' || d.surface.kind === 'photo'
+                  ? `0 ${W * 0.05}px ${W * 0.12}px rgba(0,0,0,0.42), 0 ${W * 0.012}px ${W * 0.03}px rgba(0,0,0,0.3)`
+                  : `0 ${W * 0.03}px ${W * 0.08}px rgba(0,0,0,0.3)`,
+            background: '#fff',
+            zIndex: 3,
+          }}
+        >
+          {image ? (
+            <img src={image} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          ) : screenFor(tid ?? '', index, i) ? (
+            <SampleScreen
+              id={screenFor(tid ?? '', index, i) as string}
+              w={b.w * W}
+              h={b.h ? b.h * H : b.w * W * 2.17}
+              crop={d.framed === false}
+            />
+          ) : null}
+        </div>
+      ))}
+      {g?.shapes?.map((sh, i) => (
+        <div
+          key={`sh${i}`}
+          data-shape={sh.kind}
+          style={{
+            position: 'absolute',
+            left: sh.x * W,
+            top: sh.y * H,
+            width: sh.w * W,
+            height: (sh.h ?? sh.w) * H,
+            borderRadius: sh.kind === 'circle' ? '50%' : 0,
+            background: sh.fill,
+            zIndex: 4,
+          }}
+        />
+      ))}
+      {g?.texts?.length ? (
+        <>
+          {slots.map((slot, si) => {
+            const ov = coverOv.get(si) ?? d.overrides?.find((o) => o.slide === index && o.slot === si)
+            if (ov?.drop && !showAllSlots) return null
+            const slotColor = ov?.color
+              ? (d.roles as Record<string, string>)[ov.color] ?? ov.color
+              : readableSlotColor(d, (slot.y + (slot.h ?? 0.1) / 2) / 1, d.roles.type)
+            const body = slotText(si)
+            // An empty slot draws nothing: a zero-height box is not a slot.
+            if (!body.trim()) return null
+            // A caption that repeats the headline is a copy defect, not a
+            // composition: the slot exists but has nothing of its own to say.
+            if (!showAllSlots && si !== firstHeadline && body.trim() === text.trim()) return null
+            return (
+            <div key={si}>
+              {slot.decoration === 'rule' && slot.ruleBox && !ov?.rule ? (
+                <div
+                  style={{
+                    position: 'absolute',
+                    left: slot.ruleBox.x * W,
+                    top: slot.ruleBox.y * H,
+                    width: slot.ruleBox.w * W,
+                    height: Math.max(1, (slot.ruleBox.h ?? 0.004) * H),
+                    background: d.roles.type,
+                    opacity: 0.85,
+                    zIndex: 5,
+                  }}
+                />
+              ) : null}
+              <div
+                data-text={slot.role}
+                data-placement={placement}
+                style={{
+                  position: 'absolute',
+                  left: slot.anchor === 'right' && !ov ? undefined : (ov?.x ?? slot.x) * W,
+                  right: slot.anchor === 'right' ? slot.x * W : undefined,
+                  top: (ov?.top ?? slot.y + (ov?.dy ?? 0)) * H,
+                  width: (ov?.w ?? slot.w) * W,
+                  textAlign: slot.align,
+                  color: slotColor,
+                  fontFamily: treatment ? (treatment.face.includes('serif') ? '"Playfair Display", Georgia, serif' : treatment.face.includes('mono') ? '"JetBrains Mono", ui-monospace, monospace' : slot.family) : slot.family,
+                  textTransform: treatment ? (treatment.case === 'UPPER' ? 'uppercase' : treatment.case === 'lower' ? 'lowercase' : 'none') : slot.transform,
+                  fontStyle: treatment && treatment.face.includes('italic') ? 'italic' : slot.italic ? 'italic' : 'normal',
+                  fontWeight: treatment ? (treatment.face.includes('bold') || treatment.face.includes('heavy') ? 800 : 600) : slot.weight,
+                  letterSpacing: `${slot.letterSpacing}em`,
+                  fontSize: (ov?.size ?? slot.size) * W,
+                  lineHeight: slot.lineHeight,
+                  transform: (ov?.rotate ?? slot.rotate) ? `rotate(${ov?.rotate ?? slot.rotate}deg)` : undefined,
+                  transformOrigin: (ov?.rotate ?? slot.rotate) ? 'left top' : slot.anchor === 'right' ? 'top right' : 'top left',
+                  whiteSpace: slot.wrap === false ? 'nowrap' : 'pre-line',
+                  zIndex: 6,
+                }}
+              >
+                {body}
+                {ov?.rule ? (
+                  <div
+                    data-rule="true"
+                    style={{
+                      marginTop: (ov.size ?? slot.size) * W * 0.22,
+                      width: 0.34 * W,
+                      height: Math.max(1.5, W * 0.0016),
+                      background: d.roles.type,
+                      opacity: 0.9,
+                    }}
+                  />
+                ) : null}
+              </div>
+            </div>
+            )
+          })}
+        </>
+      ) : t ? (
+      <div
+        data-text="headline"
+        data-placement={placement}
+        style={{
+          position: 'absolute',
+          left: t.x,
+          top: t.y,
+          width: t.w,
+          textAlign: t.align,
+          color: d.roles.type,
+          fontFamily:
+            d.treatment === 'serif-italic'
+              ? '"Playfair Display", Georgia, serif'
+              : d.treatment === 'oversized'
+                ? '"Space Grotesk", system-ui, sans-serif'
+                : '"Geist", system-ui, sans-serif',
+          fontWeight: d.treatment === 'oversized' ? 700 : d.treatment === 'stacked-bold' ? 800 : 500,
+          fontStyle: d.treatment === 'serif-italic' ? 'italic' : 'normal',
+          textTransform: d.treatment === 'oversized' ? 'uppercase' : 'none',
+          letterSpacing: d.treatment === 'oversized' ? '-0.045em' : d.treatment === 'stacked-bold' ? '-0.04em' : '-0.02em',
+          fontSize: Math.min(
+            W * (d.treatment === 'oversized' ? 0.135 : d.treatment === 'stacked-bold' ? 0.115 : 0.085),
+            // fit the longest word inside the resolved box, never overflow it
+            (t.w * 0.94) / Math.max(4, (d.headline.split(/\s+/).reduce((a, b) => (b.length > a.length ? b : a), '').length) * 0.56),
+          ),
+          lineHeight: d.treatment === 'oversized' ? 0.9 : 1.12,
+          zIndex: 6,
+        }}
+      >
+        {text}
+      </div>
+      ) : (
+        <div data-placement-refused="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', color: d.roles.type, fontFamily: 'ui-monospace, monospace', fontSize: W * 0.03, zIndex: 9 }}>
+          placement {placement} refused: no clear box
+        </div>
+      )}
+    </div>
+  )
+}

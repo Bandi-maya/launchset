@@ -1,0 +1,7055 @@
+{
+ "atlas": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Everything in one place.",
+     "x": 0.02,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08571439393939394,
+     "weight": 700,
+     "lineHeight": 0.8599992929301856,
+     "letterSpacing": -0.04499995580813661,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Every number, one place.",
+     "x": 0.075,
+     "y": 0.7,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.56,
+     "y": 0.22,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "See the whole month.",
+     "x": 0.48,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 0.8600000000000001,
+     "letterSpacing": -0.045000000000000005,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Every number, one place.",
+     "x": 0.48,
+     "y": 0.68,
+     "w": 0.44,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.12,
+     "y": 0.24,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Track it without thinking.",
+     "x": 0.04,
+     "y": 0.32,
+     "w": 0.92,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.16,
+     "weight": 700,
+     "lineHeight": 0.8600000000000001,
+     "letterSpacing": -0.045,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Numbers that make sense.",
+     "x": 0.075,
+     "y": 0.64,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.8599999999999999,
+     "letterSpacing": -0.045,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Every number, one place.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Start your first week.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 0.8600024636610003,
+     "letterSpacing": -0.045000000000000005,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "North",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Every number, one place.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "bloom": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Good food, a calmer you.",
+     "x": 0.075,
+     "y": 0.26,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.15525,
+     "weight": 500,
+     "lineHeight": 1.0799980481139901,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.075,
+     "y": 0.477469,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Cook from what you have.",
+     "x": 0.075,
+     "y": 0.24,
+     "w": 0.58,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 500,
+     "lineHeight": 1.08,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.075,
+     "y": 0.382908,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.66,
+     "y": 0.42,
+     "w": 0.34,
+     "h": 0.339573,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every step, in order.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 500,
+     "lineHeight": 1.0799988185953098,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2,
+     "y": -0.02,
+     "w": 0.6,
+     "h": 0.599247,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "\u201cTwenty minutes, start to plate.\u201d",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10925,
+     "weight": 500,
+     "lineHeight": 1.0800013868663754,
+     "letterSpacing": -0.019999999999999997,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.075,
+     "y": 0.326799,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.62,
+     "y": 0.56,
+     "w": 0.3,
+     "h": 0.299623,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Eat well this week.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 500,
+     "lineHeight": 1.0800005474802223,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Ladle",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "tandem": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Shared lists, no repeats.",
+     "x": 0.075,
+     "y": 0.62,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 800,
+     "lineHeight": 0.9800000000000001,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Plan it together.",
+     "x": 0.075,
+     "y": 0.713201,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.315152,
+     "y": 0.10007,
+     "w": 0.369697,
+     "h": 0.369247,
+     "rotate": 3.6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Plan the week as a pair.",
+     "x": 0.075,
+     "y": 0.09,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 800,
+     "lineHeight": 0.9799975059234318,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.069697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": -9,
+     "anchor": "left"
+    },
+    {
+     "x": 0.519697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 9,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "See who did what.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 800,
+     "lineHeight": 0.9799999999999999,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": -10.8,
+     "anchor": "left"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 10.8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Two calendars, one view.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 800,
+     "lineHeight": 0.9800000000000001,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.227273,
+     "y": 0.420153,
+     "w": 0.545455,
+     "h": 0.544979,
+     "rotate": 4.5,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Nobody buys milk twice.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 800,
+     "lineHeight": 0.9800032848813337,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Twogether",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Plan it together.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "ledger": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Spending, in plain sight.",
+     "x": 0.075,
+     "y": 0.66,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.659998,
+      "w": 0.441998,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Every expense, sorted.",
+     "x": 0.075,
+     "y": 0.747448,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.1,
+     "y": -0.02,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every expense, one list.",
+     "x": 0.075,
+     "y": 0.74,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05643,
+     "weight": 700,
+     "lineHeight": 1.2799996240985076,
+     "letterSpacing": 0.15999978519914723,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.739997,
+      "w": 0.441998,
+      "h": 0.000944,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Every expense, sorted.",
+     "x": 0.075,
+     "y": 0.818703,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.06,
+     "y": -0.02,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.05,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.08,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.11,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Know the month early.",
+     "x": 0.075,
+     "y": 0.72,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.719998,
+      "w": 0.415992,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.04,
+     "y": -0.01,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.04,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Bills before they bite.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.079999,
+      "w": 0.441998,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Every expense, sorted.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.12,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Tab",
+     "x": 0,
+     "y": 0.742845,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05499999999999999,
+     "weight": 700,
+     "lineHeight": 1.5000000000000002,
+     "letterSpacing": 0,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.18,
+     "y": -0.04,
+     "w": 0.64,
+     "h": 0.639198,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "halo": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "A calmer, brighter you.",
+     "x": 0.075,
+     "y": 0.66,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 600,
+     "lineHeight": 1.05,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Five quiet minutes.",
+     "x": 0.075,
+     "y": 0.765628,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.059848,
+     "y": 0.160042,
+     "w": 0.680303,
+     "h": 0.679219,
+     "rotate": 3,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Five minutes of quiet.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 600,
+     "lineHeight": 1.0499970464882746,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.236364,
+     "y": 0.440028,
+     "w": 0.52803,
+     "h": 0.527197,
+     "rotate": -1.2,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Breathe with the sound.",
+     "x": 0.58,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 600,
+     "lineHeight": 1.05,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Five quiet minutes.",
+     "x": 0.58,
+     "y": 0.396192,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.200139,
+     "w": 0.431061,
+     "h": 0.430614,
+     "rotate": -4.8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Sit down, switch off.",
+     "x": 0.075,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 600,
+     "lineHeight": 1.05,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Five quiet minutes.",
+     "x": 0.075,
+     "y": 0.404937,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.5,
+     "y": 0.200139,
+     "w": 0.448485,
+     "h": 0.448396,
+     "rotate": 4.8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Come back to yourself.",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 600,
+     "lineHeight": 1.0499999999999998,
+     "letterSpacing": -0.03,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.28,
+     "y": 0.4,
+     "w": 0.44,
+     "h": 0.439449,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "monolith": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Stronger",
+     "x": 0,
+     "y": 0.36,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.07589318181818182,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.029999900178680164,
+     "align": "right",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "every week.",
+     "x": 0.68,
+     "y": 0.36,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.108,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.03,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.3,
+     "y": 0.179916,
+     "w": 0.506061,
+     "h": 0.50523,
+     "rotate": 8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Log it, then forget it.",
+     "x": 0.48,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Stronger every week.",
+     "x": 0.48,
+     "y": 0.68,
+     "w": 0.44,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.119697,
+     "y": 0.239888,
+     "w": 0.466667,
+     "h": 0.46583,
+     "rotate": -8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Progress you can see.",
+     "x": 0.04,
+     "y": 0.32,
+     "w": 0.92,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.16,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Plates, reps, rest.",
+     "x": 0.075,
+     "y": 0.64,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.03,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Stronger every week.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Your next session.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 1,
+     "letterSpacing": -0.030000000000000002,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Rep",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Stronger every week.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "stack": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Done by six.",
+     "x": 0.075,
+     "y": 0.18,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.108,
+     "weight": 700,
+     "lineHeight": 1.0800014029180696,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.359848,
+     "y": 0.420153,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 6,
+     "anchor": "left"
+    },
+    {
+     "x": 0.469697,
+     "y": 0.480126,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 6,
+     "anchor": "left"
+    },
+    {
+     "x": 0.580303,
+     "y": 0.540098,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Small tasks, cleared.",
+     "x": 0.075,
+     "y": 0.09,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 700,
+     "lineHeight": 1.079997505923432,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.069697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": -6,
+     "anchor": "left"
+    },
+    {
+     "x": 0.519697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Tag it and forget it.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1.0799999999999998,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": -7.2,
+     "anchor": "left"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 7.2,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Today only, no backlog.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 1.08,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.227273,
+     "y": 0.420153,
+     "w": 0.545455,
+     "h": 0.544979,
+     "rotate": 3,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Two taps per task.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 1.0800005474802223,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Chip",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Small tasks, cleared.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "frame": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Notes, kept quiet.",
+     "x": 0.020455,
+     "y": 0.10007,
+     "w": 0.610606,
+     "h": 0.042887,
+     "rotate": 90,
+     "anchor": "right",
+     "size": 0.062,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": 0.04,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": false,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Just your notes.",
+     "x": 0.1,
+     "y": 0.78,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.22,
+     "y": 0.24,
+     "w": 0.462,
+     "h": 0.461419,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "No folders to manage.",
+     "x": 0.075,
+     "y": 0.24,
+     "w": 0.58,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 0.9400000000000002,
+     "letterSpacing": 0.02,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Just your notes.",
+     "x": 0.075,
+     "y": 0.382908,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.66,
+     "y": 0.42,
+     "w": 0.34,
+     "h": 0.339573,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Find it in a second.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 700,
+     "lineHeight": 0.9400023628093804,
+     "letterSpacing": 0.02,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2,
+     "y": -0.02,
+     "w": 0.6,
+     "h": 0.599247,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "\u201cWrite and get on.\u201d",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10925,
+     "weight": 700,
+     "lineHeight": 0.939997226267249,
+     "letterSpacing": 0.019999999999999997,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Just your notes.",
+     "x": 0.075,
+     "y": 0.326799,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.62,
+     "y": 0.56,
+     "w": 0.3,
+     "h": 0.299623,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Quietly organised.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 0.9400030111412225,
+     "letterSpacing": 0.02,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Plain",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Just your notes.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "orbit": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Ten minutes a day.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 500,
+     "lineHeight": 1.1600012470382841,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Ten minutes a day.",
+     "x": 0.075,
+     "y": 0.218054,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.080303,
+     "y": 0.529986,
+     "w": 0.325758,
+     "h": 0.325314,
+     "rotate": -6,
+     "anchor": "left"
+    },
+    {
+     "x": 0.39,
+     "y": 0.46,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.7,
+     "y": 0.529986,
+     "w": 0.325758,
+     "h": 0.325314,
+     "rotate": 6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Words that stick.",
+     "x": 0.62,
+     "y": 0.34,
+     "w": 0.31,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 500,
+     "lineHeight": 1.1600035442140706,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Ten minutes a day.",
+     "x": 0.62,
+     "y": 0.444937,
+     "w": 0.3,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.05,
+     "y": 0.2,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Speak from week one.",
+     "x": 0.075,
+     "y": 0.76,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.076,
+     "weight": 500,
+     "lineHeight": 1.1599980063795854,
+     "letterSpacing": -0.010000000000000002,
+     "align": "center",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.15,
+     "y": -0.05,
+     "w": 1.05,
+     "h": 1.048682,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Real conversations.",
+     "x": 0.3,
+     "y": 0.08,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.051020378787878795,
+     "weight": 500,
+     "lineHeight": 1.160001425455366,
+     "letterSpacing": -0.009999999999999998,
+     "align": "center",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.059848,
+     "y": 0.239888,
+     "w": 0.352273,
+     "h": 0.351464,
+     "rotate": -2.4,
+     "anchor": "left"
+    },
+    {
+     "x": 0.559848,
+     "y": 0.239888,
+     "w": 0.352273,
+     "h": 0.351464,
+     "rotate": 2.4,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Your streak starts now.",
+     "x": 0.075,
+     "y": 0.14,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 500,
+     "lineHeight": 1.16,
+     "letterSpacing": -0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": true,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.075,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.25,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.425,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.775,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "column": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Read more this year.",
+     "x": 0.075,
+     "y": 0.660042,
+     "w": 0.85,
+     "h": 0.114365,
+     "rotate": -90,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 0.92,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Read more this year.",
+     "x": 0.075,
+     "y": 0.765628,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.06,
+     "y": 0.16,
+     "w": 0.68,
+     "h": 0.679146,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "A shelf in your pocket.",
+     "x": 0.075,
+     "y": 0.10007,
+     "w": 0.85,
+     "h": 0.108787,
+     "rotate": -90,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 700,
+     "lineHeight": 0.9200011814046903,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.236,
+     "y": 0.44,
+     "w": 0.528,
+     "h": 0.527336,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Pick up where you left off.",
+     "x": 0.580303,
+     "y": 0.299861,
+     "w": 0.340152,
+     "h": 0.1447,
+     "rotate": -90,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 700,
+     "lineHeight": 0.9199982278929648,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Read more this year.",
+     "x": 0.58,
+     "y": 0.396192,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.02,
+     "y": 0.2,
+     "w": 0.4312,
+     "h": 0.430659,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Notes in the margin.",
+     "x": 0.075,
+     "y": 0.299861,
+     "w": 0.340152,
+     "h": 0.108438,
+     "rotate": -90,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 700,
+     "lineHeight": 0.9199982278929648,
+     "letterSpacing": -0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Read more this year.",
+     "x": 0.075,
+     "y": 0.404937,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.4488,
+     "h": 0.448236,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Finish the chapter.",
+     "x": 0.075,
+     "y": 0.200139,
+     "w": 0.85,
+     "h": 0.040098,
+     "rotate": -90,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.9199999999999999,
+     "letterSpacing": -0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.28,
+     "y": 0.4,
+     "w": 0.44,
+     "h": 0.439449,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "quarry": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Twenty five minutes.",
+     "x": 0.075,
+     "y": 0.66,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.84,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Twenty five minutes.",
+     "x": 0.075,
+     "y": 0.747448,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.1,
+     "y": -0.02,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "One thing at a time.",
+     "x": 0.075,
+     "y": 0.74,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 700,
+     "lineHeight": 0.8400000000000001,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Twenty five minutes.",
+     "x": 0.075,
+     "y": 0.818703,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.06,
+     "y": -0.02,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.05,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.08,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.11,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Take the break.",
+     "x": 0.075,
+     "y": 0.72,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.84,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.04,
+     "y": -0.01,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.04,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Stop when it rings.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.84,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Twenty five minutes.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.12,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Quiet",
+     "x": 0,
+     "y": 0.742845,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05499999999999999,
+     "weight": 700,
+     "lineHeight": 1.5000000000000002,
+     "letterSpacing": 0,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.18,
+     "y": -0.04,
+     "w": 0.64,
+     "h": 0.639198,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "drift": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "fall asleep faster.",
+     "x": 0.075,
+     "y": 0.62,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 600,
+     "lineHeight": 1,
+     "letterSpacing": -0.05,
+     "align": "center",
+     "transform": "lowercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Sleep you can measure.",
+     "x": 0.075,
+     "y": 0.713201,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.315152,
+     "y": 0.10007,
+     "w": 0.369697,
+     "h": 0.369247,
+     "rotate": -2.8,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "wind down with sound.",
+     "x": 0.075,
+     "y": 0.09,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 600,
+     "lineHeight": 1,
+     "letterSpacing": -0.05,
+     "align": "center",
+     "transform": "lowercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.069697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 7,
+     "anchor": "left"
+    },
+    {
+     "x": 0.519697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": -7,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "a quieter last hour.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 600,
+     "lineHeight": 1,
+     "letterSpacing": -0.049999999999999996,
+     "align": "center",
+     "transform": "lowercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 8.4,
+     "anchor": "left"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": -8.4,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "wake up rested.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 600,
+     "lineHeight": 1,
+     "letterSpacing": -0.05,
+     "align": "center",
+     "transform": "lowercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.227273,
+     "y": 0.420153,
+     "w": 0.545455,
+     "h": 0.544979,
+     "rotate": -3.5,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "eight hours, tracked.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 600,
+     "lineHeight": 1,
+     "letterSpacing": -0.049999999999999996,
+     "align": "center",
+     "transform": "lowercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Dusk",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Sleep you can measure.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "poster": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Make room.",
+     "x": 0.195999,
+     "y": 0.266938,
+     "w": 0.60799,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 800,
+     "lineHeight": 0.92,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.3,
+     "y": 0.62,
+     "w": 0.3432,
+     "h": 0.342769,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": [
+    {
+     "kind": "circle",
+     "x": 0.1,
+     "y": 0.14,
+     "w": 0.8,
+     "h": 0.368201,
+     "fill": "rgb(255, 255, 255)"
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every dive, logged.",
+     "x": 0.075,
+     "y": 0.24,
+     "w": 0.58,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 800,
+     "lineHeight": 0.92,
+     "letterSpacing": -0.04,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Log every dive.",
+     "x": 0.075,
+     "y": 0.382908,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.66,
+     "y": 0.42,
+     "w": 0.34,
+     "h": 0.339573,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Depth, time, visibility.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 800,
+     "lineHeight": 0.9200011814046903,
+     "letterSpacing": -0.04,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2,
+     "y": -0.02,
+     "w": 0.6,
+     "h": 0.599247,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": [
+    {
+     "kind": "circle",
+     "x": 0.057576,
+     "y": 0.089609,
+     "w": 0.22197,
+     "h": 0.236053,
+     "fill": "color(srgb 0.856549 0.623137 0.525882)"
+    },
+    {
+     "kind": "circle",
+     "x": 0.048295,
+     "y": 0.170851,
+     "w": 0.183333,
+     "h": 0.187238,
+     "fill": "color(srgb 0.907451 0.756863 0.694118)"
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "\u201cSites worth returning to.\u201d",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10925,
+     "weight": 800,
+     "lineHeight": 0.9199986131336245,
+     "letterSpacing": -0.039999999999999994,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Log every dive.",
+     "x": 0.075,
+     "y": 0.326799,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.62,
+     "y": 0.56,
+     "w": 0.3,
+     "h": 0.299623,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Bring home a story.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 800,
+     "lineHeight": 0.9199994525197778,
+     "letterSpacing": -0.04,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Reef",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Log every dive.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "relay": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Sell it in a minute.",
+     "x": 0.075,
+     "y": 0.12,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 1.06,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Sell it in a minute.",
+     "x": 0.075,
+     "y": 0.238054,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.075,
+     "y": 0.52,
+     "w": 0.15,
+     "h": 0.149812,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.25,
+     "y": 0.52,
+     "w": 0.15,
+     "h": 0.149812,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.425,
+     "y": 0.52,
+     "w": 0.15,
+     "h": 0.149812,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.52,
+     "w": 0.15,
+     "h": 0.149812,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.775,
+     "y": 0.52,
+     "w": 0.15,
+     "h": 0.149812,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Local buyers, real prices.",
+     "x": 0.62,
+     "y": 0.34,
+     "w": 0.31,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.07908181818181818,
+     "weight": 700,
+     "lineHeight": 1.0599973176993522,
+     "letterSpacing": -0.029999904203548297,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Sell it in a minute.",
+     "x": 0.62,
+     "y": 0.444937,
+     "w": 0.3,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.05,
+     "y": 0.2,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Chat before you meet.",
+     "x": 0.075,
+     "y": 0.76,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.076,
+     "weight": 700,
+     "lineHeight": 1.0599980063795853,
+     "letterSpacing": -0.03,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.15,
+     "y": -0.05,
+     "w": 1.05,
+     "h": 1.048682,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "No fees on the first sale.",
+     "x": 0.3,
+     "y": 0.08,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.076,
+     "weight": 700,
+     "lineHeight": 1.0599980063795853,
+     "letterSpacing": -0.03,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.06,
+     "y": 0.24,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.56,
+     "y": 0.24,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Clear out the cupboard.",
+     "x": 0.075,
+     "y": 0.14,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1.06,
+     "letterSpacing": -0.03,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.075,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.25,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.425,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.775,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "chorus": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Your plants, in good hands.",
+     "x": 0.075,
+     "y": 0.62,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 600,
+     "lineHeight": 1.1,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Your plants, in good hands.",
+     "x": 0.075,
+     "y": 0.713201,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.315152,
+     "y": 0.10007,
+     "w": 0.369697,
+     "h": 0.369247,
+     "rotate": 2,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Water on time.",
+     "x": 0.075,
+     "y": 0.09,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 600,
+     "lineHeight": 1.1,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.069697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": -5,
+     "anchor": "left"
+    },
+    {
+     "x": 0.519697,
+     "y": 0.339958,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 5,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Know what it needs.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 600,
+     "lineHeight": 1.0999999999999999,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": -6,
+     "anchor": "left"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.299861,
+     "w": 0.37803,
+     "h": 0.377964,
+     "rotate": 6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every leaf tracked.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 600,
+     "lineHeight": 1.1,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.227273,
+     "y": 0.420153,
+     "w": 0.545455,
+     "h": 0.544979,
+     "rotate": 2.5,
+     "anchor": "left"
+    }
+   ],
+   "shapes": [
+    {
+     "kind": "circle",
+     "x": 0.05303,
+     "y": 0.081241,
+     "w": 0.202273,
+     "h": 0.214435,
+     "fill": "color(srgb 0.934353 0.635294 0.562353)"
+    },
+    {
+     "kind": "circle",
+     "x": 0.078397,
+     "y": 0.15516,
+     "w": 0.166667,
+     "h": 0.170153,
+     "fill": "color(srgb 0.957647 0.764706 0.717647)"
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Green, not guesswork.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 600,
+     "lineHeight": 1.0999972625988885,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Fern",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Your plants, in good hands.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "meridian": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "4.9",
+     "x": 0.02,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.14175000000000001,
+     "weight": 700,
+     "lineHeight": 0.8399978622200843,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Four point nine, average.",
+     "x": 0.075,
+     "y": 0.7,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.56,
+     "y": 0.22,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Rated by 12,000 savers.",
+     "x": 0.48,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12244924242424243,
+     "weight": 700,
+     "lineHeight": 0.8399955454641068,
+     "letterSpacing": -0.04999987626289186,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Four point nine, average.",
+     "x": 0.48,
+     "y": 0.68,
+     "w": 0.44,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.12,
+     "y": 0.24,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every rupee, counted.",
+     "x": 0.04,
+     "y": 0.32,
+     "w": 0.92,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.16,
+     "weight": 700,
+     "lineHeight": 0.84,
+     "letterSpacing": -0.05,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Bills before they bite.",
+     "x": 0.075,
+     "y": 0.64,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.84,
+     "letterSpacing": -0.049999999999999996,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Four point nine, average.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Save without thinking.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 0.8399989050395554,
+     "letterSpacing": -0.049999999999999996,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Yield",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Four point nine, average.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "loom": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Cook something good.",
+     "x": 0.075,
+     "y": 0.12,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11610000000000001,
+     "weight": 600,
+     "lineHeight": 1.0500026100801294,
+     "letterSpacing": -0.029999999999999995,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.075,
+     "y": 0.225628,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.280303,
+     "y": 0.39993,
+     "w": 0.448485,
+     "h": 0.448396,
+     "rotate": -4,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Tonight, sorted.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 600,
+     "lineHeight": 1.0499970464882746,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.236364,
+     "y": 0.440028,
+     "w": 0.52803,
+     "h": 0.527197,
+     "rotate": 1.6,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Shop from the list.",
+     "x": 0.58,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 600,
+     "lineHeight": 1.05,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.58,
+     "y": 0.396192,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.019697,
+     "y": 0.200139,
+     "w": 0.431061,
+     "h": 0.430614,
+     "rotate": 6.4,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Cook along, step by step.",
+     "x": 0.075,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 600,
+     "lineHeight": 1.05,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Recipes worth keeping.",
+     "x": 0.075,
+     "y": 0.404937,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.5,
+     "y": 0.200139,
+     "w": 0.448485,
+     "h": 0.448396,
+     "rotate": -6.4,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Leftovers planned.",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 600,
+     "lineHeight": 1.0499999999999998,
+     "letterSpacing": -0.03,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.28,
+     "y": 0.4,
+     "w": 0.44,
+     "h": 0.439449,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "foundry": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Built to last.",
+     "x": 0.02,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.14175000000000001,
+     "weight": 700,
+     "lineHeight": 0.9499973277751055,
+     "letterSpacing": -0.019999999999999997,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Built for the long haul.",
+     "x": 0.075,
+     "y": 0.7,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.56,
+     "y": 0.22,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every session, logged.",
+     "x": 0.48,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10714318181818182,
+     "weight": 700,
+     "lineHeight": 0.9499961111228956,
+     "letterSpacing": -0.019999929293143558,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Built for the long haul.",
+     "x": 0.48,
+     "y": 0.68,
+     "w": 0.44,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.12,
+     "y": 0.24,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Progress you can see.",
+     "x": 0.04,
+     "y": 0.32,
+     "w": 0.92,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.16,
+     "weight": 700,
+     "lineHeight": 0.95,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Plates, reps, rest.",
+     "x": 0.075,
+     "y": 0.64,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 0.95,
+     "letterSpacing": -0.02,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Built for the long haul.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Start week one.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 0.9500013687005558,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Iron",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Built for the long haul.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "mosaic": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Work worth showing.",
+     "x": 0.075,
+     "y": 0.66,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.659998,
+      "w": 0.441998,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Work worth showing.",
+     "x": 0.075,
+     "y": 0.747448,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.1,
+     "y": -0.02,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every project, laid out.",
+     "x": 0.075,
+     "y": 0.74,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05643,
+     "weight": 700,
+     "lineHeight": 1.2799996240985076,
+     "letterSpacing": 0.15999978519914723,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.739997,
+      "w": 0.441998,
+      "h": 0.000944,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Work worth showing.",
+     "x": 0.075,
+     "y": 0.818703,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.06,
+     "y": -0.02,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.05,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.08,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.11,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Clients see the process.",
+     "x": 0.075,
+     "y": 0.72,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.719998,
+      "w": 0.415992,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.04,
+     "y": -0.01,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.04,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Feedback in one place.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06269999999999999,
+     "weight": 700,
+     "lineHeight": 1.2800009666038374,
+     "letterSpacing": 0.1599995166980813,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": "rule",
+     "wrap": true,
+     "ruleBox": {
+      "x": 0.075,
+      "y": 0.079999,
+      "w": 0.441998,
+      "h": 0.001049,
+      "rotate": 0,
+      "anchor": "left"
+     }
+    },
+    {
+     "role": "caption",
+     "sample": "Work worth showing.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.12,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Grid",
+     "x": 0,
+     "y": 0.742845,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05499999999999999,
+     "weight": 700,
+     "lineHeight": 1.5000000000000002,
+     "letterSpacing": 0,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.18,
+     "y": -0.04,
+     "w": 0.64,
+     "h": 0.639198,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "signal": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Deals that shout.",
+     "x": 0.075,
+     "y": 0.26,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.15525,
+     "weight": 700,
+     "lineHeight": 1.1799980481139902,
+     "letterSpacing": 0.13999999999999999,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Deals that shout.",
+     "x": 0.075,
+     "y": 0.477469,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Price drops, tracked.",
+     "x": 0.075,
+     "y": 0.24,
+     "w": 0.58,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12946439393939393,
+     "weight": 700,
+     "lineHeight": 1.1800015214198358,
+     "letterSpacing": 0.13999988296770494,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Deals that shout.",
+     "x": 0.075,
+     "y": 0.382908,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.66,
+     "y": 0.42,
+     "w": 0.34,
+     "h": 0.339573,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Never miss a sale.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 700,
+     "lineHeight": 1.1799988185953099,
+     "letterSpacing": 0.14,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2,
+     "y": -0.02,
+     "w": 0.6,
+     "h": 0.599247,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "\u201cCompare in one view.\u201d",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10925,
+     "weight": 700,
+     "lineHeight": 1.1800013868663755,
+     "letterSpacing": 0.13999999999999999,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Deals that shout.",
+     "x": 0.075,
+     "y": 0.326799,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.62,
+     "y": 0.56,
+     "w": 0.3,
+     "h": 0.299623,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Buy when it dips.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 1.1799978100791109,
+     "letterSpacing": 0.14000027374011115,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Holler",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Space Grotesk\", system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Deals that shout.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "terrace": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Go somewhere.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.78,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11610000000000001,
+     "weight": 400,
+     "lineHeight": 1.1399981729439093,
+     "letterSpacing": -0.014999999999999998,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.08,
+     "y": 0.4,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.37,
+     "y": 0.5,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.66,
+     "y": 0.6,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every stop on one map.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 400,
+     "lineHeight": 1.1400023628093805,
+     "letterSpacing": -0.015000000000000001,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.236,
+     "y": 0.44,
+     "w": 0.528,
+     "h": 0.527336,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Days that fit together.",
+     "x": 0.58,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.06746030303030304,
+     "weight": 400,
+     "lineHeight": 1.1399970352934834,
+     "letterSpacing": -0.014999955080204293,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Go somewhere.",
+     "x": 0.58,
+     "y": 0.396192,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.02,
+     "y": 0.2,
+     "w": 0.4312,
+     "h": 0.430659,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Booked, packed, ready.",
+     "x": 0.075,
+     "y": 0.3,
+     "w": 0.34,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 400,
+     "lineHeight": 1.1399964557859295,
+     "letterSpacing": -0.015000000000000001,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Go somewhere.",
+     "x": 0.075,
+     "y": 0.404937,
+     "w": 0.32,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.4488,
+     "h": 0.448236,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Bring home a story.",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 400,
+     "lineHeight": 1.14,
+     "letterSpacing": -0.015,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.28,
+     "y": 0.4,
+     "w": 0.44,
+     "h": 0.439449,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "patch": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Fresh drops, found.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.0837,
+     "weight": 700,
+     "lineHeight": 1.0800025343036095,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.26,
+     "y": 0.28,
+     "w": 0.484,
+     "h": 0.483393,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every size, tracked.",
+     "x": 0.62,
+     "y": 0.34,
+     "w": 0.31,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.0691964393939394,
+     "weight": 700,
+     "lineHeight": 1.0799995182796454,
+     "letterSpacing": -0.020000043792759523,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Sneakers, found.",
+     "x": 0.62,
+     "y": 0.444937,
+     "w": 0.3,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.05,
+     "y": 0.2,
+     "w": 0.4664,
+     "h": 0.465816,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Price alerts that work.",
+     "x": 0.075,
+     "y": 0.76,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.076,
+     "weight": 700,
+     "lineHeight": 1.0800039872408294,
+     "letterSpacing": -0.020000000000000004,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.15,
+     "y": -0.05,
+     "w": 1.05,
+     "h": 1.048682,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Compare in one view.",
+     "x": 0.3,
+     "y": 0.08,
+     "w": 0.4,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.076,
+     "weight": 700,
+     "lineHeight": 1.0800039872408294,
+     "letterSpacing": -0.020000000000000004,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.06,
+     "y": 0.24,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.56,
+     "y": 0.24,
+     "w": 0.352,
+     "h": 0.351559,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Buy when it dips.",
+     "x": 0.075,
+     "y": 0.14,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1.0799999999999998,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.075,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.25,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.425,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.775,
+     "y": 0.4,
+     "w": 0.13,
+     "h": 0.129837,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "pulse": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Tonight, nearby.",
+     "x": 0.075,
+     "y": 0.66,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 400,
+     "lineHeight": 1.02,
+     "letterSpacing": -0.03,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Tonight, nearby.",
+     "x": 0.075,
+     "y": 0.747448,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.1,
+     "y": -0.02,
+     "w": 0.46,
+     "h": 0.459421,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Doors open at nine.",
+     "x": 0.075,
+     "y": 0.74,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.08549999999999999,
+     "weight": 400,
+     "lineHeight": 1.0199982278929647,
+     "letterSpacing": -0.030000000000000002,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Tonight, nearby.",
+     "x": 0.075,
+     "y": 0.818703,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.06,
+     "y": -0.02,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.05,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.08,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.06,
+     "y": -0.11,
+     "w": 0.42,
+     "h": 0.419474,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Guest list in one tap.",
+     "x": 0.075,
+     "y": 0.72,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 400,
+     "lineHeight": 1.02,
+     "letterSpacing": -0.03,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.04,
+     "y": -0.01,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.04,
+     "w": 0.36,
+     "h": 0.359547,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Tables, sorted.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 400,
+     "lineHeight": 1.02,
+     "letterSpacing": -0.03,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Tonight, nearby.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.8,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.05,
+     "y": 0,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": -0.05,
+     "y": -0.12,
+     "w": 0.5,
+     "h": 0.499372,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "After",
+     "x": 0,
+     "y": 0.742845,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.05499999999999999,
+     "weight": 700,
+     "lineHeight": 1.5000000000000002,
+     "letterSpacing": 0,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.18,
+     "y": -0.04,
+     "w": 0.64,
+     "h": 0.639198,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  }
+ ],
+ "veil": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Explore. Travel. Belong.",
+     "x": 0.075,
+     "y": 0.78,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.058,
+     "weight": 700,
+     "lineHeight": 1.18,
+     "letterSpacing": 0.14,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.3,
+     "y": 0.28,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every stop on one map.",
+     "x": 0.075,
+     "y": 0.09,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.1215,
+     "weight": 700,
+     "lineHeight": 1.1799975059234318,
+     "letterSpacing": 0.13999999999999999,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.07,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.52,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Days that fit together.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1.18,
+     "letterSpacing": 0.14,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.02,
+     "y": 0.3,
+     "w": 0.3784,
+     "h": 0.377925,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "w": 0.396,
+     "h": 0.395502,
+     "rotate": 0,
+     "anchor": "left"
+    },
+    {
+     "x": 0.6,
+     "y": 0.3,
+     "w": 0.3784,
+     "h": 0.377925,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Booked, packed, ready.",
+     "x": 0.075,
+     "y": 0.1,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 1.1800000000000002,
+     "letterSpacing": 0.14,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2272,
+     "y": 0.42,
+     "w": 0.5456,
+     "h": 0.544916,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Bring home a story.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 1.1799978100791109,
+     "letterSpacing": 0.14000027374011115,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Voyage",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Explore. Travel. Belong.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Inter, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "atelier": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "A kinder way to see more.",
+     "x": 0.075,
+     "y": 0.26,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.15525,
+     "weight": 400,
+     "lineHeight": 1.139999024056995,
+     "letterSpacing": -0.015,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Book in seconds.",
+     "x": 0.075,
+     "y": 0.477469,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Book in seconds.",
+     "x": 0.075,
+     "y": 0.24,
+     "w": 0.58,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12946439393939393,
+     "weight": 400,
+     "lineHeight": 1.139999882967705,
+     "letterSpacing": -0.014999970741926235,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Book in seconds.",
+     "x": 0.075,
+     "y": 0.382908,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.66,
+     "y": 0.42,
+     "w": 0.34,
+     "h": 0.339573,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Your stylist, remembered.",
+     "x": 0.075,
+     "y": 0.08,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.12825,
+     "weight": 400,
+     "lineHeight": 1.1400023628093805,
+     "letterSpacing": -0.015000000000000001,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.2,
+     "y": -0.02,
+     "w": 0.6,
+     "h": 0.599247,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "\u201cReminders, never missed.\u201d",
+     "x": 0.075,
+     "y": 0.2,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.10925,
+     "weight": 400,
+     "lineHeight": 1.139997226267249,
+     "letterSpacing": -0.014999999999999998,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Book in seconds.",
+     "x": 0.075,
+     "y": 0.326799,
+     "w": 0.5,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.62,
+     "y": 0.56,
+     "w": 0.3,
+     "h": 0.299623,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Walk out glowing.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 400,
+     "lineHeight": 1.1399975363389998,
+     "letterSpacing": -0.015000000000000001,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Sheen",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "\"Playfair Display\", Georgia, serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Book in seconds.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ],
+ "cascade": [
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Your brand, everywhere.",
+     "x": 0.075,
+     "y": 0.12,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.0945,
+     "weight": 700,
+     "lineHeight": 1.2,
+     "letterSpacing": 0.08,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0.140152,
+     "y": 0.39993,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 5.5,
+     "anchor": "left"
+    },
+    {
+     "x": 0.309848,
+     "y": 0.450139,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 11,
+     "anchor": "left"
+    },
+    {
+     "x": 0.480303,
+     "y": 0.5,
+     "w": 0.396212,
+     "h": 0.395397,
+     "rotate": 16.5,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Every asset, one place.",
+     "x": 0.48,
+     "y": 0.3,
+     "w": 0.48,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.13499999999999998,
+     "weight": 700,
+     "lineHeight": 1.2000000000000002,
+     "letterSpacing": 0.08,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Your brand, everywhere.",
+     "x": 0.48,
+     "y": 0.68,
+     "w": 0.44,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": -0.119697,
+     "y": 0.239888,
+     "w": 0.466667,
+     "h": 0.46583,
+     "rotate": -11,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Exports in every size.",
+     "x": 0.04,
+     "y": 0.32,
+     "w": 0.92,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.16,
+     "weight": 700,
+     "lineHeight": 1.2,
+     "letterSpacing": 0.08,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Shared with the team.",
+     "x": 0.075,
+     "y": 0.64,
+     "w": 0.72,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.095,
+     "weight": 700,
+     "lineHeight": 1.2,
+     "letterSpacing": 0.08,
+     "align": "left",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Your brand, everywhere.",
+     "x": 0.075,
+     "y": 0.8,
+     "w": 0.6,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "left",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.66,
+     "h": 0.65917,
+     "rotate": 0,
+     "anchor": "left"
+    }
+   ],
+   "shapes": []
+  },
+  {
+   "texts": [
+    {
+     "role": "headline",
+     "sample": "Ship the campaign.",
+     "x": 0.075,
+     "y": 0.33,
+     "w": 0.85,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.11069999999999999,
+     "weight": 700,
+     "lineHeight": 1.2000013687005557,
+     "letterSpacing": 0.07999986312994443,
+     "align": "center",
+     "transform": "uppercase",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "headline",
+     "sample": "Crest",
+     "x": 0,
+     "y": 0.601255,
+     "w": 1,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.060000000000000005,
+     "weight": 700,
+     "lineHeight": 1.5,
+     "letterSpacing": -0.02,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    },
+    {
+     "role": "caption",
+     "sample": "Your brand, everywhere.",
+     "x": 0.15,
+     "y": 0.638075,
+     "w": 0.7,
+     "h": null,
+     "rotate": 0,
+     "anchor": "left",
+     "size": 0.041999999999999996,
+     "weight": 400,
+     "lineHeight": 1.3499999999999999,
+     "letterSpacing": 0.01,
+     "align": "center",
+     "transform": "none",
+     "italic": false,
+     "family": "Geist, system-ui, sans-serif",
+     "decoration": null,
+     "wrap": true,
+     "ruleBox": null
+    }
+   ],
+   "bodies": [],
+   "shapes": []
+  }
+ ]
+}
