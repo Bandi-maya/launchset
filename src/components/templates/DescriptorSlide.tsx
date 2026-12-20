@@ -618,7 +618,11 @@ export function DescriptorSlide({
       {g?.texts?.length ? (
         <>
           {slots.map((slot, si) => {
-            const ov = coverOv.get(si) ?? d.overrides?.find((o) => o.slide === index && o.slot === si)
+            // A record that declares its space is authoritative: neither the measured
+            // 3:4 cover nor the old hand-written override layer may move or resize it.
+            const ov = declaredCard
+              ? undefined
+              : (coverOv.get(si) ?? d.overrides?.find((o) => o.slide === index && o.slot === si))
             if (ov?.drop && !showAllSlots) return null
             // A record that declares a contrast treatment says the colour outright;
             // otherwise the slot is resolved against what is behind it.
@@ -628,6 +632,17 @@ export function DescriptorSlide({
               : ov?.color
                 ? (d.roles as Record<string, string>)[ov.color] ?? ov.color
                 : readableSlotColor(d, (slot.y + (slot.h ?? 0.1) / 2) / 1, d.roles.type)
+            // Say out loud what the record asked for and what is drawn, so a record
+            // that asks for more than its block can hold is visible in the console
+            // instead of being inferred from pixels.
+            const requestedPx = slot.size * W
+            const reportedSize = (ov?.size ?? slot.size) * W
+            if (slot.role === 'headline') {
+              // eslint-disable-next-line no-console
+              console.info(
+                `[launchset] ${selfId} slide ${index}: headline requested ${requestedPx.toFixed(1)}px, drawn ${reportedSize.toFixed(1)}px, factor ${(reportedSize / requestedPx).toFixed(3)}`,
+              )
+            }
             const body = slotText(si)
             // An empty slot draws nothing: a zero-height box is not a slot.
             if (!body.trim()) return null
@@ -673,7 +688,7 @@ export function DescriptorSlide({
                     ? `${(slot as unknown as { stretch: number }).stretch}%`
                     : undefined,
                   letterSpacing: `${slot.letterSpacing}em`,
-                  fontSize: (ov?.size ?? slot.size) * W,
+                  fontSize: reportedSize,
                   lineHeight: slot.lineHeight,
                   transform: (ov?.rotate ?? slot.rotate) ? `rotate(${ov?.rotate ?? slot.rotate}deg)` : undefined,
                   transformOrigin: (ov?.rotate ?? slot.rotate) ? 'left top' : slot.anchor === 'right' ? 'top right' : 'top left',
