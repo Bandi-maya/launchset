@@ -1,14 +1,10 @@
 import { toBlob } from 'html-to-image'
 import JSZip from 'jszip'
-import geistUrl from '../assets/fonts/geist-normal.woff2?url'
-import interUrl from '../assets/fonts/inter-normal.woff2?url'
-import playfairUrl from '../assets/fonts/playfair-normal.woff2?url'
-import playfairItalicUrl from '../assets/fonts/playfair-italic.woff2?url'
-import spaceUrl from '../assets/fonts/space-normal.woff2?url'
+import { FACES } from '../data/fonts'
 import { inflatePixels, readPng, type PngInfo } from './png'
 import { byteFloor } from './export-floor'
 
-let fontCssPromise: Promise<string> | null = null
+const cssCache = new Map<string, Promise<string>>()
 
 async function toBase64(url: string): Promise<string> {
   const res = await fetch(url)
@@ -22,33 +18,73 @@ async function toBase64(url: string): Promise<string> {
   return btoa(binary)
 }
 
-/**
- * Fonts travel inside the exported SVG, or the rasteriser falls back to a system
- * face and the PNG stops matching the canvas.
- */
-export function fontEmbedCss(): Promise<string> {
-  if (!fontCssPromise) {
-    fontCssPromise = (async () => {
-      const [geist, inter, playfair, playfairItalic, space] = await Promise.all([
-        toBase64(geistUrl),
-        toBase64(interUrl),
-        toBase64(playfairUrl),
-        toBase64(playfairItalicUrl),
-        toBase64(spaceUrl),
-      ])
-      return [
-        `@font-face{font-family:"Geist";src:url(data:font/woff2;base64,${geist}) format("woff2");font-weight:100 900;font-style:normal;}`,
-        `@font-face{font-family:"Inter";src:url(data:font/woff2;base64,${inter}) format("woff2");font-weight:100 900;font-style:normal;}`,
-        `@font-face{font-family:"Playfair Display";src:url(data:font/woff2;base64,${playfair}) format("woff2");font-weight:400 700;font-style:normal;}`,
-        `@font-face{font-family:"Playfair Display";src:url(data:font/woff2;base64,${playfairItalic}) format("woff2");font-weight:400 700;font-style:italic;}`,
-        `@font-face{font-family:"Space Grotesk";src:url(data:font/woff2;base64,${space}) format("woff2");font-weight:300 700;font-style:normal;}`,
-      ].join('\n')
-    })().catch((err) => {
-      fontCssPromise = null
-      throw err
-    })
+/** The families a node actually draws with, read off its own text nodes. */
+function familiesIn(node: HTMLElement): string[] {
+  const seen = new Set<string>()
+  const visit = (el: Element) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+    let text = walker.nextNode()
+    while (text) {
+      if (text.textContent && text.textContent.trim()) {
+        const parent = text.parentElement
+        if (parent) {
+          const family = getComputedStyle(parent).fontFamily.split(',')[0].replace(/["']/g, '').trim()
+          if (family) seen.add(family)
+        }
+      }
+      text = walker.nextNode()
+    }
+    for (const child of Array.from(el.children)) visit(child)
   }
-  return fontCssPromise
+  visit(node)
+  return Array.from(seen)
+}
+
+/**
+ * Fonts travel inside the exported SVG, or the rasteriser falls back to a
+ * system face and the PNG stops matching the canvas. Only the faces the node
+ * actually draws with are embedded: sixteen variable fonts is about 900 KB and
+ * base64 makes it a third larger again.
+ */
+export async function fontEmbedCss(node?: HTMLElement): Promise<string> {
+  const used = node ? familiesIn(node) : []
+  const faces = FACES.filter((f) => used.includes(f.family))
+  const picked = faces.length ? faces : FACES.slice(0, 4)
+  const key = picked.map((f) => f.id).join('|')
+  const cached = cssCache.get(key)
+  if (cached) return cached
+  const built = (async () => {
+    const rules = await Promise.all(
+      picked.map(async (face) => {
+        const out: string[] = []
+        const normal = await toBase64(face.file.normal)
+        out.push(
+          `@font-face{font-family:"${face.family}";src:url(data:font/woff2;base64,${normal}) format("woff2");font-weight:${face.weights[0]} ${face.weights[1]};font-style:normal;}`,
+        )
+        if (face.file.italic) {
+          const italic = await toBase64(face.file.italic)
+          out.push(
+            `@font-face{font-family:"${face.family}";src:url(data:font/woff2;base64,${italic}) format("woff2");font-weight:${face.weights[0]} ${face.weights[1]};font-style:italic;}`,
+          )
+        }
+        return out.join('\n')
+      }),
+    )
+    return rules.join('\n')
+  })().catch((err) => {
+    cssCache.delete(key)
+    throw err
+  })
+  cssCache.set(key, built)
+  return built
+}
+
+/** Load every face the node draws with, so the rasteriser cannot catch a swap. */
+async function readyFonts(node: HTMLElement): Promise<void> {
+  const families = familiesIn(node)
+  await Promise.all(families.map((family) => document.fonts.load(`400 16px "${family}"`).catch(() => undefined)))
+  await Promise.all(families.map((family) => document.fonts.load(`700 16px "${family}"`).catch(() => undefined)))
+  await document.fonts.ready
 }
 
 /** The ground an exported file is flattened onto. A store image has no transparency. */
@@ -96,8 +132,8 @@ async function flattenToRgb(blob: Blob, width: number, height: number, ground: s
  * reports a failure instead of offering the file.
  */
 export async function rasterise(node: HTMLElement, width: number, height: number): Promise<Blob> {
-  const fontEmbedCSS = await fontEmbedCss()
-  await document.fonts.ready
+  await readyFonts(node)
+  const fontEmbedCSS = await fontEmbedCss(node)
   const raw = await toBlob(node, {
     width,
     height,
