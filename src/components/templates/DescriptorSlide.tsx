@@ -303,7 +303,11 @@ function placeOnArc(
     const t = rad(angleAt((i + 0.5) * step))
     const p = point(t)
     // tangent of the parametric ellipse
-    const rot = (Math.atan2(ry * Math.cos(t), -rx * Math.sin(t)) * 180) / Math.PI
+    let rot = (Math.atan2(ry * Math.cos(t), -rx * Math.sin(t)) * 180) / Math.PI
+    // On the lower half the tangent points the glyph's top at the ground. The words
+    // there stand up in the reference, so the glyph turns with the sweep, not just
+    // along it.
+    if (Math.sin(t) > 0) rot += 180
     return { ch, x: p.x, y: p.y, rot }
   }).concat([{ ch: '', x: 0, y: 0, rot: 0, _step: step } as unknown as { ch: string; x: number; y: number; rot: number }])
 }
