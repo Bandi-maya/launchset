@@ -94,5 +94,185 @@
   "name": "Mosaic",
   "space": "1320x2868, 9:19.5",
   "archetype": "A6"
+ },
+ "poster": {
+  "id": 13,
+  "name": "Poster",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "rise": {
+  "id": 29,
+  "name": "Surfacing",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "corner": {
+  "id": 30,
+  "name": "Two Edges",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "cut-field": {
+  "id": 64,
+  "name": "Cut Field",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "paper-punch": {
+  "id": 65,
+  "name": "Paper Punch",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "stamp-shape": {
+  "id": 66,
+  "name": "Stamp Shape",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "ink-bowl": {
+  "id": 67,
+  "name": "Ink Bowl",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "arc-press": {
+  "id": 68,
+  "name": "Arc Press",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "split-stone": {
+  "id": 71,
+  "name": "Split Stone",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "dot-chorus": {
+  "id": 72,
+  "name": "Dot Chorus",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "microtype-sheet": {
+  "id": 73,
+  "name": "Microtype Sheet",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "sideways-press": {
+  "id": 74,
+  "name": "Sideways Press",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "cast-relief": {
+  "id": 76,
+  "name": "Cast Relief",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "behind-the-print": {
+  "id": 77,
+  "name": "Behind the Print",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "colour-stack": {
+  "id": 79,
+  "name": "Colour Stack",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "plate-transparency": {
+  "id": 82,
+  "name": "Plate Transparency",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "edge-to-edge": {
+  "id": 83,
+  "name": "Edge to Edge",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "dense-field": {
+  "id": 84,
+  "name": "Dense Field",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "painted-wall": {
+  "id": 85,
+  "name": "Painted Wall",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "ink-shape": {
+  "id": 87,
+  "name": "Ink Shape",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "diagonal-plate": {
+  "id": 88,
+  "name": "Diagonal Plate",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "giant-cut": {
+  "id": 89,
+  "name": "Giant Cut",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "tiled-spec": {
+  "id": 90,
+  "name": "Tiled Spec",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "side-label": {
+  "id": 92,
+  "name": "Side Label",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "clear-outline": {
+  "id": 93,
+  "name": "Clear Outline",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "cast-depth": {
+  "id": 95,
+  "name": "Cast Depth",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "turned-spec": {
+  "id": 96,
+  "name": "Turned Spec",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "sheet-on-wall": {
+  "id": 98,
+  "name": "Sheet on Wall",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "copy-block": {
+  "id": 99,
+  "name": "Copy Block",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
+ },
+ "crop-word": {
+  "id": 100,
+  "name": "Crop Word",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A2"
  }
 }

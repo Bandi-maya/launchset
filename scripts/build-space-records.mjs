@@ -1,0 +1,89 @@
+/**
+ * Re-authored 9:19.5 records to the renderer's geometry. Two batch files, one
+ * shape out: a space declaration, device/screen boxes, one type block, and any
+ * declared contrast treatment. Nothing here corrects anything - the numbers are
+ * the record's own, converted from the record's own fields.
+ */
+import fs from 'node:fs'
+
+const W = 1320
+const H = 2868
+const PHONE = 390 / 844
+
+const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.json', 'utf8'))
+const KEYS = Object.keys(generated)
+const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
+
+const batches = ['content/batch1-v2.json', 'content/batch2.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+
+const records = {}
+const declared = {}
+
+for (const batch of batches) {
+  for (const t of batch.templates_list) {
+    const slug = KEYS[t.id - 1]
+    const c = t.card9x19p5
+    const bodies = []
+    if (c.device) {
+      const d = c.device
+      const h = d.heightFrac
+      const w = d.widthFrac ?? (h * H * PHONE) / W
+      const y = d.cy != null ? d.cy - h / 2 : (d.topEdgeScreen ?? d.topEdgeFrame ?? 0.2)
+      bodies.push({ x: +(d.cx - w / 2).toFixed(4), y: +y.toFixed(4), w: +w.toFixed(4), h: +h.toFixed(4), rotate: 0, frame: true, crop: null })
+    }
+    for (const s of c.screens ?? []) {
+      const h = s.heightFrac
+      const w = s.widthFrac ?? (h * H * PHONE) / W
+      const y = s.cy != null ? s.cy - h / 2 : (s.topEdgeScreen ?? 0.2)
+      bodies.push({ x: +(s.cx - w / 2).toFixed(4), y: +y.toFixed(4), w: +w.toFixed(4), h: +h.toFixed(4), rotate: 0, frame: false, crop: s.cropRect ?? null })
+    }
+
+    const cap = c.cap?.px1320x2868
+    const row = faceTable[String(t.id)] ?? {}
+    const assigned = row.status === 'assigned' && row.family && row.capEm
+    const capEm = assigned ? row.capEm : 0.7
+    const size = cap ? cap / capEm : null
+    const tb = c.typeBlock
+    const treatment = c.treatment ?? null
+    const text = {
+      role: 'headline',
+      sample: (t.source?.lineBreaks ?? t.source3x4?.lineBreaks ?? []).join('\n'),
+      x: tb.x,
+      y: tb.y,
+      w: tb.w,
+      h: tb.h,
+      rotate: 0,
+      anchor: 'left',
+      size: size ? +(size / W).toFixed(5) : 0.05,
+      weight: assigned ? row.weight : null,
+      lineHeight: 1.0,
+      letterSpacing: assigned && row.tracking != null ? row.tracking : 0,
+      align: 'left',
+      transform: 'none',
+      italic: false,
+      family: assigned ? row.family : null,
+      stretch: assigned ? row.wdth : null,
+      decoration: null,
+      ruleBox: null,
+      color: treatment && treatment.type === 'knockout' ? treatment.colour : null,
+    }
+
+    records[slug] = {
+      name: t.name,
+      archetype: t.archetype,
+      space: c.space ?? '1320x2868, 9:19.5',
+      bodies,
+      texts: [text],
+      scrim: treatment && treatment.type === 'scrim' ? { color: treatment.colour, alpha: treatment.alpha ?? 0.45 } : null,
+      capPx: cap ?? null,
+      faceSource: assigned ? 'face table' : 'none',
+      lineBudget: t.lineBudget9x19p5 ?? null,
+    }
+    // Batch 2 records carry the space on the batch, not on each card.
+    declared[slug] = { id: t.id, name: t.name, space: c.space ?? '1320x2868, 9:19.5', archetype: t.archetype }
+  }
+}
+
+fs.writeFileSync('src/data/space-records.json', JSON.stringify(records, null, 1))
+fs.writeFileSync('src/data/space-declared.json', JSON.stringify(declared, null, 1))
+console.log(`records ${Object.keys(records).length}, declared ${Object.keys(declared).length}`)

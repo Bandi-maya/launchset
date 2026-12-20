@@ -1,6 +1,6 @@
 import type { Descriptor } from '../components/templates/DescriptorSlide'
 import GENERATED from './descriptors.generated.json'
-import SPACE_BATCH1 from './space-batch1.json'
+import SPACE_BATCH1 from './space-records.json'
 import bloomCloth from '../assets/photos/bloom-cloth-crop.webp'
 import posterPhoto from '../assets/photos/poster.jpg'
 import veilPhoto from '../assets/photos/veil.jpg'
@@ -32,12 +32,13 @@ export const DESCRIPTORS: Record<string, Descriptor> = GENERATED as unknown as R
  * correction of the old ones, and the old measured device list is cleared so
  * nothing from the 3:4 space can leak back in.
  */
-for (const [id, rec] of Object.entries(SPACE_BATCH1 as Record<string, {
+for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string, {
   space: string
   bodies: Array<{ x: number; y: number; w: number; h: number; rotate: number }>
   texts: unknown[]
   face: string
   sizePx: number
+  scrim?: { color?: string; alpha?: number } | null
 }>)) {
   const d = DESCRIPTORS[id] as unknown as Record<string, unknown> | undefined
   if (!d) continue
@@ -46,7 +47,14 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as Record<string, {
   d.cover = { ...cover, devices: [] }
   const geometry = (d.geometry ?? []) as Array<Record<string, unknown>>
   const first = geometry[0] ?? {}
-  geometry[0] = { ...first, bodies: rec.bodies, texts: rec.texts }
+  const scrim = (rec as { scrim?: { color?: string; alpha?: number } | null }).scrim
+  const head = (rec.texts as Array<{ x: number; y: number; w: number; h: number | null }>)[0]
+  geometry[0] = {
+    ...first,
+    bodies: rec.bodies,
+    texts: rec.texts,
+    scrim: scrim && head ? { x: head.x, y: head.y, w: head.w, h: head.h ?? 0.2, color: scrim.color ?? '#000000', alpha: scrim.alpha ?? 0.45 } : null,
+  }
   d.geometry = geometry
 }
 

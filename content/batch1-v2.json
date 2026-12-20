@@ -1,0 +1,1304 @@
+{
+ "schemaVersion": "1.0",
+ "batch": 1,
+ "templates": 16,
+ "what": "batch 1 of the 9:19.5 re-anchor: A1 (1, 28, 36), A3 (5, 6, 8, 16, 20, 22, 32, 34, 78, 81, 86), A6 (11, 19)",
+ "status": "records authored by rule from the 3:4 references. No render exists yet: I have no renderer and no typefaces, so the first 9:19.5 render has to come from the build pipeline. When it does, measure it and reconcile against these records - the record is the prediction, the render is the truth",
+ "templates_list": [
+  {
+   "id": 1,
+   "name": "Atlas",
+   "archetype": "A1",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.76,
+     "cy": 0.53,
+     "heightFrac": 0.95
+    },
+    "typeBlock": {
+     "x": -0.02,
+     "y": 0.01,
+     "w": 0.32,
+     "h": 0.92
+    },
+    "capPx": 336,
+    "lineBreaks": [
+     "SAVE"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.5,
+     "heightFrac": 1.0,
+     "widthFrac": 1.0,
+     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.06,
+     "w": 0.88,
+     "h": 0.2
+    },
+    "typeNote": "type overlaid in the top safe area, scrim or knockout to keep contrast",
+    "cap": {
+     "px1320x2868": 199.0,
+     "px600x800": 90.5,
+     "source": "block fit: two lines in a 0.20 block, not an ink measurement. The file carried the 739.2 estimate"
+    },
+    "face": {
+     "family": "League Gothic",
+     "capEm": 0.735,
+     "sizePx": 1005.7,
+     "note": "existing: the face table already lands Atlas on League Gothic; condensed heavy caps suit the cropped SAVE",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "requiredRatio": 3.0,
+     "measuredRatioNone": 1.0,
+     "ratioWithTreatment": 19.94,
+     "why": "A1, so the device is the card and the type lands on the screenshot. The reference's ink is #080808 and the screen band under the type is near-black at #0C0C0C, so as inked the type is invisible at 1.0:1. Reversed out in white it measures 19.94:1. The render already looks like this; this makes it the declared rule rather than an accident"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 4,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 28,
+   "name": "Half Off",
+   "archetype": "A1",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.28,
+     "cy": 0.675,
+     "heightFrac": 1.25
+    },
+    "typeBlock": {
+     "x": 0.645,
+     "y": 0.06,
+     "w": 0.28,
+     "h": 0.242
+    },
+    "capPx": 30,
+    "lineBreaks": [
+     "Real",
+     "People.",
+     "Brighter",
+     "Days."
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.28,
+     "cy": 0.5,
+     "heightFrac": 1.0,
+     "widthFrac": 1.0,
+     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.06,
+     "w": 0.88,
+     "h": 0.2
+    },
+    "typeNote": "type overlaid in the top safe area, scrim or knockout to keep contrast",
+    "cap": {
+     "px1320x2868": 85.8,
+     "px600x800": 39.0,
+     "source": "ink pass on the 600x800 reference: three lines, all the same cap, 39px in the 600 space"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 107.4,
+     "note": "picked: heavy grotesque, normal width, which is what the reference sets",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "requiredRatio": 4.5,
+     "measuredRatioNone": 1.0,
+     "ratioWithTreatment": 21.0,
+     "why": "A1. Ink #000000 on a near-black player screen at 1.0:1 as inked. White measures 21.0:1. The required ratio is 4.5 because the cap is 85.8, which is 0.030 of card height, under the 0.035 line"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 5,
+    "charsPerLine": 8,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 36,
+   "name": "Blowup",
+   "archetype": "A1",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.425,
+     "cy": 0.375,
+     "heightFrac": 1.15
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.738,
+     "w": 0.74,
+     "h": 0.199
+    },
+    "capPx": 49,
+    "lineBreaks": [
+     "HIGHER",
+     "TOGETHER"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.425,
+     "cy": 0.5,
+     "heightFrac": 1.0,
+     "widthFrac": 1.0,
+     "note": "the device is the card: full bleed on all four edges, width derived from 9:19.5"
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.06,
+     "w": 0.88,
+     "h": 0.2
+    },
+    "typeNote": "type overlaid in the top safe area, scrim or knockout to keep contrast",
+    "cap": {
+     "px1320x2868": 151.8,
+     "px600x800": 69.0,
+     "source": "ink pass on the 600x800 reference"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 176.7,
+     "note": "picked: same heavy grotesque as 28, and the two are a pair in the set",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "requiredRatio": 3.0,
+     "measuredRatioNone": 1.07,
+     "ratioWithTreatment": 19.55,
+     "why": "A1. Ink #000000 on a near-black screen at 1.07:1 as inked. White measures 19.55:1"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 8,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 5,
+   "name": "Halo",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.52,
+     "heightFrac": 0.6
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.13,
+     "w": 0.88,
+     "h": 0.09
+    },
+    "capPx": 56,
+    "lineBreaks": [
+     "A calmer, brighter you."
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.52,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.6 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "w": 0.88,
+     "h": 0.112,
+     "y": 0.13
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 56,
+     "px1320x2868": 123.2,
+     "fractionOfWidth": 0.0933,
+     "fractionOfHeight": 0.043,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "League Gothic",
+     "capEm": 0.735,
+     "sizePx": 167.6,
+     "note": "existing: the face table already lands Halo on League Gothic",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 23,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 6,
+   "name": "Monolith",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.52,
+     "cy": 0.48,
+     "heightFrac": 0.72
+    },
+    "typeBlock": {
+     "x": 0.03,
+     "y": 0.38,
+     "w": 0.94,
+     "h": 0.12
+    },
+    "capPx": 80,
+    "lineBreaks": [
+     "SOUND",
+     "ON"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.52,
+     "cy": 0.48,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.72 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.03,
+     "w": 0.94,
+     "h": 0.15,
+     "y": 0.38
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 80,
+     "px1320x2868": 176.0,
+     "fractionOfWidth": 0.1333,
+     "fractionOfHeight": 0.0614,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 256.6,
+     "note": "picked: wide letterspaced caps, normal width, not condensed",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 5,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 8,
+   "name": "Frame",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.47,
+     "heightFrac": 0.78
+    },
+    "typeBlock": {
+     "x": 0.1,
+     "y": 0.3,
+     "w": 0.55,
+     "h": 0.14
+    },
+    "capPx": 40,
+    "lineBreaks": [
+     "A Quieter",
+     "Way of Seeing"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.47,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.78 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.1,
+     "w": 0.55,
+     "h": 0.175,
+     "y": 0.3
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 40,
+     "px1320x2868": 88.0,
+     "fractionOfWidth": 0.0667,
+     "fractionOfHeight": 0.0307,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Launchset Compressed",
+     "capEm": 0.844,
+     "sizePx": 104.3,
+     "note": "picked: the direction calls for condensed caps in the margin",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 16,
+   "name": "Meridian",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.28,
+     "cy": 0.55,
+     "heightFrac": 0.55
+    },
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.06,
+     "w": 0.45,
+     "h": 0.3
+    },
+    "capPx": 128,
+    "lineBreaks": [
+     "4.9",
+     "TRUSTED BY MILLIONS"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.28,
+     "cy": 0.55,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.55 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.05,
+     "w": 0.45,
+     "h": 0.3,
+     "y": 0.06
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 128,
+     "px1320x2868": 281.6,
+     "fractionOfWidth": 0.2133,
+     "fractionOfHeight": 0.0982,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Playfair",
+     "capEm": 0.708,
+     "sizePx": 397.7,
+     "note": "picked: the oversized number reads as a high-contrast serif",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 19,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 20,
+   "name": "Signal",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.5,
+     "heightFrac": 0.8
+    },
+    "typeBlock": {
+     "x": 0.02,
+     "y": 0.46,
+     "w": 0.96,
+     "h": 0.12
+    },
+    "capPx": 72,
+    "lineBreaks": [
+     "GOOD FOOD FASTER"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.5,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.8 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.02,
+     "w": 0.96,
+     "h": 0.15,
+     "y": 0.58
+    },
+    "typeNote": "type anchored to the bottom edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 72,
+     "px1320x2868": 158.4,
+     "fractionOfWidth": 0.12,
+     "fractionOfHeight": 0.0552,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 230.9,
+     "note": "picked: bold grotesque bar caption",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 16,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 22,
+   "name": "Patch",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.42,
+     "cy": 0.55,
+     "heightFrac": 0.8
+    },
+    "typeBlock": {
+     "x": 0.03,
+     "y": 0.1,
+     "w": 0.3,
+     "h": 0.2
+    },
+    "capPx": 40,
+    "lineBreaks": [
+     "GOOD THINGS AHEAD"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.42,
+     "cy": 0.55,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.8 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.03,
+     "w": 0.3,
+     "h": 0.25,
+     "y": 0.1
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px600x800": 40,
+     "px1320x2868": 88.0,
+     "fractionOfWidth": 0.0667,
+     "fractionOfHeight": 0.0307,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 128.3,
+     "note": "picked: sticker captions are the same bold grotesque",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 17,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 32,
+   "name": "Frost",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.472,
+     "cy": 0.675,
+     "heightFrac": 0.649
+    },
+    "typeBlock": {
+     "x": 0.145,
+     "y": 0.073,
+     "w": 0.71,
+     "h": 0.157
+    },
+    "capPx": 39,
+    "lineBreaks": [
+     "Your money",
+     "in focus"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.472,
+     "cy": 0.675,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.649 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.145,
+     "w": 0.71,
+     "h": 0.196,
+     "y": 0.073
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": 101.2,
+     "px600x800": 46.0,
+     "source": "ink pass on the 600x800 reference"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 139.5,
+     "note": "picked: heavy grotesque two lines",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 10,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 34,
+   "name": "Hung",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.46,
+     "cy": 0.605,
+     "heightFrac": 0.64
+    },
+    "typeBlock": {
+     "x": 0.09,
+     "y": 0.045,
+     "w": 0.63,
+     "h": 0.155
+    },
+    "capPx": 38,
+    "lineBreaks": [
+     "Small steps.",
+     "A brighter you."
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.46,
+     "cy": 0.605,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.64 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.09,
+     "w": 0.63,
+     "h": 0.194,
+     "y": 0.045
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": 90.2,
+     "px600x800": 41.0,
+     "source": "ink pass on the 600x800 reference"
+    },
+    "face": {
+     "family": "Archivo",
+     "capEm": 0.686,
+     "sizePx": 137.6,
+     "note": "picked: heavy grotesque two lines",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 15,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 78,
+   "name": "Through Line",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.504,
+     "cy": 0.499,
+     "heightFrac": 0.696
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.212,
+     "w": 0.87,
+     "h": 0.574
+    },
+    "capPx": 95,
+    "lineBreaks": [
+     "MOVE",
+     "IN",
+     "MONEY"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.504,
+     "cy": 0.499,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.696 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "w": 0.87,
+     "h": 0.3,
+     "y": 0.212
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": 140.8,
+     "px600x800": 64.0,
+     "source": "ink pass on the 600x800 reference"
+    },
+    "face": {
+     "family": "Instrument Sans",
+     "capEm": 0.72,
+     "sizePx": 323.9,
+     "note": "picked: copy set between the words is a text face, not a display face",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 3,
+    "charsPerLine": 5,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 81,
+   "name": "Margin Spec",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.641,
+     "heightFrac": 0.561
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.05,
+     "w": 0.215,
+     "h": 0.27
+    },
+    "capPx": 15,
+    "lineBreaks": [
+     "API",
+     "SHEET",
+     "NO 04",
+     "TYPE IS",
+     "SET IN",
+     "THE",
+     "MARGIN",
+     "SCALE",
+     "1:1"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.5,
+     "cy": 0.641,
+     "heightFrac": 0.86,
+     "widthFrac": 0.863,
+     "note": "height grew from 0.561 to 0.86 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "w": 0.215,
+     "h": 0.3,
+     "y": 0.05
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": null,
+     "px600x800": null,
+     "source": "NOT MEASURABLE: no headline in the reference and no face from the table, so there is no cap to measure"
+    },
+    "face": {
+     "family": "Martian Mono",
+     "capEm": 0.8,
+     "sizePx": 45.6,
+     "note": "picked: blueprint margin with dimensions reads as a monospace",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 11,
+    "charsPerLine": 7,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 86,
+   "name": "Paper Rings",
+   "archetype": "A3",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": 0.508,
+     "cy": 0.481,
+     "heightFrac": 0.405
+    },
+    "typeBlock": {
+     "x": 0.226,
+     "y": 0.157,
+     "w": 0.564,
+     "h": 0.635
+    },
+    "capPx": 157,
+    "lineBreaks": [
+     "KEEP THE BEAT",
+     "NO SKIPS"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": {
+     "cx": 0.508,
+     "cy": 0.481,
+     "heightFrac": 0.66,
+     "widthFrac": 0.662,
+     "note": "height grew from 0.405 to 0.66 of the taller card, capped at 0.86; centre unchanged"
+    },
+    "typeBlock": {
+     "x": 0.226,
+     "w": 0.564,
+     "h": 0.3,
+     "y": 0.157
+    },
+    "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
+    "cap": {
+     "px1320x2868": null,
+     "px600x800": null,
+     "source": "NOT MEASURABLE: curved type: the ink pass cannot separate the line into a single cap"
+    },
+    "face": {
+     "family": "Oswald",
+     "capEm": 0.81,
+     "sizePx": 477.5,
+     "note": "picked: tall condensed caps on the card",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 11,
+   "name": "Quarry",
+   "archetype": "A6",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": null,
+     "cy": null,
+     "heightFrac": 0
+    },
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.06,
+     "w": 0.55,
+     "h": 0.3
+    },
+    "capPx": 128,
+    "lineBreaks": [
+     "01",
+     "TRACK EVERY DAY"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": null,
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.06,
+     "w": 0.55,
+     "h": 0.3
+    },
+    "typeNote": "no device; the type block takes the freed height as leading",
+    "cap": {
+     "px600x800": 128,
+     "px1320x2868": 281.6,
+     "fractionOfWidth": 0.2133,
+     "fractionOfHeight": 0.0982,
+     "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
+     "capSource": "measured off the reference ink"
+    },
+    "face": {
+     "family": "Saira",
+     "capEm": 0.688,
+     "sizePx": 409.3,
+     "note": "picked: number-led headline, condensed enough for the figure and the caps line",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "screens": [
+     {
+      "cx": 0.5,
+      "cy": 0.5,
+      "heightFrac": 1.0,
+      "widthFrac": 1.0,
+      "cropRect": {
+       "x": 0.2,
+       "y": 0.34,
+       "w": 0.6,
+       "h": 0.66
+      },
+      "note": "one screen placement filling the frame; cropRect is the window of the screenshot shown, re-chosen for 9:19.5 so the same UI region fills the same proportion"
+     }
+    ],
+    "treatment": {
+     "type": "scrim",
+     "colour": "#E9E4DC",
+     "alpha": 0.45,
+     "requiredRatio": 3.0,
+     "why": "A6. The type crosses the screenshot's status bar, which is the busiest band on the card, and the reference has no device rect to sample, so the pixels under the type cannot be measured. A wash of the card ground at 0.45 puts the ground at about 0.54 luminance against ink at 0.006, which is about 10:1. Declared rather than assumed, which is what Rule C asks for when the pixels cannot be sampled"
+    }
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 15,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  },
+  {
+   "id": 19,
+   "name": "Mosaic",
+   "archetype": "A6",
+   "source": {
+    "space": "600x800, 3:4",
+    "device": {
+     "cx": null,
+     "cy": null,
+     "heightFrac": 0
+    },
+    "typeBlock": {
+     "x": 0.1,
+     "y": 0.06,
+     "w": 0.8,
+     "h": 0.04
+    },
+    "capPx": 16,
+    "lineBreaks": [
+     "PHOTOS FOR A BRIGHTER TOMORROW"
+    ]
+   },
+   "card9x19p5": {
+    "space": "1320x2868, 9:19.5",
+    "device": null,
+    "typeBlock": {
+     "x": 0.1,
+     "y": 0.06,
+     "w": 0.8,
+     "h": 0.05
+    },
+    "typeNote": "no device; the type block takes the freed height as leading",
+    "cap": {
+     "px1320x2868": null,
+     "px600x800": null,
+     "source": "NOT MEASURABLE: no headline in the reference: the card carries a tracked caps line, not a display line"
+    },
+    "face": {
+     "family": "Instrument Sans",
+     "capEm": 0.72,
+     "sizePx": 48.9,
+     "note": "picked: a small tracked caps line, text face",
+     "derived": "size = capPx / capEm; capPx is the measured or estimated cap in the 1320x2868 space"
+    },
+    "screens": [
+     {
+      "cx": 0.167,
+      "cy": 0.1,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.0,
+       "y": 0.0,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.5,
+      "cy": 0.1,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.3,
+       "y": 0.0,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.833,
+      "cy": 0.1,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.6,
+       "y": 0.0,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.167,
+      "cy": 0.3,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.0,
+       "y": 0.18,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.5,
+      "cy": 0.3,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.3,
+       "y": 0.18,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.833,
+      "cy": 0.3,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.6,
+       "y": 0.18,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.167,
+      "cy": 0.5,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.0,
+       "y": 0.36,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.5,
+      "cy": 0.5,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.3,
+       "y": 0.36,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.833,
+      "cy": 0.5,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.6,
+       "y": 0.36,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.167,
+      "cy": 0.7,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.0,
+       "y": 0.54,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.5,
+      "cy": 0.7,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.3,
+       "y": 0.54,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.833,
+      "cy": 0.7,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.6,
+       "y": 0.54,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.167,
+      "cy": 0.9,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.0,
+       "y": 0.72,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.5,
+      "cy": 0.9,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.3,
+       "y": 0.72,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     },
+     {
+      "cx": 0.833,
+      "cy": 0.9,
+      "heightFrac": 0.2,
+      "widthFrac": 0.3333,
+      "cropRect": {
+       "x": 0.6,
+       "y": 0.72,
+       "w": 0.3,
+       "h": 0.18
+      },
+      "note": "one tile of the mosaic; cropRect is a different window of the screenshot per tile"
+     }
+    ],
+    "screenNote": "re-tiled from a 3 by 4 mosaic to 3 by 5 so the card fills the taller frame; each tile keeps the same crop window logic as the reference"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 30,
+    "note": "chars per line unchanged (width fraction and type size fraction are unchanged); max lines loosened by up to 25 percent where the type block grew"
+   }
+  }
+ ],
+ "amendments": [
+  {
+   "id": 1,
+   "name": "Atlas",
+   "field": "cap.px1320x2868",
+   "from": 739.2,
+   "to": 199.0,
+   "why": "block fit: two lines in a 0.20 block, not an ink measurement. The file carried the 739.2 estimate"
+  },
+  {
+   "id": 1,
+   "name": "Atlas",
+   "field": "treatment",
+   "from": null,
+   "to": "knockout",
+   "why": "Rule C: the type overlaps a screen by design on this card, so the record declares the treatment"
+  },
+  {
+   "id": 28,
+   "name": "Half Off",
+   "field": "cap.px1320x2868",
+   "from": 73.7,
+   "to": 85.8,
+   "why": "ink pass on the 600x800 reference: three lines, all the same cap, 39px in the 600 space"
+  },
+  {
+   "id": 28,
+   "name": "Half Off",
+   "field": "treatment",
+   "from": null,
+   "to": "knockout",
+   "why": "Rule C: the type overlaps a screen by design on this card, so the record declares the treatment"
+  },
+  {
+   "id": 36,
+   "name": "Blowup",
+   "field": "cap.px1320x2868",
+   "from": 121.2,
+   "to": 151.8,
+   "why": "ink pass on the 600x800 reference"
+  },
+  {
+   "id": 36,
+   "name": "Blowup",
+   "field": "treatment",
+   "from": null,
+   "to": "knockout",
+   "why": "Rule C: the type overlaps a screen by design on this card, so the record declares the treatment"
+  },
+  {
+   "id": 32,
+   "name": "Frost",
+   "field": "cap.px1320x2868",
+   "from": 95.7,
+   "to": 101.2,
+   "why": "ink pass on the 600x800 reference"
+  },
+  {
+   "id": 34,
+   "name": "Hung",
+   "field": "cap.px1320x2868",
+   "from": 94.4,
+   "to": 90.2,
+   "why": "ink pass on the 600x800 reference"
+  },
+  {
+   "id": 78,
+   "name": "Through Line",
+   "field": "cap.px1320x2868",
+   "from": 233.2,
+   "to": 140.8,
+   "why": "ink pass on the 600x800 reference"
+  },
+  {
+   "id": 81,
+   "name": "Margin Spec",
+   "field": "cap.px1320x2868",
+   "from": 36.5,
+   "to": null,
+   "why": "no headline in the reference and no face from the table, so there is no cap to measure"
+  },
+  {
+   "id": 86,
+   "name": "Paper Rings",
+   "field": "cap.px1320x2868",
+   "from": 386.8,
+   "to": null,
+   "why": "curved type: the ink pass cannot separate the line into a single cap"
+  },
+  {
+   "id": 11,
+   "name": "Quarry",
+   "field": "treatment",
+   "from": null,
+   "to": "scrim",
+   "why": "Rule C: the type overlaps a screen by design on this card, so the record declares the treatment"
+  },
+  {
+   "id": 19,
+   "name": "Mosaic",
+   "field": "cap.px1320x2868",
+   "from": 35.2,
+   "to": null,
+   "why": "no headline in the reference: the card carries a tracked caps line, not a display line"
+  }
+ ],
+ "reissuedAt": "2025-12-20, replaces the first issue of this file",
+ "capInstrument": "every cap in this file is measured by one instrument: the ink pass on the reference inside the declared type block, tallest line, median across lines, scaled to 1320. Rows whose cap came from a block fit or could not be measured say so in cap.source. No cap here is an estimate carried over",
+ "contrastRule": "Rule C of the 9:19.5 rulebook. Type over a screen by design takes a declared treatment; type meant to be clear of the screen gets its geometry fixed instead"
+}

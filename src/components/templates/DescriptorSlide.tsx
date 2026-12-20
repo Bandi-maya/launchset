@@ -595,14 +595,39 @@ export function DescriptorSlide({
           }}
         />
       ))}
+      {(g as unknown as { scrim?: { x: number; y: number; w: number; h: number; color: string; alpha: number } | null })?.scrim
+        ? (() => {
+            const sc = (g as unknown as { scrim: { x: number; y: number; w: number; h: number; color: string; alpha: number } }).scrim
+            return (
+              <div
+                data-scrim="true"
+                style={{
+                  position: 'absolute',
+                  left: sc.x * W,
+                  top: sc.y * H,
+                  width: sc.w * W,
+                  height: sc.h * H,
+                  background: sc.color,
+                  opacity: sc.alpha,
+                  zIndex: 3,
+                }}
+              />
+            )
+          })()
+        : null}
       {g?.texts?.length ? (
         <>
           {slots.map((slot, si) => {
             const ov = coverOv.get(si) ?? d.overrides?.find((o) => o.slide === index && o.slot === si)
             if (ov?.drop && !showAllSlots) return null
-            const slotColor = ov?.color
-              ? (d.roles as Record<string, string>)[ov.color] ?? ov.color
-              : readableSlotColor(d, (slot.y + (slot.h ?? 0.1) / 2) / 1, d.roles.type)
+            // A record that declares a contrast treatment says the colour outright;
+            // otherwise the slot is resolved against what is behind it.
+            const explicit = (slot as unknown as { color?: string | null }).color
+            const slotColor = explicit
+              ? explicit
+              : ov?.color
+                ? (d.roles as Record<string, string>)[ov.color] ?? ov.color
+                : readableSlotColor(d, (slot.y + (slot.h ?? 0.1) / 2) / 1, d.roles.type)
             const body = slotText(si)
             // An empty slot draws nothing: a zero-height box is not a slot.
             if (!body.trim()) return null

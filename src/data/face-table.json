@@ -6,31 +6,31 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "unset: no face inside 35 percent after the family cap (best League Gothic 75 at +49.7 percent)",
-  "note": "clipped two-line stack, no fit claimed",
-  "width_px": null
+  "status": "This card's headline is a single enormous word, stacked in two lines and cut off by the left edge, so its true width cannot be read. The slice that is visible is far narrower than any free face can set.",
+  "note": "a two-line stack of one word, cut off by the left edge; the 368 px cap came from a record box covering the whole block and is not a cap; the closest fit after the family cap is League Gothic 75 at +49.7 percent against the visible slice",
+  "shipped": null
  },
  "2": {
-  "family": "Fraunces",
-  "weight": 400,
+  "family": "Instrument Serif",
+  "weight": null,
   "wdth": 100,
-  "size600": 87.1,
-  "capEm": 0.7,
+  "size600": 80.6,
+  "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "",
-  "width_px": 416.8
+  "note": "ink cap 58 and widest line 350 px measured on the 600x800 cover (Good food / a calmer you, y 68-200, x 55-405); the record box gave cap 61.0 and 372 px | Instrument Serif closes this row at -0.6 percent, after Fraunces (+13.2), Roboto Serif at wdth 50 (+25.8), Noto Serif at wdth 62.5 (+24.7) and Playfair Display (+32.7) all came in too wide; measured on the shipped instrument-serif-regular.woff2 from launchset-fonts-2026-12-20, which is the same release as the file measured here (upm 1000, cap 720, identical advance widths)",
+  "shipped": null
  },
  "3": {
   "family": "Archivo",
-  "weight": 700,
+  "weight": 900,
   "wdth": 75.0,
   "size600": 83.1,
   "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points",
-  "width_px": 408.2
+  "note": "family capped at 15 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 75.0 at +0.1 instead of Bricolage Grotesque 89.6 at -0.5, so the cap costs -0.4 points",
+  "shipped": null
  },
  "4": {
   "family": "Instrument Sans",
@@ -40,52 +40,52 @@
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "light letter-spaced caps: tracking, not narrowness | family capped at 15 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points",
-  "width_px": 264.1
+  "note": "light letter-spaced caps: tracking, not narrowness | family capped at 15 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points | family capped at 16 percent of the set: Instrument Sans 77.9 at +0.0 instead of Oswald 100 at -2.0, so the cap costs -2.0 points",
+  "shipped": null
  },
  "5": {
-  "family": "Instrument Sans",
-  "weight": 700,
-  "wdth": 96.3,
-  "size600": 40.3,
-  "capEm": 0.72,
-  "tracking": null,
-  "status": "assigned",
-  "note": "cap measured on ink, rows 87-116",
-  "width_px": 413.0
- },
- "6": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 118.9,
+  "weight": 900,
+  "wdth": 88.2,
+  "size600": 42.2,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Saira 50 at +13.3 instead of League Gothic 90 at -2.2, so the cap costs 11.1 points | family capped at 15 percent of the set: Saira 50 at +13.3 instead of League Gothic 92.4 at +0.9, so the cap costs 12.4 points",
-  "width_px": 203.9
+  "note": "cap measured on ink, rows 87-116 | family cap of 16 rows: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2 | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 88.2 at -0.1 instead of Instrument Sans 96.3 at -0.2, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "6": {
+  "family": "League Gothic",
+  "weight": null,
+  "wdth": 90.9,
+  "size600": 115.6,
+  "capEm": 0.735,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 85 and widest line 185 px measured on the 600x800 cover (SOUND at the left edge, y 330-415, x 30-215); the record box gave cap 81.8 and 180 px | family capped at 15 percent of the set: Saira 50 at +14.5 instead of League Gothic 90.9 at -1.1, so the cap costs 13.4 points",
+  "shipped": null
  },
  "7": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 43.2,
-  "capEm": 0.81,
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 51.7,
+  "size600": 58.1,
+  "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at +6.5 percent instead of Saira 55 at -2.8; the cap cost 3.7 points | family capped at 15 percent of the set: Oswald 100 at +13.7 instead of Saira 57.7 at +0.1, so the cap costs 13.6 points",
-  "width_px": 197.9
+  "note": "ink cap 40 and widest line 184 px measured on the 600x800 cover (A smarter / way to plan / travel, y 78-200, x 48-232); the record box gave cap 35.0 and 174 px",
+  "shipped": null
  },
  "8": {
-  "family": "Archivo",
+  "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 80.2,
-  "size600": 46.6,
-  "capEm": 0.686,
+  "wdth": 97.3,
+  "size600": 44.4,
+  "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "rotated strip; cap 32 measured across the strip, columns 550-581 | family capped at 15 percent of the set: Archivo 80.2 at -0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points",
-  "width_px": 518.9
+  "note": "rotated strip; cap 32 measured across the strip, columns 550-581 | family capped at 15 percent of the set: Archivo 80.2 at -0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Instrument Sans 97.3 at +0.2 instead of Bricolage Grotesque 99.9 at -1.1, so the cap costs -0.9 points",
+  "shipped": null
  },
  "9": {
   "family": "Fraunces",
@@ -95,8 +95,8 @@
   "capEm": 0.7,
   "tracking": null,
   "status": "assigned",
-  "note": "",
-  "width_px": 263.5
+  "note": "ink cap 26 and widest line 276 px, read off the cover by hand in the first pass; the band re-read puts the line at card rows 72-101 (it is a tracked caps line, so the band splits it into its words)",
+  "shipped": null
  },
  "10": {
   "family": "Fraunces",
@@ -107,73 +107,73 @@
   "tracking": null,
   "status": "assigned",
   "note": "rotated strip; cap 52 measured across the strip, columns 33-84",
-  "width_px": 668.5
+  "shipped": null
  },
  "11": {
-  "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 78.1,
-  "size600": 279.7,
-  "capEm": 0.66,
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 50.9,
+  "size600": 273.5,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at -0.3 percent instead of Saira 65 at +0.6; the cap cost -0.3 points",
-  "width_px": 194.0
+  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at -0.3 percent instead of Saira 65 at +0.6; the cap cost -0.3 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points | family capped at 16 percent of the set: Anybody 50.9 at -0.3 instead of Bricolage Grotesque 78.1 at +1.0, so the cap costs -0.7 points",
+  "shipped": null
  },
  "12": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
+  "weight": 800,
   "wdth": 96.5,
   "size600": 60.6,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Archivo 80 at -1.8 instead of Saira 90 at -1.2, so the cap costs 0.6 points | family capped at 15 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points",
-  "width_px": 209.9
+  "note": "family capped at 15 percent of the set: takes Archivo 80 at -1.8 instead of Saira 90 at -1.2, so the cap costs 0.6 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 96.5 at -0.1 instead of Instrument Sans 98.0 at +0.8, so the cap costs -0.7 points",
+  "shipped": null
  },
  "13": {
   "family": "League Gothic",
-  "weight": 700,
+  "weight": null,
   "wdth": 82.1,
   "size600": 185.6,
   "capEm": 0.735,
   "tracking": null,
   "status": "assigned",
   "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -23.5 percent instead of League Gothic 80 at -2.2; the cap cost 21.3 points",
-  "width_px": 457.0
+  "shipped": null
  },
  "14": {
-  "family": null,
-  "weight": 700,
-  "wdth": null,
-  "size600": null,
-  "capEm": null,
+  "family": "League Gothic",
+  "weight": null,
+  "wdth": 93.5,
+  "size600": 87.1,
+  "capEm": 0.735,
   "tracking": null,
-  "status": "unset: no face inside 35 percent after the family cap (best Anybody 50 at +37.1 percent; uncapped best was League Gothic 83.0 at +1.2)",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -26.9 percent instead of League Gothic 80 at -4.1; the cap cost 22.8 points | family capped at 15 percent of the set: Anybody 50 at +37.1 instead of League Gothic 83.0 at +1.2, so the cap costs 35.9 points",
-  "width_px": null
+  "status": "assigned",
+  "note": "ink cap 64 and widest line 234 px measured on the 600x800 cover (FIVE / MILES, y 95-265, x 40-280); the record box gave cap 80.0 and 246 px | family capped at 15 percent of the set: Saira 50 at +9.1 instead of League Gothic 93.5 at -0.1, so the cap costs 9.0 points",
+  "shipped": null
  },
  "15": {
-  "family": "Fraunces",
-  "weight": 400,
+  "family": "Instrument Serif",
+  "weight": null,
   "wdth": 100,
-  "size600": 51.4,
-  "capEm": 0.7,
+  "size600": 55.6,
+  "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "",
-  "width_px": 393.1
+  "note": "ink cap 40 and widest line 358 px measured on the 600x800 cover (Plans today. / Progress tomorrow., y 72-158, x 118-478); the record box gave cap 36.0 and 354 px | Instrument Serif closes this row at +2.9 percent, after Fraunces (+22.0), Roboto Serif at wdth 50 (+31.7), Noto Serif at wdth 62.5 (+28.9) and Playfair Display (+40.1) all came in too wide; measured on the shipped instrument-serif-regular.woff2 from launchset-fonts-2026-12-20, which is the same release as the file measured here (upm 1000, cap 720, identical advance widths)",
+  "shipped": null
  },
  "16": {
-  "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 197.7,
-  "capEm": 0.688,
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 56.0,
+  "size600": 160.0,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +43.3 percent instead of League Gothic 90 at -4.8; the cap cost 38.5 points | family capped at 15 percent of the set: Saira 50 at +16.0 instead of League Gothic 94.4 at -0.1, so the cap costs 15.9 points",
-  "width_px": 170.6
+  "note": "ink cap 108 and widest line 165 px measured on the 600x800 cover (the 4.9 numeral, y 40-150, x 45-215); the record box gave cap 136.0 and 147 px | family capped at 15 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 56.0 at +0.8 instead of Instrument Sans 75 at +1.4, so the cap costs -0.6 points",
+  "shipped": null
  },
  "17": {
   "family": null,
@@ -182,9 +182,9 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "no type on the reference",
-  "note": null,
-  "width_px": null
+  "status": "This card has no type on it. It is a picture-only template, so there is no headline to match to a face.",
+  "note": "",
+  "shipped": null
  },
  "18": {
   "family": "Instrument Sans",
@@ -194,8 +194,8 @@
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "outline face: width only, outline is a treatment field | family capped at 15 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points",
-  "width_px": 491.1
+  "note": "outline face: width only, outline is a treatment field | family capped at 15 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 96.8 at -0.2 instead of Bricolage Grotesque 100 at -1.3, so the cap costs -1.1 points",
+  "shipped": null
  },
  "19": {
   "family": null,
@@ -204,42 +204,42 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "out of the face table: the reference has no headline, only a tracked caps line",
-  "note": null,
-  "width_px": null
+  "status": "This card has no headline. The only type is a small letter-spaced caps line, so there is no display line to match.",
+  "note": "",
+  "shipped": null
  },
  "20": {
   "family": "Launchset Compressed",
-  "weight": 700,
+  "weight": null,
   "wdth": 100,
   "size600": 159.1,
   "capEm": 0.844,
   "tracking": null,
   "status": "assigned",
-  "note": "",
-  "width_px": 549.0
+  "note": "ink cap 134 px and widest line 564 px, read off the cover by hand in the first pass; the band re-read puts the line at card rows 399-552, running the full width of the card",
+  "shipped": null
  },
  "21": {
-  "family": "Fraunces",
-  "weight": 400,
-  "wdth": 100,
-  "size600": 41.4,
-  "capEm": 0.7,
-  "tracking": null,
-  "status": "assigned",
-  "note": "",
-  "width_px": 487.4
- },
- "22": {
-  "family": "Saira",
+  "family": "Roboto Serif",
   "weight": 700,
   "wdth": 50,
-  "size600": 43.6,
-  "capEm": 0.688,
+  "size600": 40.8,
+  "capEm": 0.71,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Saira 50 at +10.2 instead of League Gothic 90 at -4.0, so the cap costs 6.2 points | family capped at 15 percent of the set: Saira 50 at +10.2 instead of League Gothic 93.2 at +0.6, so the cap costs 9.6 points",
-  "width_px": 145.5
+  "note": "ink cap 29 and widest line 522 px, read off the cover by hand in the first pass; the band re-read puts the line at card rows 34-62",
+  "shipped": null
+ },
+ "22": {
+  "family": "League Gothic",
+  "weight": null,
+  "wdth": 78.4,
+  "size600": 51.7,
+  "capEm": 0.735,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 38 and widest line 130 px measured on the 600x800 cover (GOOD THINGS AHEAD on the tilted card, y 100-230, x 45-165); the record box gave cap 30.0 and 132 px",
+  "shipped": null
  },
  "23": {
   "family": "Instrument Sans",
@@ -249,19 +249,19 @@
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "two-weight record: Geist 700 upright + Geist italic light | family capped at 15 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points",
-  "width_px": 496.9
+  "note": "two-weight record: Geist 700 upright + Geist italic light | family capped at 15 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points | family capped at 16 percent of the set: Instrument Sans 78.0 at -0.2 instead of Oswald 100 at -1.3, so the cap costs -1.1 points",
+  "shipped": null
  },
  "24": {
   "family": "Archivo",
-  "weight": 700,
+  "weight": 900,
   "wdth": 97.8,
   "size600": 35.1,
   "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "light wide-tracked caps | family capped at 15 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points",
-  "width_px": 497.9
+  "note": "light wide-tracked caps | family capped at 15 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Archivo 97.8 at -0.0 instead of Saira 120.9 at -0.4, so the cap costs -0.4 points",
+  "shipped": null
  },
  "25": {
   "family": null,
@@ -270,614 +270,614 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "unset: cap 81 measured; no serif in the thirteen fits (Fraunces +21.8%, Bodoni +34.1%, Newsreader +38.3%)",
-  "note": null,
-  "width_px": null
+  "status": "This card is set in a serif far narrower than any free serif in the bundle. The closest is about a fifth too wide.",
+  "note": "cap 81 px measured on the ink; no serif in the bundle fits: Fraunces +21.8 percent, Bodoni Moda +34.1, Newsreader +38.3, and Roboto Serif and Noto Serif are wider still",
+  "shipped": null
  },
  "26": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
+  "weight": 800,
   "wdth": 88.9,
   "size600": 54.5,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 90 at -2.2 percent instead of Archivo 75 at +2.2; the cap cost 0.0 points | family capped at 15 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points",
-  "width_px": 161.8
+  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 90 at -2.2 percent instead of Archivo 75 at +2.2; the cap cost 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 88.9 at -0.1 instead of Instrument Sans 92.8 at +0.1, so the cap costs 0.0 points",
+  "shipped": null
  },
  "27": {
-  "family": "Instrument Sans",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 87.8,
-  "capEm": 0.72,
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 71.7,
+  "size600": 72.6,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +0.4 percent instead of Archivo 62 at +2.9; the cap cost -2.5 points",
-  "width_px": 421.9
+  "note": "ink measurement: widest line 416 px wide, cap 49 px, read at card rows 116-167; the record box cap was 63.2 px | family cap of 16 rows: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7 | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 71.7 at +0.3 instead of Instrument Sans 96.1 at +0.7, so the cap costs -0.4 points",
+  "shipped": null
  },
  "28": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 73.3,
+  "weight": 800,
+  "wdth": 91.7,
+  "size600": 56.1,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Bricolage Grotesque 75 at +17.2 instead of Saira 55.8 at +0.3, so the cap costs 16.9 points",
-  "width_px": 196.9
+  "note": "ink cap 37 and widest line 185 px measured on the 600x800 cover (Real / People. / Brighter / Days., y 55-240, x 385-570); the record box gave cap 48.4 and 168.0 px | family capped at 15 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points | family capped at 16 percent of the set: Bricolage Grotesque 91.7 at -0.1 instead of Instrument Sans 92.0 at -1.0, so the cap costs -0.9 points",
+  "shipped": null
  },
  "29": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 83.2,
-  "size600": 88.5,
+  "weight": 800,
+  "wdth": 94.2,
+  "size600": 75.8,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Archivo 70 at +2.9 instead of Saira 80 at +2.6, so the cap costs 0.3 points | family capped at 15 percent of the set: Bricolage Grotesque 83.2 at +0.3 instead of Instrument Sans 84.7 at -0.5, so the cap costs -0.2 points",
-  "width_px": 463.4
+  "note": "ink measurement: widest line 453 px wide, cap 50 px, read at card rows 114-178; the record box cap was 58.4 px | family cap of 16 rows: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2 | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 94.2 at +0.0 instead of Instrument Sans 97.0 at +0.2, so the cap costs -0.2 points",
+  "shipped": null
  },
  "30": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 71.6,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +1.2 percent instead of Saira 70 at +1.7; the cap cost -0.5 points",
-  "width_px": 345.1
- },
- "31": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 86.4,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +5.2 percent instead of Saira 65 at -0.4; the cap cost 4.8 points",
-  "width_px": 361.7
- },
- "32": {
-  "family": "Archivo",
-  "weight": 700,
-  "wdth": 73.3,
-  "size600": 91.5,
-  "capEm": 0.686,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: Archivo 73.3 at -0.0 instead of Instrument Sans 87.5 at +0.4, so the cap costs -0.4 points",
-  "width_px": 425.9
- },
- "33": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 100.7,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +12.4 instead of Saira 55 at +3.5, so the cap costs 8.9 points | family capped at 15 percent of the set: Anybody 50 at +12.4 instead of Saira 52.7 at -0.8, so the cap costs 11.6 points",
-  "width_px": 418.3
- },
- "34": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 91.9,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +12.0 instead of Saira 55 at +3.0, so the cap costs 9.0 points | family capped at 15 percent of the set: Anybody 50 at +12.0 instead of Saira 53.6 at +0.1, so the cap costs 11.9 points",
-  "width_px": 423.4
- },
- "35": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50.4,
-  "size600": 98.3,
+  "weight": 900,
+  "wdth": 80.7,
+  "size600": 74.1,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": null,
-  "width_px": 305.6
+  "note": "ink measurement: widest line 347 px wide, cap 51 px, read at card rows 632-685; the record box cap was 58 px | family cap of 16 rows: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2 | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 80.7 at -0.2 instead of Bricolage Grotesque 87.0 at -1.2, so the cap costs -1.0 points",
+  "shipped": null
+ },
+ "31": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 99.4,
+  "size600": 75.8,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 350 px wide, cap 50 px, read at card rows 116-157; the record box cap was 70 px; the first line measures a 50 px cap and the second 39 px with the same x-height, so the block is one size and the cap is taken from the taller line | family cap of 16 rows: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6 | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Bricolage Grotesque 99.4 at -0.1 instead of Instrument Sans 99.6 at -0.6, so the cap costs -0.5 points",
+  "shipped": null
+ },
+ "32": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 87.5,
+  "size600": 93.9,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 62 and widest line 428 px measured on the 600x800 cover (Your money. / A calmer you., y 48-110, x 45-460); the record box gave cap 62.8 and 426.0 px | family capped at 15 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 87.5 at +0.0 instead of Instrument Sans 88.2 at -0.2, so the cap costs -0.2 points",
+  "shipped": null
+ },
+ "33": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 117.8,
+  "size600": 49.4,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 34 and widest line 351 px measured on the 600x800 cover (Music for / a deeper you., y 50-190, x 40-390); the record box gave cap 68.0 and 372.0 px | family capped at 15 percent of the set: Archivo 101.1 at +0.6 instead of Saira 117.8 at -0.3, so the cap costs 0.3 points",
+  "shipped": null
+ },
+ "34": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 64.4,
+  "size600": 65.4,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 45 and widest line 320 px measured on the 600x800 cover (Small steps. / A brighter you., y 40-165, x 50-435); the record box gave cap 62.0 and 378.0 px | family capped at 15 percent of the set: Anybody 53.0 at +1.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points | family capped at 16 percent of the set: Saira 64.4 at -0.4 instead of Bricolage Grotesque 75 at +2.4, so the cap costs -2.0 points",
+  "shipped": null
+ },
+ "35": {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "wdth": 90.2,
+  "size600": 59.7,
+  "capEm": 0.72,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 294 px wide, cap 43 px, read at card rows 71-126; the record box cap was 67.6 px | family cap of 16 rows: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8 | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.2 at +0.3 instead of Bricolage Grotesque 91.4 at +0.8, so the cap costs -0.5 points",
+  "shipped": null
  },
  "36": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
+  "weight": 800,
   "wdth": 96.6,
   "size600": 103.0,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
   "note": "HIGHER 437x70 and TOGETHER 454x68 off the ink; the type box had overstated the cap at 79.6. The design agent measured 151.8 in its 1320 render, which is 69.0 here, so the two agree within 1.5 percent",
-  "width_px": 453.4
+  "shipped": null
  },
  "37": {
-  "family": "Saira",
+  "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 50,
-  "size600": 77.3,
-  "capEm": 0.688,
+  "wdth": 81.4,
+  "size600": 50.0,
+  "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Saira 50 at +6.4 instead of League Gothic 100 at -2.5, so the cap costs 3.9 points | family capped at 15 percent of the set: Saira 50 at +6.4 instead of League Gothic 100 at -2.5, so the cap costs 3.9 points",
-  "width_px": 360.0
+  "note": "ink measurement: widest line 348 px wide, cap 36 px, read at card rows 117-145; the record box cap was 53.2 px; the two lines measure 36 and 26 px caps with x-heights of 25 and 23, which is one size on the card; the cap is the taller line's, so treat it as plus or minus 15 percent | family cap of 16 rows: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5 | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 81.4 at +0.2 instead of Bricolage Grotesque 82.0 at -0.5, so the cap costs -0.3 points",
+  "shipped": null
  },
  "38": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 77.7,
-  "size600": 57.2,
+  "wdth": 98.6,
+  "size600": 43.1,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Oswald 100 at +1.2 instead of Saira 70 at +0.5, so the cap costs 0.7 points | family capped at 15 percent of the set: Instrument Sans 77.7 at +0.1 instead of Oswald 100 at +1.2, so the cap costs -1.1 points",
-  "width_px": 276.2
+  "note": "ink measurement: widest line 265 px wide, cap 31 px, read at card rows 28-61; the record box cap was 41.2 px",
+  "shipped": null
  },
  "39": {
-  "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 108.6,
-  "capEm": 0.688,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 268.0
- },
- "40": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 106.7,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +11.9 instead of Saira 50 at -2.6, so the cap costs 9.3 points | family capped at 15 percent of the set: Anybody 50 at +11.9 instead of Saira 52.2 at +0.2, so the cap costs 11.7 points",
-  "width_px": 248.5
- },
- "41": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 100.7,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at +3.6 percent instead of Saira 55 at -2.1; the cap cost 1.5 points | family capped at 15 percent of the set: Anybody 50 at +3.6 instead of Saira 57.5 at +0.6, so the cap costs 3.0 points",
-  "width_px": 348.0
- },
- "42": {
-  "family": "Instrument Sans",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 73.9,
-  "capEm": 0.72,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at +0.7 percent instead of Saira 65 at +1.7; the cap cost -1.0 points | family capped at 15 percent of the set: Instrument Sans 75 at +5.4 instead of Saira 63.8 at -0.8, so the cap costs 4.6 points",
-  "width_px": 357.4
- },
- "43": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 74.6,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 331.5
- },
- "44": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 93.8,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: Oswald 100 at +16.4 instead of Saira 53.5 at -0.2, so the cap costs 16.2 points",
-  "width_px": 363.1
- },
- "45": {
   "family": "Archivo",
-  "weight": 700,
-  "wdth": 63.8,
-  "size600": 74.1,
+  "weight": 900,
+  "wdth": 74.3,
+  "size600": 94.8,
   "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at -3.1 percent instead of Archivo 65 at +2.8; the cap cost 0.3 points | family capped at 15 percent of the set: Archivo 63.8 at +0.1 instead of Bricolage Grotesque 80.0 at -1.1, so the cap costs -1.0 points",
-  "width_px": 343.5
+  "note": "ink measurement: widest line 248 px wide, cap 65 px, read at card rows 54-121; the record box cap was 74.7 px; three lines at caps 65, 64 and 37 px: the card sets the third line smaller, and the row fits the largest line | family cap of 16 rows: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7 | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Archivo 74.3 at -0.0 instead of Instrument Sans 92.1 at +0.7, so the cap costs -0.7 points",
+  "shipped": null
  },
- "46": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 84.5,
-  "size600": 103.4,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 216.5
- },
- "47": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 91.9,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +2.7 instead of Saira 60 at +0.5, so the cap costs 2.2 points | family capped at 15 percent of the set: Anybody 50 at +2.7 instead of Saira 59.8 at -0.8, so the cap costs 1.9 points",
-  "width_px": 381.9
- },
- "48": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 59.8,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +9.6 instead of Saira 60 at +1.0, so the cap costs 8.6 points | family capped at 15 percent of the set: Oswald 100 at +14.4 instead of Saira 59.8 at -0.3, so the cap costs 14.1 points",
-  "width_px": 343.1
- },
- "49": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 74.1,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: Oswald 100 at +16.7 instead of Saira 53.3 at -0.1, so the cap costs 16.6 points",
-  "width_px": 322.2
- },
- "50": {
+ "40": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 52.4,
-  "size600": 70.3,
+  "weight": 900,
+  "wdth": 73.2,
+  "size600": 75.6,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": null,
-  "width_px": 403.1
+  "note": "ink cap 52 and widest line 207 px measured on the 600x800 cover (Better / Photos., y 630-775, x 15-242); the record box gave cap 72.0 and 222.0 px | family cap of 16 rows: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2 | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Saira 73.2 at -0.0 instead of Bricolage Grotesque 80.5 at +0.2, so the cap costs -0.2 points",
+  "shipped": null
+ },
+ "41": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 66.4,
+  "size600": 65.4,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 251 px wide, cap 45 px, read at card rows 85-132; the record box cap was 68 px | family cap of 16 rows: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5 | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points | family capped at 16 percent of the set: Saira 66.4 at +0.3 instead of Oswald 100 at +2.5, so the cap costs -2.2 points",
+  "shipped": null
+ },
+ "42": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 62.0,
+  "size600": 65.2,
+  "capEm": 0.675,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 345 px wide, cap 44 px, read at card rows 111-168; the record box cap was 53.2 px | family cap of 16 rows: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5 | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 62.0 at -0.0 instead of Instrument Sans 88.4 at -0.5, so the cap costs -0.5 points",
+  "shipped": null
+ },
+ "43": {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "wdth": 98.8,
+  "size600": 62.5,
+  "capEm": 0.72,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 330 px wide, cap 45 px, read at card rows 109-144; the record box cap was 60.4 px; the two lines measure 34 and 45 px caps; the block is one size and the cap is the taller line's",
+  "shipped": null
+ },
+ "44": {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "wdth": 90.4,
+  "size600": 51.4,
+  "capEm": 0.72,
+  "tracking": null,
+  "status": "assigned",
+  "note": "the record for this card carries the Spill card's copy (Squad Up. / Play Now.) and its box, so the earlier fit was for the wrong string; the cover reads Better / Habits. and that is what this row fits now. Better / Habits., y 665-755, x 28-185",
+  "shipped": null
+ },
+ "45": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 91.7,
+  "size600": 68.2,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 353 px wide, cap 45 px, read at card rows 46-92; the record box cap was 50.8 px",
+  "shipped": null
+ },
+ "46": {
+  "family": "Instrument Sans",
+  "weight": 700,
+  "wdth": 94.2,
+  "size600": 75.0,
+  "capEm": 0.72,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 316 px wide, cap 54 px, read at card rows 372-428; the record box cap was 76 px; the record box covers the device mockup, not the headline, so this was measured in a window on the left of the card (x 36 to 351); both headline lines read caps 56 and 54",
+  "shipped": null
+ },
+ "47": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 95.9,
+  "size600": 59.1,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 340 px wide, cap 39 px, read at card rows 78-119; the record box cap was 62 px | family cap of 16 rows: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1 | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points | family capped at 16 percent of the set: Bricolage Grotesque 95.9 at +0.1 instead of Instrument Sans 98.4 at +0.1, so the cap costs 0.0 points",
+  "shipped": null
+ },
+ "48": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 72.2,
+  "size600": 59.8,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 41 and widest line 350 px measured on the 600x800 cover (Brighter / Conversations, y 630-715, x 125-475); the record box gave cap 48.4 and 300.0 px | family capped at 15 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 72.2 at +0.0 instead of Instrument Sans 90.1 at +0.5, so the cap costs -0.5 points",
+  "shipped": null
+ },
+ "49": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 85.2,
+  "size600": 64.0,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 44 and widest line 295 px measured on the 600x800 cover (Your week. / Your way., y 25-120, x 25-320); the record box gave cap 60.0 and 276.0 px | family capped at 15 percent of the set: Bricolage Grotesque 91.8 at +0.1 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 85.2 at +0.0 instead of Instrument Sans 93.3 at +0.4, so the cap costs -0.4 points",
+  "shipped": null
+ },
+ "50": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 81.9,
+  "size600": 54.5,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 403 px wide, cap 36 px, read at card rows 169-207; the record box cap was 48.4 px | family cap of 16 rows: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5 | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points | family capped at 16 percent of the set: Bricolage Grotesque 81.9 at -0.2 instead of Instrument Sans 83.2 at +0.5, so the cap costs -0.3 points",
+  "shipped": null
  },
  "51": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 80.6,
-  "size600": 59.4,
+  "wdth": 90.1,
+  "size600": 52.8,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Instrument Sans 80.6 at +0.1 instead of Bricolage Grotesque 82.7 at -0.4, so the cap costs -0.3 points",
-  "width_px": 300.4
+  "note": "ink measurement: widest line 297 px wide, cap 38 px, read at card rows 60-99; the record box cap was 42.8 px | family cap of 16 rows: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6 | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Instrument Sans 90.1 at +0.1 instead of Bricolage Grotesque 90.9 at -0.6, so the cap costs -0.5 points",
+  "shipped": null
  },
  "52": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 77.5,
-  "size600": 77.0,
+  "weight": 800,
+  "wdth": 87.7,
+  "size600": 68.2,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Bricolage Grotesque 77.5 at -0.1 instead of Oswald 100 at -1.3, so the cap costs -1.2 points",
-  "width_px": 256.5
+  "note": "ink measurement: widest line 260 px wide, cap 45 px, read at card rows 104-150; the record box cap was 50.8 px | family cap of 16 rows: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3 | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 87.7 at +0.2 instead of Instrument Sans 88.2 at +0.3, so the cap costs -0.1 points",
+  "shipped": null
  },
  "53": {
-  "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 88.8,
-  "size600": 98.8,
-  "capEm": 0.66,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Bricolage Grotesque 87 at -1.5 instead of Saira 80 at +0.1, so the cap costs 1.4 points",
-  "width_px": 392.0
- },
- "54": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 93.8,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +15.4 percent instead of Saira 55 at +0.7; the cap cost 14.7 points | family capped at 15 percent of the set: Oswald 100 at +14.2 instead of Saira 55.2 at +0.7, so the cap costs 13.5 points",
-  "width_px": 363.1
- },
- "55": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 75,
-  "size600": 73.9,
+  "wdth": 99.2,
+  "size600": 73.6,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +10.6 instead of Saira 55 at -0.7, so the cap costs 9.9 points | family capped at 15 percent of the set: Instrument Sans 75 at +15.8 instead of Saira 56.5 at +0.7, so the cap costs 15.1 points",
-  "width_px": 426.1
+  "note": "ink measurement: widest line 384 px wide, cap 53 px, read at card rows 136-191; the record box cap was 65.2 px; all caps, so the ink height is the cap height",
+  "shipped": null
  },
- "56": {
-  "family": "League Gothic",
+ "54": {
+  "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 79.1,
-  "size600": 103.4,
-  "capEm": 0.735,
+  "wdth": 91.0,
+  "size600": 69.4,
+  "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": null,
-  "width_px": 230.2
+  "note": "ink cap 50 and widest line 285 px measured on the 600x800 cover (Squad Up. / Play Now., y 40-155, x 275-570); the record box gave cap 76.0 and 318.0 px",
+  "shipped": null
  },
- "57": {
-  "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 83.4,
-  "size600": 95.2,
-  "capEm": 0.66,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Archivo 65 at -1.9 instead of Anybody 62 at -0.6, so the cap costs 1.3 points | family capped at 15 percent of the set: Bricolage Grotesque 83.4 at +0.5 instead of Instrument Sans 83.6 at -0.5, so the cap costs 0.0 points",
-  "width_px": 486.6
- },
- "58": {
-  "family": "Bricolage Grotesque",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 91.5,
-  "capEm": 0.66,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at -1.7 percent instead of Saira 65 at +0.5; the cap cost 1.2 points",
-  "width_px": 423.2
- },
- "59": {
-  "family": "Oswald",
-  "weight": 700,
-  "wdth": 100,
-  "size600": 56.8,
-  "capEm": 0.81,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 373.0
- },
- "60": {
+ "55": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50.5,
-  "size600": 101.7,
+  "weight": 900,
+  "wdth": 89.1,
+  "size600": 50.9,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": null,
-  "width_px": 327.2
+  "note": "ink cap 35 and widest line 364 px measured on the 600x800 cover (Learn / for what's next., y 344-457, x 31-403); the record box gave cap 53.2 and 367.8 px | family capped at 15 percent of the set: Bricolage Grotesque 95.7 at -0.3 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.4 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Saira 89.1 at +0.2 instead of Instrument Sans 99.7 at -0.7, so the cap costs -0.5 points",
+  "shipped": null
  },
- "61": {
-  "family": "Instrument Sans",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 97.2,
-  "capEm": 0.72,
+ "56": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 53.2,
+  "size600": 69.6,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Instrument Sans 75 at +6.3 instead of Anybody 50 at +1.5, so the cap costs 4.8 points | family capped at 15 percent of the set: Instrument Sans 75 at +6.3 instead of Saira 62.5 at +0.3, so the cap costs 6.0 points",
-  "width_px": 560.6
+  "note": "ink measurement: widest line 252 px wide, cap 47 px, read at card rows 50-98; the record box cap was 76 px; the record box clips the line on the left, so the width was read in a wider window | family cap of 16 rows: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3 | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points | family capped at 16 percent of the set: Anybody 53.2 at +0.3 instead of Bricolage Grotesque 75 at +2.3, so the cap costs -2.0 points",
+  "shipped": null
  },
- "62": {
+ "57": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 81.4,
-  "size600": 70.6,
-  "capEm": 0.72,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 80 at -1.2 percent instead of Archivo 65 at +1.0; the cap cost 0.2 points",
-  "width_px": 304.7
- },
- "63": {
-  "family": "Instrument Sans",
-  "weight": 700,
-  "wdth": 75,
+  "wdth": 91.7,
   "size600": 77.8,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +2.2 instead of Saira 60 at -1.1, so the cap costs 1.1 points | family capped at 15 percent of the set: Instrument Sans 75 at +9.0 instead of Saira 61.0 at -1.1, so the cap costs 7.9 points",
-  "width_px": 327.1
+  "note": "ink measurement: widest line 470 px wide, cap 56 px, read at card rows 127-200; the record box cap was 62.8 px",
+  "shipped": null
  },
- "64": {
+ "58": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 90.8,
+  "size600": 72.7,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 410 px wide, cap 48 px, read at card rows 169-231; the record box cap was 60.4 px | family cap of 16 rows: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2 | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Bricolage Grotesque 90.8 at -0.1 instead of Instrument Sans 92.2 at -0.2, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "59": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 72.6,
+  "size600": 56.9,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 360 px wide, cap 39 px, read at card rows 72-113; the record box cap was 46 px | family cap of 16 rows: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2 | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 72.6 at +0.1 instead of Instrument Sans 88.1 at -0.2, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "60": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 64.4,
+  "size600": 71.1,
+  "capEm": 0.675,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 340 px wide, cap 48 px, read at card rows 170-219; the record box cap was 70 px; the first line measures a 55 px cap, so this row's cap carries plus or minus 10 percent | family cap of 16 rows: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8 | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points | family capped at 16 percent of the set: Anybody 64.4 at +0.2 instead of Instrument Sans 89.8 at -0.8, so the cap costs -0.6 points",
+  "shipped": null
+ },
+ "61": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 81.4,
+  "size600": 89.4,
+  "capEm": 0.66,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 521 px wide, cap 59 px, read at card rows 170-231; the record box cap was 70 px | family cap of 16 rows: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2 | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Bricolage Grotesque 81.4 at -0.0 instead of Instrument Sans 84.6 at +0.2, so the cap costs -0.2 points",
+  "shipped": null
+ },
+ "62": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 175.6,
+  "weight": 900,
+  "wdth": 87.0,
+  "size600": 62.5,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Saira 50 at +18.5 instead of League Gothic 87.4 at +0.4, so the cap costs 18.1 points",
-  "width_px": 286.6
+  "note": "ink measurement: widest line 300 px wide, cap 43 px, read at card rows 91-135; the record box cap was 50.8 px | family cap of 16 rows: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4 | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points | family capped at 16 percent of the set: Saira 87.0 at -0.1 instead of Instrument Sans 94.8 at -0.4, so the cap costs -0.3 points",
+  "shipped": null
  },
- "65": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 83.9,
-  "size600": 118.6,
-  "capEm": 0.735,
+ "63": {
+  "family": "Bricolage Grotesque",
+  "weight": 800,
+  "wdth": 92.4,
+  "size600": 60.6,
+  "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -27.8 percent instead of League Gothic 80 at -5.8; the cap cost 22.0 points",
-  "width_px": 235.7
+  "note": "ink cap 40 and widest line 290 px measured on the 600x800 cover (Bigger / Brains Daily, y 20-105, x 40-330); the record box gave cap 56.0 and 300.0 px | family capped at 15 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points | family capped at 16 percent of the set: Bricolage Grotesque 92.4 at -0.0 instead of Instrument Sans 95.0 at +0.7, so the cap costs -0.7 points",
+  "shipped": null
+ },
+ "64": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 94.3,
+  "size600": 67.1,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 46 and widest line 240 px measured on the 600x800 cover (SPEND / LESS, y 98-200, x 50-290); the record box gave cap 120.8 and 241.8 px | family capped at 15 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 94.3 at -0.3 instead of Saira 118.8 at -0.2, so the cap costs 0.1 points",
+  "shipped": null
+ },
+ "65": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 67.4,
+  "size600": 58.3,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 227 px wide, cap 40 px, read at card rows 140-181; the record box cap was 87.2 px; all caps, so the ink height is the cap height | family cap of 16 rows: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3 | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 67.4 at -0.1 instead of Bricolage Grotesque 89.2 at +0.3, so the cap costs -0.2 points",
+  "shipped": null
  },
  "66": {
   "family": "Bodoni Moda",
-  "weight": 400,
+  "weight": 500,
   "wdth": 100,
   "size600": 53.3,
   "capEm": 0.75,
   "tracking": null,
   "status": "assigned",
   "note": "cap and width taken off the ink with a hand-set crop",
-  "width_px": 168.1
+  "shipped": null
  },
  "67": {
-  "family": "Fraunces",
-  "weight": 600,
-  "wdth": 100,
-  "size600": 75.7,
-  "capEm": 0.7,
+  "family": "Roboto Serif",
+  "weight": 700,
+  "wdth": 78.8,
+  "size600": 74.6,
+  "capEm": 0.71,
   "tracking": null,
   "status": "assigned",
-  "note": "cap and width taken off the ink with a hand-set crop; Fraunces at weight 600",
-  "width_px": 276.1
+  "note": "cap and width taken off the ink with a hand-set crop; Fraunces at weight 600 | family capped at 16 percent of the set: Roboto Serif 78.8 at -0.4 instead of Playfair Display 100 at -0.9, so the cap costs -0.5 points | family capped at 16 percent of the set: Roboto Serif 78.8 at -0.4 instead of Playfair Display 100 at -0.9, so the cap costs -0.5 points",
+  "shipped": null
  },
  "68": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 151.3,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -13.8 percent instead of League Gothic 75 at +0.6; the cap cost 13.2 points",
-  "width_px": 409.4
- },
- "69": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 79.8,
-  "size600": 125.2,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -22.1 percent instead of League Gothic 80 at +1.2; the cap cost 20.9 points",
-  "width_px": 350.7
- },
- "70": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 142.2,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Saira 50 at +10.7 instead of League Gothic 90 at -1.6, so the cap costs 9.1 points | family capped at 15 percent of the set: Anybody 50 at +23.3 instead of League Gothic 91.7 at -0.1, so the cap costs 23.2 points",
-  "width_px": 298.2
- },
- "71": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 76.5,
-  "size600": 144.8,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 144.0
- },
- "72": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 95.6,
-  "size600": 127.8,
+  "wdth": 100,
+  "size600": 50.0,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Archivo 75 at -1.9 instead of Anybody 85 at +0.6, so the cap costs 1.3 points | family capped at 15 percent of the set: Instrument Sans 95.6 at -0.1 instead of Bricolage Grotesque 99.3 at +0.7, so the cap costs -0.6 points",
-  "width_px": 382.4
+  "note": "ink measurement: widest line 385 px wide, cap 36 px, read at card rows 73-169; the record box cap was 111.2 px; set on an arc: the cap is the glyph height at the apex and 385 px is the chord, while the arc the text must fill is longer, so the face has to be a little narrower than this ratio says | family cap of 16 rows: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1 | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Instrument Sans 100 at +0.0 instead of Saira 101.4 at +0.1, so the cap costs -0.1 points",
+  "shipped": null
  },
- "73": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 80.7,
-  "size600": 91.4,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": null,
-  "width_px": 96.8
- },
- "74": {
+ "69": {
   "family": "Archivo",
-  "weight": 700,
-  "wdth": 107.2,
-  "size600": 131.2,
+  "weight": 900,
+  "wdth": 105.6,
+  "size600": 40.8,
   "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "cap and width taken off the ink with a hand-set crop; crop rotated 90 degrees to read | family capped at 15 percent of the set: Archivo 107.2 at +0.2 instead of Anybody 112.3 at -0.1, so the cap costs 0.1 points",
-  "width_px": 356.7
+  "note": "ink measurement: widest line 345 px wide, cap 28 px, read at card rows 129-199; the record box cap was 92 px; set on an arc: the cap is the glyph height at the apex and 345 px is the chord, while the arc is longer, so the face has to be a little narrower than this ratio says | family cap of 16 rows: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7 | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 105.6 at -0.2 instead of Anybody 107.0 at -0.7, so the cap costs -0.5 points",
+  "shipped": null
  },
- "75": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 221.6,
-  "capEm": 0.675,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Instrument Sans 75 at +33.6 percent instead of League Gothic 100 at +0.9; the cap cost 32.7 points | family capped at 15 percent of the set: Anybody 50 at +5.8 instead of League Gothic 99.3 at -0.4, so the cap costs 5.4 points",
-  "width_px": 337.7
- },
- "76": {
+ "70": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 253.5,
+  "weight": 900,
+  "wdth": 101.4,
+  "size600": 58.1,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Saira 50 at +19.7 instead of League Gothic 88.0 at -1.2, so the cap costs 18.5 points",
-  "width_px": 642.6
+  "note": "ink cap 40 and widest line 226 px measured on the 600x800 cover (GOLDEN / HOUR, y 60-160, x 36-283); the record box gave cap 96.0 and 241.8 px | family capped at 15 percent of the set: Anybody 90.6 at +0.3 instead of Saira 101.4 at +0.1, so the cap costs 0.2 points",
+  "shipped": null
  },
- "77": {
+ "71": {
   "family": "Instrument Sans",
   "weight": 700,
-  "wdth": 96.4,
-  "size600": 168.1,
+  "wdth": 85.4,
+  "size600": 66.7,
   "capEm": 0.72,
   "tracking": null,
   "status": "assigned",
-  "note": "cap and width taken off the ink with a hand-set crop | family capped at 15 percent of the set: Instrument Sans 96.4 at -0.3 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.8 points",
-  "width_px": 303.0
+  "note": "ink measurement: widest line 139 px wide, cap 48 px, read at card rows 94-143; the record box cap was 106.4 px; all caps, so the ink height is the cap height | family cap of 16 rows: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3 | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Instrument Sans 85.4 at -0.0 instead of Bricolage Grotesque 89.4 at +0.3, so the cap costs -0.3 points",
+  "shipped": null
+ },
+ "72": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 92.6,
+  "size600": 115.2,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 392 px wide, cap 79 px, read at card rows 289-370; the record box cap was 92 px; the card has a halftone dot field behind the type, so the width carries about 5 percent of dot noise | family cap of 16 rows: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3 | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points | family capped at 16 percent of the set: Archivo 92.6 at -0.4 instead of Saira 118.9 at -0.3, so the cap costs 0.1 points",
+  "shipped": null
+ },
+ "73": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 95.8,
+  "size600": 39.2,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 98 px wide, cap 27 px, read at card rows 94-122; the record box cap was 67.2 px; both lines measure 98 px wide at a 27 px cap, which is what makes the tiny size credible | family cap of 16 rows: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0 | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points | family capped at 16 percent of the set: Saira 95.8 at -0.0 instead of Bricolage Grotesque 99.0 at -1.0, so the cap costs -1.0 points",
+  "shipped": null
+ },
+ "74": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 112.3,
+  "size600": 133.3,
+  "capEm": 0.675,
+  "tracking": null,
+  "status": "assigned",
+  "note": "cap and width taken off the ink with a hand-set crop; crop rotated 90 degrees to read | family capped at 15 percent of the set: Archivo 107.2 at +0.2 instead of Anybody 112.3 at -0.1, so the cap costs 0.1 points",
+  "shipped": null
+ },
+ "75": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 82.6,
+  "size600": 113.7,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 306 px wide, cap 78 px, read at card rows 183-262; the record box cap was 149.6 px; outline type: the ink is the outline, and the cap is the outline's outer height | family cap of 16 rows: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1 | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 82.6 at -0.0 instead of Instrument Sans 99.3 at -0.1, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "76": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 87.4,
+  "size600": 102.0,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 70 and widest line 520 px measured on the 600x800 cover (STILL / STANDING, y 115-265, x 40-560); the record box gave cap 174.4 and 537.0 px | family capped at 15 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points | family capped at 16 percent of the set: Archivo 87.4 at -0.0 instead of Saira 105.9 at -0.5, so the cap costs -0.5 points",
+  "shipped": null
+ },
+ "77": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 88.9,
+  "size600": 179.3,
+  "capEm": 0.675,
+  "tracking": null,
+  "status": "assigned",
+  "note": "cap and width taken off the ink with a hand-set crop | family capped at 15 percent of the set: Instrument Sans 96.4 at -0.3 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.8 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points | family capped at 16 percent of the set: Anybody 88.9 at -0.2 instead of Bricolage Grotesque 99.7 at -1.1, so the cap costs -0.9 points",
+  "shipped": null
  },
  "78": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
+  "weight": 800,
   "wdth": 87.6,
   "size600": 100.0,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
   "note": "MOVE 219x66 and IN 90x64 off the ink, MONEY 256x48 is a smaller second line; the design agent measured 140.8 in its 1320 render, which is 64.0 here, agreeing within 3 percent. The row fits MOVE because MOVE IN is split by the device and has no single line width",
-  "width_px": 220.2
+  "shipped": null
  },
  "79": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 75,
-  "size600": 276.5,
-  "capEm": 0.735,
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 92.6,
+  "size600": 90.4,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -11.3 percent instead of League Gothic 75 at +4.0; the cap cost 7.3 points",
-  "width_px": 428.0
+  "note": "ink measurement: widest line 404 px wide, cap 61 px, read at card rows 310-373; the record box cap was 203.2 px; all caps, so the ink height is the cap height | family cap of 16 rows: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5 | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points | family capped at 16 percent of the set: Anybody 92.6 at +0.1 instead of Saira 113.2 at +0.5, so the cap costs -0.4 points",
+  "shipped": null
  },
  "80": {
-  "family": "Bodoni Moda",
-  "weight": 600,
-  "wdth": 100,
-  "size600": 81.3,
-  "capEm": 0.75,
+  "family": "Roboto Serif",
+  "weight": 700,
+  "wdth": 85.4,
+  "size600": 85.9,
+  "capEm": 0.71,
   "tracking": null,
   "status": "assigned",
   "note": "cap and width taken off the ink with a hand-set crop; Fraunces at weight 600",
-  "width_px": 294.9
+  "shipped": null
  },
  "81": {
   "family": null,
@@ -886,53 +886,53 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "unset: no headline on this card; every string is a margin label at 6 to 9 px (APP SHEET NO. 04, TYPE IS SET IN THE MARGIN, SCALE 1:1), so there is no display line to fit",
-  "note": null,
-  "width_px": null
+  "status": "This card has no headline. Every string on it is a margin label six to nine pixels high, so there is nothing at display size to match.",
+  "note": "",
+  "shipped": null
  },
  "82": {
-  "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 182.6,
-  "capEm": 0.688,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set: Saira 50 at +0.7 instead of League Gothic 96.3 at +0.2, so the cap costs 0.5 points",
-  "width_px": 321.3
- },
- "83": {
   "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 271.4,
+  "weight": 900,
+  "wdth": 97.3,
+  "size600": 84.4,
   "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Anybody 50 at +3.1 percent instead of Saira 50 at -1.9; the cap cost 1.2 points | family capped at 15 percent of the set: Anybody 50 at +3.1 instead of League Gothic 97.5 at +0.2, so the cap costs 2.9 points",
-  "width_px": 549.3
+  "note": "ink measurement: widest line 317 px wide, cap 57 px, read at card rows 283-341; the record box cap was 125.6 px; all caps, so the ink height is the cap height | family cap of 16 rows: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2 | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points | family capped at 16 percent of the set: Anybody 97.3 at +0.1 instead of Saira 113.5 at -0.2, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "83": {
+  "family": null,
+  "weight": 700,
+  "wdth": null,
+  "size600": null,
+  "capEm": null,
+  "tracking": null,
+  "status": "This card's headline is printed into its own dotted texture in the same ink, and it runs off the right edge. Its size and its width cannot be read off the card, so no face is claimed.",
+  "note": "the dot field and the letters threshold together, and the lower line is cropped by the frame. The record box gives a 183 px cap over two lines and a 533 px measure, and neither is a measurement of the type",
+  "shipped": null
  },
  "84": {
   "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 443.0,
+  "weight": 900,
+  "wdth": 102.3,
+  "size600": 186.0,
   "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Saira 50 at +18.1 instead of League Gothic 88.5 at -0.0, so the cap costs 18.1 points",
-  "width_px": 571.0
+  "note": "ink cap 128 and widest line 483 px measured on the 600x800 cover (SORT / LESS, y 130-430, x 55-520); the record box gave cap 304.8 and 483.6 px | family capped at 15 percent of the set: Anybody 89.2 at +0.4 instead of Saira 102.3 at +0.1, so the cap costs 0.3 points",
+  "shipped": null
  },
  "85": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 83.9,
-  "size600": 361.4,
-  "capEm": 0.735,
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 81.4,
+  "size600": 160.3,
+  "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -27.8 percent instead of League Gothic 80 at -6.2; the cap cost 21.6 points",
-  "width_px": 496.8
+  "note": "ink measurement: widest line 497 px wide, cap 110 px, read at card rows 113-224; the record box cap was 265.6 px; all caps, so the ink height is the cap height | family cap of 16 rows: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3 | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points | family capped at 16 percent of the set: Archivo 81.4 at -0.0 instead of Bricolage Grotesque 100 at -0.3, so the cap costs -0.3 points",
+  "shipped": null
  },
  "86": {
   "family": null,
@@ -941,162 +941,162 @@
   "size600": null,
   "capEm": null,
   "tracking": null,
-  "status": "unset: the type follows a circular ring (KEEP THE BEAT curved, NO SKIPS curved the other way) and is letter-spaced round the arc; a straight-line width fit does not describe it",
-  "note": null,
-  "width_px": null
+  "status": "This card's headline follows a circle and is spaced around it, so a straight-line width match does not describe it.",
+  "note": "",
+  "shipped": null
  },
  "87": {
   "family": "Newsreader",
   "weight": 400,
   "wdth": 100,
-  "size600": 100.3,
-  "capEm": 0.688,
+  "size600": 103.0,
+  "capEm": 0.67,
   "tracking": null,
   "status": "assigned",
-  "note": "cap and width taken off the ink with a hand-set crop",
-  "width_px": 309.9
+  "note": "cap and width taken off the ink with a hand-set crop | family cap of 16 rows: Roboto Serif 94.7 at -0.2 instead of Newsreader 100 at -2.5 | family capped at 16 percent of the set: Roboto Serif 94.7 at -0.2 instead of Newsreader 100 at -2.5, so the cap costs -2.3 points | family capped at 16 percent of the set: Roboto Serif 94.7 at -0.2 instead of Newsreader 100 at -2.5, so the cap costs -2.3 points | family capped at 16 percent of the set: Roboto Serif 94.7 at -0.2 instead of Newsreader 100 at -2.5, so the cap costs -2.3 points | family capped at 16 percent of the set: Roboto Serif 94.7 at -0.2 instead of Newsreader 100 at -2.5, so the cap costs -2.3 points",
+  "shipped": null
  },
  "88": {
-  "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 337.2,
-  "capEm": 0.688,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -27.4 percent instead of League Gothic 80 at -8.0; the cap cost 19.4 points | family capped at 15 percent of the set: Saira 50 at +19.2 instead of League Gothic 85.0 at +0.9, so the cap costs 18.3 points",
-  "width_px": 635.0
- },
- "89": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 83.0,
-  "size600": 460.4,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -23.3 percent instead of League Gothic 80 at -4.1; the cap cost 19.2 points",
-  "width_px": 521.2
- },
- "90": {
   "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 286.8,
+  "weight": 900,
+  "wdth": 103.4,
+  "size600": 115.6,
   "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Anybody 50 at +8.3 instead of League Gothic 100 at -0.1, so the cap costs 8.2 points | family capped at 15 percent of the set: Anybody 50 at +8.3 instead of League Gothic 100 at -0.1, so the cap costs 8.2 points",
-  "width_px": 392.6
+  "note": "ink cap 78 and widest line 525 px measured on the 600x800 cover (SPLIT / SECOND, y 245-450, x 40-565); the record box gave cap 232.0 and 532.8 px | family capped at 15 percent of the set: Archivo 99.3 at +0.1 instead of Anybody 103.4 at +0.1, so the cap costs 0.0 points",
+  "shipped": null
+ },
+ "89": {
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 106.3,
+  "size600": 158.5,
+  "capEm": 0.675,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 515 px wide, cap 107 px, read at card rows 320-428; the record box cap was 338.4 px; a cream-on-cream cut with a drop shadow, so the ink is read off the shadow edge; the cap carries about 5 percent | family cap of 16 rows: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6 | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points | family capped at 16 percent of the set: Anybody 106.3 at +0.1 instead of Saira 125 at -0.6, so the cap costs -0.5 points",
+  "shipped": null
+ },
+ "90": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 120.4,
+  "size600": 133.7,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink cap 92 and widest line 365 px measured on the 600x800 cover (ONE / SPEC, y 95-310, x 45-410); the record box gave cap 193.6 and 362.4 px | family capped at 15 percent of the set: Anybody 97.1 at +0.4 instead of Saira 120.4 at -0.0, so the cap costs 0.4 points",
+  "shipped": null
  },
  "91": {
   "family": "Anybody",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 308.1,
+  "weight": 900,
+  "wdth": 96.1,
+  "size600": 114.1,
   "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Anybody 50 at +32.1 instead of League Gothic 89.5 at -0.7, so the cap costs 31.4 points",
-  "width_px": 574.6
+  "note": "ink cap 77 and widest line 407 px measured on the 600x800 cover (QUIET / HOURS, y 108-322, x 36-476); the record box gave cap 208.0 and 435.0 px | family capped at 15 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 96.1 at -0.0 instead of Saira 114.6 at -0.2, so the cap costs -0.2 points",
+  "shipped": null
  },
  "92": {
-  "family": "Anybody",
-  "weight": 700,
-  "wdth": 52.5,
-  "size600": 38.5,
-  "capEm": 0.675,
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 58.3,
+  "size600": 37.8,
+  "capEm": 0.688,
   "tracking": null,
   "status": "assigned",
   "note": "cap and width taken off the ink with a hand-set crop | family capped at 15 percent of the set: Anybody 52.5 at +0.6 instead of Saira 58.3 at +0.2, so the cap costs 0.4 points",
-  "width_px": 74.4
+  "shipped": null
  },
  "93": {
-  "family": "Saira",
-  "weight": 700,
-  "wdth": 50,
-  "size600": 344.2,
-  "capEm": 0.688,
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 81.4,
+  "size600": 151.6,
+  "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: takes Saira 50 at +14.7 instead of League Gothic 90 at -0.0, so the cap costs 14.7 points | family capped at 15 percent of the set: Saira 50 at +14.7 instead of League Gothic 90.4 at -0.0, so the cap costs 14.7 points",
-  "width_px": 455.0
+  "note": "ink cap 104 and widest line 389 px measured on the 600x800 cover (OPEN / PLAN, y 103-346, x 36-438); the record box gave cap 236.8 and 396.6 px | family capped at 15 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points | family capped at 16 percent of the set: Archivo 81.4 at +0.0 instead of Bricolage Grotesque 99.6 at -0.8, so the cap costs -0.8 points",
+  "shipped": null
  },
  "94": {
-  "family": "Newsreader",
-  "weight": 400,
-  "wdth": 100,
-  "size600": 58.1,
-  "capEm": 0.688,
+  "family": "Roboto Serif",
+  "weight": 700,
+  "wdth": 150,
+  "size600": 56.3,
+  "capEm": 0.71,
   "tracking": null,
   "status": "assigned",
   "note": "cap and width taken off the ink with a hand-set crop",
-  "width_px": 231.0
+  "shipped": null
  },
  "95": {
-  "family": null,
-  "weight": 700,
-  "wdth": null,
-  "size600": null,
-  "capEm": null,
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 88.9,
+  "size600": 147.2,
+  "capEm": 0.686,
   "tracking": null,
-  "status": "unset: no face inside 35 percent after the family cap (best Anybody 50 at +36.8 percent; uncapped best was League Gothic 80.4 at -0.4)",
-  "note": "family capped at 15 percent of the set: Anybody 50 at +36.8 instead of League Gothic 80.4 at -0.4, so the cap costs 36.4 points",
-  "width_px": null
+  "status": "assigned",
+  "note": "ink cap 101 and widest line 468 px measured on the 600x800 cover (PAID / EARLY, y 132-409, x 50-525); the record box gave cap 271.2 and 469.2 px | family capped at 15 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 88.9 at +0.1 instead of Saira 106.2 at +0.3, so the cap costs -0.2 points",
+  "shipped": null
  },
  "96": {
   "family": "Bricolage Grotesque",
-  "weight": 700,
+  "weight": 800,
   "wdth": 98.6,
   "size600": 84.8,
   "capEm": 0.66,
   "tracking": null,
   "status": "assigned",
   "note": "cap and width taken off the ink with a hand-set crop; crop rotated 90 degrees to read",
-  "width_px": 503.6
+  "shipped": null
  },
  "97": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 78.1,
-  "size600": 237.3,
-  "capEm": 0.735,
+  "family": "Anybody",
+  "weight": 900,
+  "wdth": 98.2,
+  "size600": 85.9,
+  "capEm": 0.675,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -23.3 percent instead of League Gothic 75 at -4.2; the cap cost 19.1 points",
-  "width_px": 231.0
+  "note": "ink measurement: widest line 220 px wide, cap 58 px, read at card rows 144-203; the record box cap was 174.4 px; all caps, so the ink height is the cap height | family cap of 16 rows: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4 | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points | family capped at 16 percent of the set: Anybody 98.2 at +0.2 instead of Saira 105.0 at +0.4, so the cap costs -0.2 points",
+  "shipped": null
  },
  "98": {
-  "family": null,
-  "weight": 700,
-  "wdth": null,
-  "size600": null,
-  "capEm": null,
-  "tracking": null,
-  "status": "unset: no face inside 35 percent after the family cap (best Anybody 50 at +37.7 percent; uncapped best was League Gothic 84.7 at +0.3)",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -27.8 percent instead of League Gothic 80 at -7.1; the cap cost 20.7 points | family capped at 15 percent of the set: Anybody 50 at +37.7 instead of League Gothic 84.7 at +0.3, so the cap costs 37.4 points",
-  "width_px": null
- },
- "99": {
-  "family": "League Gothic",
-  "weight": 700,
-  "wdth": 79.2,
-  "size600": 289.5,
-  "capEm": 0.735,
-  "tracking": null,
-  "status": "assigned",
-  "note": "family capped at 15 percent of the set, so this row takes Launchset Compressed 100 at -24.1 percent instead of League Gothic 80 at +2.8; the cap cost 21.3 points",
-  "width_px": 429.8
- },
- "100": {
   "family": "Archivo",
-  "weight": 700,
-  "wdth": 85.8,
-  "size600": 212.2,
+  "weight": 900,
+  "wdth": 91.0,
+  "size600": 102.0,
   "capEm": 0.686,
   "tracking": null,
   "status": "assigned",
-  "note": "family capped at 15 percent of the set: Archivo 85.8 at -0.1 instead of Saira 101.9 at -0.3, so the cap costs -0.2 points",
-  "width_px": 611.5
+  "note": "ink cap 70 and widest line 380 px measured on the 600x800 cover (SOME / WHERE, y 145-320, x 100-480); the record box gave cap 193.6 and 387.0 px | family capped at 15 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points | family capped at 16 percent of the set: Archivo 91.0 at +0.1 instead of Saira 108.7 at -0.3, so the cap costs -0.2 points",
+  "shipped": null
+ },
+ "99": {
+  "family": "Archivo",
+  "weight": 900,
+  "wdth": 88.3,
+  "size600": 109.3,
+  "capEm": 0.686,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 421 px wide, cap 75 px, read at card rows 217-293; the record box cap was 212.8 px; all caps, so the ink height is the cap height | family cap of 16 rows: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1 | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Archivo 88.3 at +0.0 instead of Saira 107.2 at +0.1, so the cap costs -0.1 points",
+  "shipped": null
+ },
+ "100": {
+  "family": "Saira",
+  "weight": 900,
+  "wdth": 96.9,
+  "size600": 218.0,
+  "capEm": 0.688,
+  "tracking": null,
+  "status": "assigned",
+  "note": "ink measurement: widest line 600 px wide, cap 150 px, read at card rows 340-492; the record box cap was 145.6 px; the word is cut off by both side edges of the card, so 600 px is a lower bound on its width and the fit lands a face that just fills the card | family cap of 16 rows: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1 | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points | family capped at 16 percent of the set: Saira 96.9 at +0.0 instead of Bricolage Grotesque 100 at -0.1, so the cap costs -0.1 points",
+  "shipped": null
  }
 }
