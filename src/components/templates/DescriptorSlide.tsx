@@ -559,7 +559,9 @@ export function DescriptorSlide({
     <div
       data-intent={cm ? String(cm.intent) : undefined}
       data-copy={index === 0 && !headline && HEADLINES[(d as unknown as { id?: string }).id ?? '']?.[0] ? 'engine' : undefined}
-      data-bleed={cm?.bleed ? 'true' : undefined}
+      // The bleed is the shop window's: the cover may run off the card, the four
+      // slides behind it sit inside the frame like every other card's.
+      data-bleed={cm?.bleed && index === 0 ? 'true' : undefined}
       style={{
         position: 'absolute',
         inset: 0,
