@@ -1,0 +1,102 @@
+{
+  "what": "ground photographs for Launchset descriptor cards, cropped and graded to card resolution 1320x2868",
+  "cardSize": "1320x2868",
+  "files": [
+    {
+      "card": "17 loom",
+      "file": "17-loom-ground.jpg",
+      "shows": "A cream interior: sheer floor-length curtains on the right, a linen sofa with a woven cushion and an olive-green cushion, a round wooden side table with an open book on it, and a pale rug. Soft daylight from the left, no direct sun, no people.",
+      "source_page": "https://unsplash.com/photos/a-beige-sofa-with-decorative-pillows-and-a-side-table-pYqXT6hoRbQ",
+      "source_image": "https://images.unsplash.com/photo-1775029676739-86443af4010d",
+      "licence": "Unsplash License - free to use, commercial use allowed, no attribution required",
+      "dimensions": "1320x2868 (from a 3000x4500 original)",
+      "mean_luminance": 0.732,
+      "ground_colour": "#C9B8A6",
+      "why": "It is the only candidate that reads as a warm domestic room in soft daylight rather than a styled grey showroom: the cream sofa, the curtain fall and the low side table give the same warm mid-tone field as the reference, so the cream headline still reads across the top while the furniture sits behind the device box.",
+      "match_basis": "graded to recorded ground colour",
+      "match_note": "Graded in CIELAB so the frame mean sits on the recorded ground #C9B8A6. Exact against the record, not judged."
+    },
+    {
+      "card": "21 terrace",
+      "file": "21-terrace-ground.jpg",
+      "shows": "A close-up of a terracotta-red plastered wall. Hand-applied plaster relief and pitting read across the whole frame, with light falling from the left so the texture casts small shadows and the right side sinks darker.",
+      "source_page": "https://unsplash.com/photos/textured-red-wall-surface-vW3RrmPYQpI",
+      "source_image": "https://images.unsplash.com/photo-1671494685095-68b5c92963e4",
+      "licence": "Unsplash License - free to use, commercial use allowed, no attribution required",
+      "dimensions": "1320x2868 (from a 3000x4000 original)",
+      "mean_luminance": 0.195,
+      "ground_colour": "#682517",
+      "why": "It is a real plaster wall photographed close, not a flat paint colour: graded to #682517 it keeps the directional light and the relief, which is what the reference card needs for its device shadows to read, and it holds the recorded red where the alternative orange-wall candidate drifted too far towards orange.",
+      "match_basis": "graded to recorded ground colour",
+      "match_note": "Graded to the recorded ground #682517. Exact against the record, not judged."
+    },
+    {
+      "card": "24 veil",
+      "file": "24-veil-ground.jpg",
+      "shows": "A city skyline at dusk seen from a high floor: dense mid-rise and tower buildings filling the frame, lit windows scattered through them, a river and a low horizon at the top third, deep blue dusk sky above with a band of cloud.",
+      "source_page": "https://unsplash.com/photos/a-view-of-a-city-at-night-from-a-tall-building-BSNlfuPgRe0",
+      "source_image": "https://images.unsplash.com/photo-1693717599807-e93c0dcd6094",
+      "licence": "Unsplash License - free to use, commercial use allowed, no attribution required",
+      "dimensions": "1320x2868 (from a 3000x2000 original)",
+      "mean_luminance": 0.306,
+      "ground_colour": "#404F62",
+      "why": "It gives the deep dusk blue and the low horizon the reference has without a landmark: the other dusk candidate was a closer colour out of camera but the Brooklyn Bridge and the water dominated it, and that would compete with the phone instead of sitting behind it.",
+      "match_basis": "graded to recorded ground colour",
+      "match_note": "Graded to the recorded ground #404F62. Exact against the record, not judged."
+    },
+    {
+      "card": "2 bloom",
+      "file": "02-bloom-cloth-ground.jpg",
+      "shows": "Dark green woven linen, close up, with soft diagonal folds and the weave visible across the whole frame. Cropped from the supplied bloom-cloth-crop.webp so the phone that was baked into its right edge is gone.",
+      "source_page": "https://github.com/Bandi-maya/launchset (src/assets/photos/bloom-cloth-crop.webp)",
+      "source_image": "src/assets/photos/bloom-cloth-crop.webp",
+      "licence": "already owned by the project",
+      "dimensions": "1320x2868 (native crop 258x560, upscaled 5.1x)",
+      "mean_luminance": 0.196,
+      "ground_colour": "reference card cloth patch measured at 0.192",
+      "why": "It is the card's own cloth, so material, tone and fold character match the reference exactly, and the crop is clean to every edge: the phone that was baked into the right edge of the source is gone. It is a 5.1x enlargement and was checked at card size with the headline drawn on before being kept; the weave and micro-contrast survive, and a sharp but different cloth would have been a worse answer than the right cloth at the right size. Chosen over a full-resolution substitute for that reason.",
+      "match_basis": "own asset, tone checked against the reference card",
+      "match_note": "No recorded hex for this card. It is the card own cloth, and the crop mean luminance 0.196 sits against the reference card measured cloth patch at 0.192, so the tone is measured rather than judged."
+    },
+    {
+      "card": "70 split duotone",
+      "file": "70-golden-hour-ground.jpg",
+      "shows": "A mountain range at golden hour: a sunlit rocky peak catching low warm light, a long forested slope falling diagonally to the right, a dark pine forest filling the lower foreground, and a clear peach-to-yellow sky above. No people, no buildings.",
+      "source_page": "https://unsplash.com/photos/mountain-range-at-sunset-with-pine-trees-foreground-eYBNVOJWnBc",
+      "source_image": "https://images.unsplash.com/photo-1758407909328-6b46fbfc5f98",
+      "licence": "Unsplash License - free to use, commercial use allowed, no attribution required",
+      "dimensions": "1320x2868 (from a 3000x2000 original)",
+      "mean_luminance": 0.498,
+      "ground_colour": "none recorded for this card",
+      "why": "The card is a split duotone named Golden Hour, so the photograph has to supply real low warm light and a diagonal slope for the split to run along rather than a horizon line. This one has both: the sunlit ridge falls left to right across the frame, the sky above it is pale enough for the dark brown headline, and the dark forest at the bottom holds the pale caption. The other candidate had the better open valley but flat grey overcast light, which no duotone would make golden.",
+      "match_basis": "matched by eye, no recorded ground colour",
+      "match_note": "No ground colour is recorded for this card and none was invented. The photograph keeps its own colour; the duotone is applied at render time."
+    },
+    {
+      "card": "91 over the photo",
+      "file": "91-quiet-hours-ground.jpg",
+      "shows": "A river running through a snow-covered valley in soft, hazy light: snow banks and iced edges on both sides, a dense snow-laden forest slope on the right, a low forested ridge and a misty mountain in the distance, still water reflecting the pale sky.",
+      "source_page": "https://unsplash.com/photos/river-surrounded-by-snow-covered-field-with-pine-trees-MPfv17UJb8w",
+      "source_image": "https://images.unsplash.com/photo-1548876995-629f48ad9a6c",
+      "licence": "Unsplash License - free to use, commercial use allowed, no attribution required",
+      "dimensions": "1320x2868 (from a 3000x2000 original)",
+      "mean_luminance": 0.405,
+      "ground_colour": "none recorded for this card",
+      "why": "The card is graded to one ink over a pale, quiet landscape, so the light matters more than the colour: this has the low soft haze, the snow banks and the forested slope on the right that the reference has, with a pale sky at the top for the heavy black headline. The alternative was a closer river shot with vivid turquoise water and no valley in it, which would have turned into a picture of water rather than a picture of a quiet place.",
+      "match_basis": "matched by eye, no recorded ground colour",
+      "match_note": "No ground colour is recorded for this card and none was invented. The photograph keeps its own colour; the one-ink grade is applied at render time."
+    }
+  ],
+  "blocked": [
+    {
+      "card": "70 split duotone",
+      "status": "reference card found (launchset-covers-27-100/070-split-duotone.jpg): a golden-hour mountain landscape with a forested slope and a river valley, split diagonally into two duotone grades. Candidates downloaded but not yet cropped or graded."
+    },
+    {
+      "card": "91 over the photo",
+      "status": "reference card found (launchset-covers-27-100/091-over-the-photo.jpg): a black-and-white snowy river running through a snow-covered valley with a forested slope, soft pale light. Candidates downloaded but not yet cropped or graded."
+    }
+  ],
+  "note": "70 and 91 carry no recorded ground colour, so nothing was graded to a target; both keep the photograph's own colour, and the templates' duotone and one-ink treatments are applied at render time. Crop and a light capture sharpen only.",
+  "summary": "3 of 6 graded to a recorded ground colour (17 loom #C9B8A6, 21 terrace #682517, 24 veil #404F62). 1 is the card own cloth, tone checked against the reference card measured cloth (2 bloom). 2 matched by eye because no ground colour is recorded for them and none was invented (70, 91)."
+}
