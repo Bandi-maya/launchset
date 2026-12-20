@@ -5,6 +5,8 @@ import posterPhoto from '../assets/photos/poster.jpg'
 import veilPhoto from '../assets/photos/veil.jpg'
 import loomPhoto from '../assets/photos/loom.jpg'
 
+const GROUNDS = import.meta.glob('../assets/photos/grounds/*.jpg', { eager: true, import: 'default' }) as Record<string, string>
+
 /**
  * The descriptor table is generated, not hand-written: `npm run gen:descriptors`
  * builds it from descriptor-records.json (the design records), geometry.json
@@ -31,6 +33,10 @@ for (const [id, d] of Object.entries(DESCRIPTORS)) {
     if (typeof value === 'string') {
       const file = value.split('/').pop() ?? ''
       if (ASSETS[file]) surface[key] = ASSETS[file]
+      else {
+        const ground = Object.entries(GROUNDS).find(([path]) => path.endsWith(`/${file}`))
+        if (ground) surface[key] = ground[1]
+      }
     }
   }
 }

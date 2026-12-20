@@ -9690,8 +9690,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#EFE7D8"
+   "kind": "ground",
+   "from": "#EFE7D8",
+   "photo": "27.jpg"
   },
   "roles": {
    "base": "#EFE7D8",
@@ -10832,8 +10833,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#D9C4A0"
+   "kind": "ground",
+   "from": "#D9C4A0",
+   "photo": "31.jpg"
   },
   "roles": {
    "base": "#D9C4A0",
@@ -12026,8 +12028,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#9A9A98"
+   "kind": "ground",
+   "from": "#9A9A98",
+   "photo": "35.jpg"
   },
   "roles": {
    "base": "#9A9A98",
@@ -14621,8 +14624,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F4E9D4"
+   "kind": "ground",
+   "from": "#F4E9D4",
+   "photo": "42.jpg"
   },
   "roles": {
    "base": "#F4E9D4",
@@ -15752,8 +15756,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#0F3A3A"
+   "kind": "ground",
+   "from": "#0F3A3A",
+   "photo": "45.jpg"
   },
   "roles": {
    "base": "#0F3A3A",
@@ -20793,8 +20798,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#C3BDB4"
+   "kind": "ground",
+   "from": "#C3BDB4",
+   "photo": "57.jpg"
   },
   "roles": {
    "base": "#C3BDB4",
@@ -24818,9 +24824,10 @@
    }
   ],
   "surface": {
-   "kind": "panel",
+   "kind": "ground",
    "from": "#E8DFCB",
-   "to": "#1E1B17"
+   "to": "#1E1B17",
+   "photo": "65.jpg"
   },
   "roles": {
    "base": "#E8DFCB",
@@ -25391,8 +25398,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F3EDE2"
+   "kind": "ground",
+   "from": "#F3EDE2",
+   "photo": "67.jpg"
   },
   "roles": {
    "base": "#F3EDE2",
@@ -25687,8 +25695,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F6EEDE"
+   "kind": "ground",
+   "from": "#F6EEDE",
+   "photo": "68.jpg"
   },
   "roles": {
    "base": "#F6EEDE",
@@ -25976,8 +25985,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#CECFCB"
+   "kind": "ground",
+   "from": "#CECFCB",
+   "photo": "69.jpg"
   },
   "roles": {
    "base": "#CECFCB",
@@ -26272,8 +26282,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F3E0C6"
+   "kind": "ground",
+   "from": "#F3E0C6",
+   "photo": "70.jpg"
   },
   "roles": {
    "base": "#F3E0C6",
@@ -26836,8 +26847,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F1EADB"
+   "kind": "ground",
+   "from": "#F1EADB",
+   "photo": "72.jpg"
   },
   "roles": {
    "base": "#F1EADB",
@@ -27118,9 +27130,10 @@
    }
   ],
   "surface": {
-   "kind": "panel",
+   "kind": "ground",
    "from": "#EEE5D1",
-   "to": "#201E1B"
+   "to": "#201E1B",
+   "photo": "73.jpg"
   },
   "roles": {
    "base": "#EEE5D1",
@@ -27683,8 +27696,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#D0C8B8"
+   "kind": "ground",
+   "from": "#D0C8B8",
+   "photo": "75.jpg"
   },
   "roles": {
    "base": "#D0C8B8",
@@ -28231,8 +28245,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#EEE4D2"
+   "kind": "ground",
+   "from": "#EEE4D2",
+   "photo": "77.jpg"
   },
   "roles": {
    "base": "#EEE4D2",
@@ -28809,9 +28824,10 @@
    }
   ],
   "surface": {
-   "kind": "panel",
+   "kind": "ground",
    "from": "#ECE6D8",
-   "to": "#B04222"
+   "to": "#B04222",
+   "photo": "79.jpg"
   },
   "roles": {
    "base": "#ECE6D8",
@@ -29656,8 +29672,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#CECECA"
+   "kind": "ground",
+   "from": "#CECECA",
+   "photo": "82.jpg"
   },
   "roles": {
    "base": "#CECECA",
@@ -29945,8 +29962,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F0EADE"
+   "kind": "ground",
+   "from": "#F0EADE",
+   "photo": "83.jpg"
   },
   "roles": {
    "base": "#F0EADE",
@@ -31073,8 +31091,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#EEE8DA"
+   "kind": "ground",
+   "from": "#EEE8DA",
+   "photo": "87.jpg"
   },
   "roles": {
    "base": "#EEE8DA",
@@ -31355,8 +31374,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F0ECE2"
+   "kind": "ground",
+   "from": "#F0ECE2",
+   "photo": "88.jpg"
   },
   "roles": {
    "base": "#F0ECE2",
@@ -31637,9 +31657,10 @@
    }
   ],
   "surface": {
-   "kind": "panel",
+   "kind": "ground",
    "from": "#E8E2D2",
-   "to": "#FAF6EC"
+   "to": "#FAF6EC",
+   "photo": "89.jpg"
   },
   "roles": {
    "base": "#E8E2D2",
@@ -32202,8 +32223,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F6F4EE"
+   "kind": "ground",
+   "from": "#F6F4EE",
+   "photo": "91.jpg"
   },
   "roles": {
    "base": "#F6F4EE",
@@ -32484,8 +32506,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#D0C8B8"
+   "kind": "ground",
+   "from": "#D0C8B8",
+   "photo": "92.jpg"
   },
   "roles": {
    "base": "#D0C8B8",
@@ -33055,9 +33078,10 @@
    }
   ],
   "surface": {
-   "kind": "panel",
+   "kind": "ground",
    "from": "#F0E8D6",
-   "to": "#1E1C1A"
+   "to": "#1E1C1A",
+   "photo": "94.jpg"
   },
   "roles": {
    "base": "#F0E8D6",
@@ -34494,8 +34518,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#EEE8D8"
+   "kind": "ground",
+   "from": "#EEE8D8",
+   "photo": "99.jpg"
   },
   "roles": {
    "base": "#EEE8D8",

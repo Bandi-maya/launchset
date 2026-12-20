@@ -14,6 +14,11 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 const records = JSON.parse(readFileSync('src/data/descriptor-records.json', 'utf8'))
 const geometry = JSON.parse(readFileSync('src/data/geometry.json', 'utf8'))
 const covers = JSON.parse(readFileSync('src/data/cover-measurements.json', 'utf8'))
+const groundSource = readFileSync('src/data/grounds.ts', 'utf8')
+const photoFor = (n) => {
+  const block = (groundSource.split('GROUND_PHOTO')[1] ?? '').split('GROUND_REVERTED')[0]
+  return new RegExp(`'${n}':\\s*'`).test(block)
+}
 
 const kit = JSON.parse(readFileSync('src/data/kit-geometry.json', 'utf8'))
 const generated = JSON.parse(readFileSync('src/data/generated-records.json', 'utf8'))
@@ -80,9 +85,11 @@ for (const [id, cover] of Object.entries(measured)) {
       }]
     : []
   const bodies = (cover.devices ?? []).map((d) => ({ x: d.x, y: d.y, w: d.w, h: d.h ?? null, rotate: d.rotate ?? 0 }))
+  const photo = cover.n && photoFor(String(cover.n))
   out[id] = {
     ...base,
     name: cover.name ?? base.name,
+    ...(photo ? { surface: { ...base.surface, kind: 'ground', photo: `${cover.n}.jpg` } } : {}),
     measured: true,
     slides: 'derived',
     cover,

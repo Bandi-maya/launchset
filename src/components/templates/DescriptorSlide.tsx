@@ -76,7 +76,7 @@ export interface Descriptor {
   captions?: string[]
   /** Surface: a flat field, a gradient, or a photograph. */
   surface: {
-    kind: 'flat' | 'gradient' | 'gradient-v' | 'panel' | 'split-v' | 'vignette' | 'photo' | 'cloth'
+    kind: 'flat' | 'gradient' | 'gradient-v' | 'panel' | 'split-v' | 'vignette' | 'photo' | 'cloth' | 'ground'
     from: string
     /** The second colour: the gradient end, the panel inset, the lower split. */
     to?: string
@@ -399,6 +399,30 @@ export function DescriptorSlide({
         <>
           <div style={{ position: 'absolute', inset: 0, background: d.surface.from, clipPath: 'inset(0 0 42% 0)' }} />
           <div style={{ position: 'absolute', inset: 0, background: second, clipPath: 'inset(58% 0 0 0)' }} />
+        </>
+      ) : null}
+      {d.surface.kind === 'ground' && d.surface.photo ? (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              backgroundImage: `url(${d.surface.photo})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+              filter: 'saturate(0.96) contrast(1.04)',
+            }}
+          />
+          {/* The photographs carry no light of their own, so the card supplies the
+              direction: a soft top-left lift and a lower-right fall-off. */}
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background:
+                'radial-gradient(120% 90% at 30% 18%, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 55%, rgba(0,0,0,0.16) 100%)',
+            }}
+          />
         </>
       ) : null}
       {d.surface.kind === 'photo' && d.surface.photo ? (
