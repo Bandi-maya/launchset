@@ -1,0 +1,14 @@
+{
+ "card": "sheet-on-wall-4",
+ "template": "sheet-on-wall",
+ "slide": 4,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

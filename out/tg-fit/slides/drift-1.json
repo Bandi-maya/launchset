@@ -1,0 +1,76 @@
+{
+ "card": "drift-1",
+ "template": "drift",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Brighter tomorrows",
+   "rawText": "Brighter tomorrows",
+   "box": {
+    "x": 369.59375,
+    "y": 1319.265625,
+    "w": 594,
+    "h": 222.125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 111.065,
+   "lineHeight": 111.065,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "600",
+   "stretch": "96.5%",
+   "color": "rgb(27, 42, 56)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 14,
+    "x1": 511,
+    "y1": 204,
+    "count": 32235,
+    "probeW": 674,
+    "probeH": 313,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 130.9,
+    "y": 1577.4,
+    "w": 530.1,
+    "h": 1147.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 265.055,
+    "oy": 573.594
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 658.9,
+    "y": 1577.4,
+    "w": 530.1,
+    "h": 1147.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 265.055,
+    "oy": 573.594
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

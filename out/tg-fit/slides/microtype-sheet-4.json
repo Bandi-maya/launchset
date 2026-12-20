@@ -1,0 +1,89 @@
+{
+ "card": "microtype-sheet-4",
+ "template": "microtype-sheet",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Skim, then stop",
+   "rawText": "Skim, then\nstop",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 212.515625,
+    "h": 268.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 89.5356,
+   "lineHeight": 89.5356,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "95.75%",
+   "color": "rgb(32, 30, 27)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 9,
+    "x1": 229,
+    "y1": 273,
+    "count": 23169,
+    "probeW": 315,
+    "probeH": 374,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 395.3,
+    "y": 536.3,
+    "w": 1156.3,
+    "h": 2503.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 578.156,
+    "oy": 1251.88
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 16.48,
+     "bottom": 4.41
+    },
+    "edges": [
+     "right",
+     "bottom"
+    ],
+    "boxW": 212.5,
+    "boxH": 268.6,
+    "inkW": 228,
+    "inkH": 264,
+    "text": "Skim, then stop"
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 212.515625,
+    "h": 268.59375
+   }
+  }
+ ]
+}

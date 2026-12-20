@@ -1,0 +1,62 @@
+{
+ "card": "paper-punch-1",
+ "template": "paper-punch",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Study smarter",
+   "rawText": "Study\nsmarter",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 521.390625,
+    "h": 279.03125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 139.511,
+   "lineHeight": 139.511,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "67.25%",
+   "color": "rgb(30, 27, 23)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 15,
+    "x1": 421,
+    "y1": 258,
+    "count": 42531,
+    "probeW": 601,
+    "probeH": 365,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 424.4,
+    "y": 616.6,
+    "w": 1119.4,
+    "h": 2423.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 559.68,
+    "oy": 1211.73
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

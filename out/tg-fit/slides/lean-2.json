@@ -1,0 +1,224 @@
+{
+ "card": "lean-2",
+ "template": "lean",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "A calmer mind, less noise",
+   "rawText": "A calmer mind, less noise",
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 175.692,
+   "lineHeight": 175.692,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "91.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 23,
+    "x1": 768,
+    "y1": 503,
+    "count": 101519,
+    "probeW": 1145,
+    "probeH": 625,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 65.5,
+    "y": 1313.5,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 289.9,
+    "y": 1313.5,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 514.3,
+    "y": 1330.8,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 738.7,
+    "y": 1345.1,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 963.1,
+    "y": 1365.2,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 47745,
+    "overlap": {
+     "x": 73.9,
+     "y": 1313.5,
+     "w": 283.2,
+     "h": 168.6
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 49162,
+    "overlap": {
+     "x": 289.9,
+     "y": 1313.5,
+     "w": 291.6,
+     "h": 168.6
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 2,
+    "overlapPx2": 44117,
+    "overlap": {
+     "x": 514.3,
+     "y": 1330.8,
+     "w": 291.6,
+     "h": 151.3
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 3,
+    "overlapPx2": 39947,
+    "overlap": {
+     "x": 738.7,
+     "y": 1345.1,
+     "w": 291.6,
+     "h": 137
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 4,
+    "overlapPx2": 20578,
+    "overlap": {
+     "x": 963.1,
+     "y": 1365.2,
+     "w": 176,
+     "h": 116.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 527.0625
+   }
+  }
+ ]
+}

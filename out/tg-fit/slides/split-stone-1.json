@@ -1,0 +1,62 @@
+{
+ "card": "split-stone-1",
+ "template": "split-stone",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Play fast",
+   "rawText": "Play\nfast",
+   "box": {
+    "x": 117.46875,
+    "y": 172.078125,
+    "w": 319.4375,
+    "h": 119.15625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 59.5848,
+   "lineHeight": 59.5848,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "85.25%",
+   "color": "rgb(26, 25, 22)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 8,
+    "x1": 102,
+    "y1": 112,
+    "count": 4420,
+    "probeW": 399,
+    "probeH": 206,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 443.5,
+    "y": 696.9,
+    "w": 1081.1,
+    "h": 2343.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 540.539,
+    "oy": 1171.57
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

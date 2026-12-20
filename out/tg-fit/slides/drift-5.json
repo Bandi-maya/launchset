@@ -1,0 +1,337 @@
+{
+ "card": "drift-5",
+ "template": "drift",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "eight hours, tracked.",
+   "rawText": "eight hours, tracked.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 292.25
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 146.124,
+   "lineHeight": 146.124,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(27, 42, 56)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 239,
+    "y0": 19,
+    "x1": 891,
+    "y1": 269,
+    "count": 56022,
+    "probeW": 1202,
+    "probeH": 386,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Dusk",
+   "rawText": "Dusk",
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 79.2,
+   "lineHeight": 118.8,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(27, 42, 56)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 579,
+    "y0": 29,
+    "x1": 746,
+    "y1": 86,
+    "count": 4654,
+    "probeW": 1400,
+    "probeH": 199,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Sleep you can measure.",
+   "rawText": "Sleep you can measure.",
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(27, 42, 56)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 157,
+    "y0": 15,
+    "x1": 767,
+    "y1": 65,
+    "count": 10071,
+    "probeW": 1004,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 92.4,
+    "y": 860.4,
+    "w": 528,
+    "h": 1145.8
+   },
+   "rot": {
+    "angle": 4.999996052434918,
+    "ox": 264,
+    "oy": 572.875
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 699.6,
+    "y": 946.4,
+    "w": 528,
+    "h": 1145.8
+   },
+   "rot": {
+    "angle": -4.999996052434918,
+    "ox": 264,
+    "oy": 572.875
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 154897,
+    "overlap": {
+     "x": 108.4,
+     "y": 946.4,
+     "w": 555.6,
+     "h": 292.3
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 292.25
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 151254,
+    "overlap": {
+     "x": 650.7,
+     "y": 946.4,
+     "w": 553.4,
+     "h": 292.3
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 292.25
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 46.2
+     },
+     {
+      "edge": "right",
+      "byPx": 46.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 62964,
+    "overlap": {
+     "x": 55.5,
+     "y": 1724.4,
+     "w": 540.4,
+     "h": 118.8
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 62964,
+    "overlap": {
+     "x": 716.5,
+     "y": 1724.4,
+     "w": 540.4,
+     "h": 118.8
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "caption",
+   "index": 2,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 28841,
+    "overlap": {
+     "x": 198,
+     "y": 1830,
+     "w": 388.7,
+     "h": 74.8
+    }
+   },
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 74.828125
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "caption",
+   "index": 2,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 29404,
+    "overlap": {
+     "x": 725.8,
+     "y": 1830,
+     "w": 396.2,
+     "h": 74.8
+    }
+   },
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 74.828125
+   }
+  },
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 0,
+      "y": 1724.4,
+      "w": 1320,
+      "h": 118.8
+     },
+     {
+      "x": 198,
+      "y": 1830,
+      "w": 924,
+      "h": 74.8
+     }
+    ],
+    "overlapPx2": 12200,
+    "overlap": {
+     "x": 198,
+     "y": 1830,
+     "w": 924,
+     "h": 13.2
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  }
+ ]
+}

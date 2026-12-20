@@ -1,0 +1,65 @@
+{
+ "card": "corner-4",
+ "template": "corner",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Watch the interest add up",
+   "rawText": "Watch the interest add up",
+   "box": {
+    "x": 500.265625,
+    "y": 2409.109375,
+    "w": 756.359375,
+    "h": 213.9375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 106.973,
+   "lineHeight": 106.973,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "80.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 10,
+    "x1": 629,
+    "y1": 219,
+    "count": 46414,
+    "probeW": 836,
+    "probeH": 324,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 5.06
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -2,
+    "y": -143.4,
+    "w": 1139.2,
+    "h": 2466.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 569.578,
+    "oy": 1233.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

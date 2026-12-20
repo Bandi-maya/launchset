@@ -1,0 +1,108 @@
+{
+ "card": "cut-field-3",
+ "template": "cut-field",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pay it once",
+   "rawText": "Pay it once",
+   "box": {
+    "x": 96.359375,
+    "y": 172.078125,
+    "w": 531.953125,
+    "h": 645.046875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 215.015,
+   "lineHeight": 215.015,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "94.25%",
+   "color": "rgb(240, 232, 214)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": 32,
+    "x1": 536,
+    "y1": 612,
+    "count": 88900,
+    "probeW": 631,
+    "probeH": 742,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 436.3,
+    "y": 757.1,
+    "w": 1053.4,
+    "h": 2282.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 526.68,
+    "oy": 1141.46
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 4.05
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 532,
+    "boxH": 645,
+    "inkW": 529,
+    "inkH": 580,
+    "text": "Pay it once"
+   },
+   "box": {
+    "x": 96.359375,
+    "y": 172.078125,
+    "w": 531.953125,
+    "h": 645.046875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 11526,
+    "overlap": {
+     "x": 436.3,
+     "y": 757.1,
+     "w": 192,
+     "h": 60
+    }
+   },
+   "box": {
+    "x": 96.359375,
+    "y": 172.078125,
+    "w": 531.953125,
+    "h": 645.046875
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "card": "diagonal-plate-4",
+ "template": "diagonal-plate",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Cut once, clean edge",
+   "rawText": "Cut once,\nclean edge",
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 1172.15625,
+    "h": 1083.8125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 270.956,
+   "lineHeight": 270.956,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "103.25%",
+   "color": "rgb(24, 24, 28)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 12,
+    "x1": 874,
+    "y1": 1088,
+    "count": 353683,
+    "probeW": 1282,
+    "probeH": 1198,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 4.19
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 585.4,
+    "y": 1193.1,
+    "w": 852.7,
+    "h": 1847
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 426.359,
+    "oy": 923.492
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 41483,
+    "overlap": {
+     "x": 585.4,
+     "y": 1193.1,
+     "w": 660.7,
+     "h": 62.8
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 1172.15625,
+    "h": 1083.8125
+   }
+  }
+ ]
+}

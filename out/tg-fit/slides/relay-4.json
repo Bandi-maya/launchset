@@ -1,0 +1,79 @@
+{
+ "card": "relay-4",
+ "template": "relay",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Eight minute pace",
+   "rawText": "Eight minute pace",
+   "box": {
+    "x": 396,
+    "y": 229.4375,
+    "w": 528,
+    "h": 106.328125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 100.32,
+   "lineHeight": 106.339,
+   "family": "\"League Gothic\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 57,
+    "y0": 14,
+    "x1": 476,
+    "y1": 112,
+    "count": 23491,
+    "probeW": 608,
+    "probeH": 193,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 5.67
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 79.2,
+    "y": 688.3,
+    "w": 464.6,
+    "h": 1008.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 232.312,
+    "oy": 504.133
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 739.2,
+    "y": 688.3,
+    "w": 464.6,
+    "h": 1008.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 232.312,
+    "oy": 504.133
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

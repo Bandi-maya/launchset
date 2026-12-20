@@ -1,0 +1,62 @@
+{
+ "card": "halo-5",
+ "template": "halo",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Keep the streak alive",
+   "rawText": "Keep the streak alive",
+   "box": {
+    "x": 99,
+    "y": 573.59375,
+    "w": 1122,
+    "h": 263.34375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 125.4,
+   "lineHeight": 131.67,
+   "family": "Saira",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 126,
+    "y0": 16,
+    "x1": 1006,
+    "y1": 242,
+    "count": 56399,
+    "probeW": 1202,
+    "probeH": 376,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 1147.2,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

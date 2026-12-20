@@ -1,0 +1,65 @@
+{
+ "card": "tandem-4",
+ "template": "tandem",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Two hundred left, nine days to go",
+   "rawText": "Two hundred left,\nnine days to go",
+   "box": {
+    "x": 99,
+    "y": 286.796875,
+    "w": 1122,
+    "h": 698.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 178.2,
+   "lineHeight": 174.636,
+   "family": "Archivo",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(35, 35, 35)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 25,
+    "y0": 17,
+    "x1": 1098,
+    "y1": 705,
+    "count": 165404,
+    "probeW": 1202,
+    "probeH": 787,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 6.5
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 300,
+    "y": 1205,
+    "w": 720,
+    "h": 1563
+   },
+   "rot": {
+    "angle": 4.5000017442780464,
+    "ox": 360,
+    "oy": 781.492
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

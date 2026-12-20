@@ -1,0 +1,84 @@
+{
+ "card": "veil-4",
+ "template": "veil",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Departure times, gates, and a window seat",
+   "rawText": "Departure times,\ngates, and\na window seat",
+   "box": {
+    "x": 99,
+    "y": 286.796875,
+    "w": 1122,
+    "h": 1051.328125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 178.2,
+   "lineHeight": 210.276,
+   "family": "Archivo",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(242, 237, 226)",
+   "lines": 5,
+   "visible": true,
+   "ink": {
+    "x0": 12,
+    "y0": 41,
+    "x1": 1077,
+    "y1": 1007,
+    "count": 171862,
+    "probeW": 1202,
+    "probeH": 1131,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 299.9,
+    "y": 1204.5,
+    "w": 720.2,
+    "h": 1562.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 360.094,
+    "oy": 781.406
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 96237,
+    "overlap": {
+     "x": 299.9,
+     "y": 1204.5,
+     "w": 720.2,
+     "h": 133.6
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 286.796875,
+    "w": 1122,
+    "h": 1051.328125
+   }
+  }
+ ]
+}

@@ -246,11 +246,21 @@
     "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
     "cap": {
      "px600x800": 56,
-     "px1320x2868": 123.2,
+     "px1320x2868": 107.3,
      "fractionOfWidth": 0.0933,
      "fractionOfHeight": 0.043,
      "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
-     "capSource": "measured off the reference ink"
+     "capSource": "measured off the reference ink",
+     "recorded": 123.2,
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 123.2,
+      "emPx": 156,
+      "capEm": 0.688,
+      "capPx": 107.3,
+      "floorHit": false
+     }
     },
     "face": {
      "family": "League Gothic",
@@ -445,11 +455,21 @@
     "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
     "cap": {
      "px600x800": 128,
-     "px1320x2868": 281.6,
+     "px1320x2868": 168.8,
      "fractionOfWidth": 0.2133,
      "fractionOfHeight": 0.0982,
      "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
-     "capSource": "measured off the reference ink"
+     "capSource": "measured off the reference ink",
+     "recorded": 281.6,
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 281.6,
+      "emPx": 250,
+      "capEm": 0.675,
+      "capPx": 168.8,
+      "floorHit": false
+     }
     },
     "face": {
      "family": "Playfair",
@@ -575,11 +595,21 @@
     "typeNote": "type anchored to the top edge, box height allowed 1.25x for leading",
     "cap": {
      "px600x800": 40,
-     "px1320x2868": 88.0,
+     "px1320x2868": 176.4,
      "fractionOfWidth": 0.0667,
      "fractionOfHeight": 0.0307,
      "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
-     "capSource": "measured off the reference ink"
+     "capSource": "measured off the reference ink",
+     "recorded": 88.0,
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 88.0,
+      "emPx": 240,
+      "capEm": 0.735,
+      "capPx": 176.4,
+      "floorHit": false
+     }
     },
     "face": {
      "family": "Archivo",
@@ -948,11 +978,21 @@
     "typeNote": "no device; the type block takes the freed height as leading",
     "cap": {
      "px600x800": 128,
-     "px1320x2868": 281.6,
+     "px1320x2868": 222.1,
      "fractionOfWidth": 0.2133,
      "fractionOfHeight": 0.0982,
      "note": "the type keeps its pixel size relative to card width, so the cap grows 2.2x in pixels and shrinks to 0.61 of its former height fraction",
-     "capSource": "measured off the reference ink"
+     "capSource": "measured off the reference ink",
+     "recorded": 281.6,
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 281.6,
+      "emPx": 329,
+      "capEm": 0.675,
+      "capPx": 222.1,
+      "floorHit": false
+     }
     },
     "face": {
      "family": "Saira",
@@ -1023,9 +1063,19 @@
     },
     "typeNote": "no device; the type block takes the freed height as leading",
     "cap": {
-     "px1320x2868": null,
+     "px1320x2868": 49.8,
      "px600x800": null,
-     "source": "NOT MEASURABLE: no headline in the reference: the card carries a tracked caps line, not a display line"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": null,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": null,
+      "emPx": 72,
+      "capEm": 0.686,
+      "capPx": 49.8,
+      "floorHit": true,
+      "floorApplied": true
+     }
     },
     "face": {
      "family": "Instrument Sans",

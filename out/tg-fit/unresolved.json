@@ -1,0 +1,242 @@
+[
+ {
+  "card": "poster-1",
+  "reason": "no text elements"
+ },
+ {
+  "card": "paper-rings-1",
+  "reason": "no text elements"
+ },
+ {
+  "card": "paper-rings-2",
+  "reason": "no text elements"
+ },
+ {
+  "card": "paper-rings-3",
+  "reason": "no text elements"
+ },
+ {
+  "card": "paper-rings-4",
+  "reason": "no text elements"
+ },
+ {
+  "card": "paper-rings-5",
+  "reason": "no text elements"
+ },
+ {
+  "card": "tiled-spec-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "tiled-spec-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "tiled-spec-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "tiled-spec-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "over-the-photo-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "over-the-photo-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "over-the-photo-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "over-the-photo-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "over-the-photo-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "side-label-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "side-label-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "side-label-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "side-label-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "side-label-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "clear-outline-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "clear-outline-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "clear-outline-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "clear-outline-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "clear-outline-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "between-words-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "between-words-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "between-words-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "between-words-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "between-words-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "cast-depth-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "cast-depth-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "cast-depth-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "cast-depth-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "cast-depth-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "turned-spec-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "turned-spec-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "turned-spec-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "turned-spec-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "turned-spec-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "block-shape-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "block-shape-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "block-shape-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "block-shape-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "block-shape-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "sheet-on-wall-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "sheet-on-wall-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "sheet-on-wall-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "sheet-on-wall-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "sheet-on-wall-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "copy-block-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "copy-block-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "copy-block-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "copy-block-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "copy-block-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "crop-word-1",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "crop-word-2",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "crop-word-3",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "crop-word-4",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ },
+ {
+  "card": "crop-word-5",
+  "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+ }
+]

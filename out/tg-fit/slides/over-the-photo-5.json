@@ -1,0 +1,14 @@
+{
+ "card": "over-the-photo-5",
+ "template": "over-the-photo",
+ "slide": 5,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

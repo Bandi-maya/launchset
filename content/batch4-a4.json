@@ -70,7 +70,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 99.7,
+     "px1320x2868": 69.3,
      "px600x800": 45.3,
      "confidence": "ok",
      "fitCheck": {
@@ -78,7 +78,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 99.7,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 99.7,
+      "emPx": 101,
+      "capEm": 0.686,
+      "capPx": 69.3,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -443,7 +452,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 26.7,
+     "px1320x2868": 50.8,
      "px600x800": 12.1,
      "confidence": "ok",
      "fitCheck": {
@@ -451,7 +460,17 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 26.7,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 26.7,
+      "emPx": 72,
+      "capEm": 0.7,
+      "capPx": 50.8,
+      "floorHit": true,
+      "floorApplied": true
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -521,7 +540,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 79.0,
+     "px1320x2868": 73.3,
      "px600x800": 35.9,
      "confidence": "ok",
      "fitCheck": {
@@ -529,7 +548,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 79.0,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 79.0,
+      "emPx": 111,
+      "capEm": 0.66,
+      "capPx": 73.3,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -632,7 +660,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 151.9,
+     "px1320x2868": 85.3,
      "px600x800": 69.0,
      "confidence": "ok",
      "fitCheck": {
@@ -640,7 +668,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 151.9,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 151.9,
+      "emPx": 116,
+      "capEm": 0.735,
+      "capPx": 85.3,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -721,7 +758,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 66.9,
+     "px1320x2868": 59.0,
      "px600x800": 30.4,
      "confidence": "ok",
      "fitCheck": {
@@ -729,7 +766,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 66.9,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 66.9,
+      "emPx": 82,
+      "capEm": 0.72,
+      "capPx": 59.0,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -897,7 +943,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 75.4,
+     "px1320x2868": 61.1,
      "px600x800": 34.3,
      "confidence": "ok",
      "fitCheck": {
@@ -905,7 +951,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 75.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 75.4,
+      "emPx": 86,
+      "capEm": 0.71,
+      "capPx": 61.1,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -992,7 +1047,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 147.1,
+     "px1320x2868": 155.5,
      "px600x800": 66.9,
      "confidence": "ok",
      "fitCheck": {
@@ -1000,8 +1055,17 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block",
-     "note": "the reference sets this as one line running off the right edge, not two. 147.1 is the drawn glyph height and the block holds it at one line, so the low-confidence flag was the flag's fault, not the cap's"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "note": "the reference sets this as one line running off the right edge, not two. 147.1 is the drawn glyph height and the block holds it at one line, so the low-confidence flag was the flag's fault, not the cap's",
+     "recorded": 147.1,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 147.1,
+      "emPx": 216,
+      "capEm": 0.72,
+      "capPx": 155.5,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -1075,7 +1139,7 @@
      "why": "the type crosses a device by design and the measured contrast clears the threshold as it stands"
     },
     "cap": {
-     "px1320x2868": 157.4,
+     "px1320x2868": 76.3,
      "px600x800": 71.5,
      "confidence": "ok",
      "fitCheck": {
@@ -1083,7 +1147,16 @@
       "fits": false,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 157.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 157.4,
+      "emPx": 106,
+      "capEm": 0.72,
+      "capPx": 76.3,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -1399,7 +1472,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 102.3,
+     "px1320x2868": 52.3,
      "px600x800": 46.5,
      "confidence": "ok",
      "fitCheck": {
@@ -1407,7 +1480,17 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 102.3,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 102.3,
+      "emPx": 72,
+      "capEm": 0.72,
+      "capPx": 52.3,
+      "floorHit": true,
+      "floorApplied": true
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -1477,7 +1560,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 83.6,
+     "px1320x2868": 97.9,
      "px600x800": 38.0,
      "confidence": "ok",
      "fitCheck": {
@@ -1485,7 +1568,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 83.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 83.6,
+      "emPx": 136,
+      "capEm": 0.72,
+      "capPx": 97.9,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -1638,7 +1730,7 @@
      "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
     },
     "cap": {
-     "px1320x2868": 110.0,
+     "px1320x2868": 74.1,
      "px600x800": 50.0,
      "confidence": "ok",
      "fitCheck": {
@@ -1646,7 +1738,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 110.0,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 110.0,
+      "emPx": 108,
+      "capEm": 0.686,
+      "capPx": 74.1,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -1716,7 +1817,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 100.1,
+     "px1320x2868": 77.1,
      "px600x800": 45.5,
      "confidence": "ok",
      "fitCheck": {
@@ -1724,7 +1825,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 100.1,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 100.1,
+      "emPx": 112,
+      "capEm": 0.688,
+      "capPx": 77.1,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -2067,7 +2177,7 @@
      "why": "the type crosses a device by design and the measured contrast clears the threshold as it stands"
     },
     "cap": {
-     "px1320x2868": 94.6,
+     "px1320x2868": 141.1,
      "px600x800": 43.0,
      "confidence": "ok",
      "fitCheck": {
@@ -2075,8 +2185,17 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass on the corrected block at the bottom left. The cover reading put the type block at 0.045, which is a phone, and returned 363 for it",
-     "note": "the headline is Better Habits. at about 94.6, with a smaller line under it at about 70"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "note": "the headline is Better Habits. at about 94.6, with a smaller line under it at about 70",
+     "recorded": 94.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 94.6,
+      "emPx": 196,
+      "capEm": 0.72,
+      "capPx": 141.1,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -2250,7 +2369,7 @@
      "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
     },
     "cap": {
-     "px1320x2868": 165.0,
+     "px1320x2868": 53.3,
      "px600x800": 75.0,
      "confidence": "ok",
      "fitCheck": {
@@ -2258,7 +2377,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 165.0,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 165.0,
+      "emPx": 74,
+      "capEm": 0.72,
+      "capPx": 53.3,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -2635,7 +2763,7 @@
      "why": "the type crosses a device by design and the pixels could not be sampled, so a wash is declared rather than assumed"
     },
     "cap": {
-     "px1320x2868": 83.6,
+     "px1320x2868": 68.6,
      "px600x800": 38.0,
      "confidence": "ok",
      "fitCheck": {
@@ -2643,7 +2771,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 83.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 83.6,
+      "emPx": 104,
+      "capEm": 0.66,
+      "capPx": 68.6,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -2835,7 +2972,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 101.2,
+     "px1320x2868": 49.5,
      "px600x800": 46.0,
      "confidence": "ok",
      "fitCheck": {
@@ -2843,7 +2980,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 101.2,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 101.2,
+      "emPx": 75,
+      "capEm": 0.66,
+      "capPx": 49.5,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -3269,7 +3415,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 107.8,
+     "px1320x2868": 87.8,
      "px600x800": 49.0,
      "confidence": "ok",
      "fitCheck": {
@@ -3277,7 +3423,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 107.8,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 107.8,
+      "emPx": 130,
+      "capEm": 0.675,
+      "capPx": 87.8,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -3491,7 +3646,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 96.8,
+     "px1320x2868": 62.7,
      "px600x800": 44.0,
      "confidence": "ok",
      "fitCheck": {
@@ -3499,7 +3654,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 96.8,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 96.8,
+      "emPx": 95,
+      "capEm": 0.66,
+      "capPx": 62.7,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"
@@ -3858,7 +4022,7 @@
      "why": "the type block is clear of every device in the composition"
     },
     "cap": {
-     "px1320x2868": 136.4,
+     "px1320x2868": 82.5,
      "px600x800": 62.0,
      "confidence": "ok",
      "fitCheck": {
@@ -3866,7 +4030,16 @@
       "fits": true,
       "applied": false
      },
-     "source": "ink pass inside the declared type block"
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
+     "recorded": 136.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 136.4,
+      "emPx": 125,
+      "capEm": 0.66,
+      "capPx": 82.5,
+      "floorHit": false
+     }
     },
     "face": null,
     "faceNote": "the face table drives family, weight and width by template id"

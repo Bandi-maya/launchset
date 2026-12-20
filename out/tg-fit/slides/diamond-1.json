@@ -1,0 +1,149 @@
+{
+ "card": "diamond-1",
+ "template": "diamond",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your week. Your way.",
+   "rawText": "Your week.\nYour way.",
+   "box": {
+    "x": 686.390625,
+    "y": 143.390625,
+    "w": 607.1875,
+    "h": 236.625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 118.312,
+   "lineHeight": 118.312,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "85%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 13,
+    "x1": 539,
+    "y1": 242,
+    "count": 44366,
+    "probeW": 687,
+    "probeH": 350,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 5.38
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 848.2,
+    "y": -143.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 650.2,
+    "y": 631,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 1051.5,
+    "y": 1405.3,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 854.8,
+    "y": 2179.7,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "right",
+      "byPx": 19.8
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 686.390625,
+    "y": 143.390625,
+    "w": 607.1875,
+    "h": 236.625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 69000,
+    "overlap": {
+     "x": 848.2,
+     "y": 143.4,
+     "w": 291.6,
+     "h": 236.6
+    }
+   },
+   "box": {
+    "x": 686.390625,
+    "y": 143.390625,
+    "w": 607.1875,
+    "h": 236.625
+   }
+  }
+ ]
+}

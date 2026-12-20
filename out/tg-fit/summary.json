@@ -1,0 +1,1755 @@
+{
+ "generatedAt": "2026-12-20T13:48:25.216Z",
+ "cards": 500,
+ "elements": 509,
+ "unresolvedElements": 1,
+ "refusedCards": 0,
+ "noTextCards": 6,
+ "byAssertion": {
+  "text-over-device": 260,
+  "safe-margin": 56,
+  "duplication": 24,
+  "clipping": 72
+ },
+ "failingCards": [
+  {
+   "card": "atlas-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "atlas-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "bloom-2",
+   "assertions": [
+    "clipping",
+    "duplication"
+   ]
+  },
+  {
+   "card": "bloom-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "bloom-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "bloom-5",
+   "assertions": [
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "tandem-5",
+   "assertions": [
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "ledger-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ledger-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "halo-4",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "monolith-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "monolith-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "monolith-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "monolith-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "monolith-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "stack-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "frame-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "frame-2",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "frame-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "frame-4",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "frame-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "orbit-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "orbit-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "orbit-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "column-1",
+   "assertions": [
+    "clipping",
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "column-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "column-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "quarry-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quarry-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quarry-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "drift-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "poster-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "poster-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "poster-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "relay-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "relay-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "chorus-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "chorus-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "meridian-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "meridian-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "meridian-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "meridian-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "meridian-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "loom-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "loom-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "loom-3",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "loom-4",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "foundry-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "foundry-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "foundry-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "foundry-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "mosaic-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "mosaic-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "mosaic-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "signal-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "signal-2",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "signal-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "signal-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "terrace-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "terrace-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "patch-1",
+   "assertions": [
+    "clipping",
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "patch-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pulse-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "pulse-2",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "pulse-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pulse-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "veil-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "veil-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "atelier-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "atelier-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "atelier-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "atelier-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "cascade-2",
+   "assertions": [
+    "clipping",
+    "duplication"
+   ]
+  },
+  {
+   "card": "cascade-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cascade-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cascade-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "edge-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "depth-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "fan-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "carousel-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "bouquet-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "lean-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "lean-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "sweep-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "sweep-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "cut-field-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "stamp-shape-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "stamp-shape-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "stamp-shape-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "stamp-shape-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "stamp-shape-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "ink-bowl-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "arc-plate-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "split-duotone-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "dot-chorus-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "microtype-sheet-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "canvas-outline-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "canvas-outline-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "canvas-outline-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "cast-relief-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cast-relief-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cast-relief-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cast-relief-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cast-relief-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "behind-the-print-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "behind-the-print-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "behind-the-print-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "behind-the-print-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "behind-the-print-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "through-line-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "through-line-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "through-line-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "through-line-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "through-line-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "press-sheet-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "press-sheet-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "press-sheet-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "press-sheet-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-to-edge-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-to-edge-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-to-edge-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "dense-field-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dense-field-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dense-field-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dense-field-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-shape-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "diagonal-plate-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "diagonal-plate-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diagonal-plate-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diagonal-plate-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diagonal-plate-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "giant-cut-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "giant-cut-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "giant-cut-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "giant-cut-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "tiled-spec-1",
+   "assertions": [
+    "clipping"
+   ]
+  }
+ ],
+ "unresolvedCards": [
+  {
+   "card": "poster-1",
+   "reason": "no text elements"
+  },
+  {
+   "card": "paper-rings-1",
+   "reason": "no text elements"
+  },
+  {
+   "card": "paper-rings-2",
+   "reason": "no text elements"
+  },
+  {
+   "card": "paper-rings-3",
+   "reason": "no text elements"
+  },
+  {
+   "card": "paper-rings-4",
+   "reason": "no text elements"
+  },
+  {
+   "card": "paper-rings-5",
+   "reason": "no text elements"
+  },
+  {
+   "card": "tiled-spec-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "tiled-spec-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "tiled-spec-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "tiled-spec-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "over-the-photo-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "over-the-photo-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "over-the-photo-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "over-the-photo-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "over-the-photo-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "side-label-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "side-label-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "side-label-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "side-label-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "side-label-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "clear-outline-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "clear-outline-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "clear-outline-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "clear-outline-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "clear-outline-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "between-words-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "between-words-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "between-words-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "between-words-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "between-words-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "cast-depth-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "cast-depth-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "cast-depth-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "cast-depth-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "cast-depth-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "turned-spec-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "turned-spec-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "turned-spec-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "turned-spec-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "turned-spec-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "block-shape-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "block-shape-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "block-shape-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "block-shape-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "block-shape-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "sheet-on-wall-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "sheet-on-wall-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "sheet-on-wall-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "sheet-on-wall-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "sheet-on-wall-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "copy-block-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "copy-block-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "copy-block-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "copy-block-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "copy-block-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "crop-word-1",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "crop-word-2",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "crop-word-3",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "crop-word-4",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  },
+  {
+   "card": "crop-word-5",
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "slices": {
+  "from": 1,
+  "to": 100
+ },
+ "failingCardCount": 236
+}

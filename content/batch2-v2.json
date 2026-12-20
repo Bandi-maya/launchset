@@ -121,14 +121,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 116.6,
+     "px1320x2868": 100.3,
      "px600x800": 53.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 344.9,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 116.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 116.6,
+      "emPx": 152,
+      "capEm": 0.66,
+      "capPx": 100.3,
+      "floorHit": false
      }
     },
     "face": null,
@@ -185,14 +194,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 114.4,
+     "px1320x2868": 73.6,
      "px600x800": 52.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 598.9,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 114.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 114.4,
+      "emPx": 107,
+      "capEm": 0.688,
+      "capPx": 73.6,
+      "floorHit": false
      }
     },
     "face": null,
@@ -248,14 +266,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 110.0,
+     "px1320x2868": 147.5,
      "px600x800": 50.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 252.7,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 110.0,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 110.0,
+      "emPx": 215,
+      "capEm": 0.686,
+      "capPx": 147.5,
+      "floorHit": false
      }
     },
     "face": null,
@@ -374,14 +401,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 88.0,
+     "px1320x2868": 132.0,
      "px600x800": 40.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 161.8,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 88.0,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 88.0,
+      "emPx": 176,
+      "capEm": 0.75,
+      "capPx": 132.0,
+      "floorHit": false
      }
     },
     "face": null,
@@ -437,14 +473,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 214.8,
+     "px1320x2868": 183.9,
      "px600x800": 97.6,
-     "source": "measured off the reference ink inside the type block; clamped to the fit cap because the ink cap overflows the block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 214.8,
       "fits": false,
       "applied": true,
       "note": "the cap does not fit its block: the block holds only this size, so the cap is clamped to it and the geometry is re-derived"
+     },
+     "recorded": 214.8,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 214.8,
+      "emPx": 259,
+      "capEm": 0.71,
+      "capPx": 183.9,
+      "floorHit": false
      }
     },
     "face": null,
@@ -752,14 +797,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 89.1,
+     "px1320x2868": 133.7,
      "px600x800": 40.5,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 1059.8,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 89.1,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 89.1,
+      "emPx": 198,
+      "capEm": 0.675,
+      "capPx": 133.7,
+      "floorHit": false
      }
     },
     "face": null,
@@ -941,14 +995,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 138.6,
+     "px1320x2868": 119.5,
      "px600x800": 63.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 717.0,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 138.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 138.6,
+      "emPx": 177,
+      "capEm": 0.675,
+      "capPx": 119.5,
+      "floorHit": false
      }
     },
     "face": null,
@@ -1319,14 +1382,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 587.4,
+     "px1320x2868": 182.9,
      "px600x800": 267.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 2784.2,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 587.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 587.4,
+      "emPx": 271,
+      "capEm": 0.675,
+      "capPx": 182.9,
+      "floorHit": false
      }
     },
     "face": null,
@@ -1634,14 +1706,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 666.6,
+     "px1320x2868": 325.2,
      "px600x800": 303.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": null,
       "fits": null,
       "applied": false,
       "note": "the reference's widest line could not be measured, so the fit check has no answer for this row. The cap is unchanged"
+     },
+     "recorded": 666.6,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 666.6,
+      "emPx": 474,
+      "capEm": 0.686,
+      "capPx": 325.2,
+      "floorHit": false
      }
     },
     "face": null,
@@ -1697,14 +1778,23 @@
      "why": "the type block is clear of the device: the geometry is derived so it ends 0.03 above the device top. Type meant to be clear of a device does not get a scrim"
     },
     "cap": {
-     "px1320x2868": 158.4,
+     "px1320x2868": 141.2,
      "px600x800": 72.0,
-     "source": "measured off the reference ink inside the type block",
+     "source": "derived from the authored copy: the largest em size at which the longest line fits the block width (bounded by the safe margin and by any device the block does not already reach) and the block fits its height at its line count; the cap is that size times the face's cap height",
      "fitCheck": {
       "fitCap": 219.5,
       "fits": true,
       "applied": false,
       "note": "the cap fits its block: the block holds a line at this size, so the record is unchanged"
+     },
+     "recorded": 158.4,
+     "fit": {
+      "rule": "fit-type-1",
+      "was": 158.4,
+      "emPx": 214,
+      "capEm": 0.66,
+      "capPx": 141.2,
+      "floorHit": false
      }
     },
     "face": null,

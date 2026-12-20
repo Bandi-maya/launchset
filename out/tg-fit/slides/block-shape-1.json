@@ -1,0 +1,14 @@
+{
+ "card": "block-shape-1",
+ "template": "block-shape",
+ "slide": 1,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

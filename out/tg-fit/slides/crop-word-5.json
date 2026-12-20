@@ -1,0 +1,14 @@
+{
+ "card": "crop-word-5",
+ "template": "crop-word",
+ "slide": 5,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

@@ -1,0 +1,14 @@
+{
+ "card": "turned-spec-2",
+ "template": "turned-spec",
+ "slide": 2,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

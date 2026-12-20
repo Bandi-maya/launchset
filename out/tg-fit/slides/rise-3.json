@@ -1,0 +1,62 @@
+{
+ "card": "rise-3",
+ "template": "rise",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Every account, one clear picture",
+   "rawText": "Every account,\none clear picture",
+   "box": {
+    "x": 117.46875,
+    "y": 172.078125,
+    "w": 1016.390625,
+    "h": 455.90625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 151.972,
+   "lineHeight": 151.972,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "94%",
+   "color": "rgb(242, 235, 221)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 25,
+    "x1": 934,
+    "y1": 451,
+    "count": 106579,
+    "probeW": 1096,
+    "probeH": 550,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 142.5,
+    "y": 739.9,
+    "w": 1061.3,
+    "h": 2300.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 530.633,
+    "oy": 1150.06
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

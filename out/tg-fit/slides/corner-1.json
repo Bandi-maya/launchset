@@ -1,0 +1,65 @@
+{
+ "card": "corner-1",
+ "template": "corner",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Money, less worry",
+   "rawText": "Money, less worry",
+   "box": {
+    "x": 500.265625,
+    "y": 2409.109375,
+    "w": 756.359375,
+    "h": 213.9375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 106.973,
+   "lineHeight": 106.973,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "80.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 10,
+    "x1": 499,
+    "y1": 220,
+    "count": 33191,
+    "probeW": 836,
+    "probeH": 324,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 6.06
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -2,
+    "y": -143.4,
+    "w": 1139.2,
+    "h": 2466.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 569.578,
+    "oy": 1233.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,84 @@
+{
+ "card": "blowup-4",
+ "template": "blowup",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Climb one place tonight",
+   "rawText": "Climb one place tonight",
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 690
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 229.997,
+   "lineHeight": 229.997,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "96.5%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 26,
+    "x1": 971,
+    "y1": 687,
+    "count": 193154,
+    "probeW": 1254,
+    "probeH": 805,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -99,
+    "y": 0,
+    "w": 1320,
+    "h": 2868
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 660,
+    "oy": 1434
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 787851,
+    "overlap": {
+     "x": 79.2,
+     "y": 172.1,
+     "w": 1141.8,
+     "h": 690
+    }
+   },
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 690
+   }
+  }
+ ]
+}

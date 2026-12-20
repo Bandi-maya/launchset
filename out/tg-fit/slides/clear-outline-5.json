@@ -1,0 +1,14 @@
+{
+ "card": "clear-outline-5",
+ "template": "clear-outline",
+ "slide": 5,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

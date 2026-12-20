@@ -1,0 +1,65 @@
+{
+ "card": "press-sheet-1",
+ "template": "press-sheet",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Quiet money",
+   "rawText": "Quiet\nmoney",
+   "box": {
+    "x": 96.359375,
+    "y": 312.609375,
+    "w": 702.234375,
+    "h": 440
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 220.004,
+   "lineHeight": 220.004,
+   "family": "\"Roboto Serif\"",
+   "weight": "700",
+   "stretch": "85.25%",
+   "color": "rgb(30, 30, 32)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 18,
+    "x1": 691,
+    "y1": 456,
+    "count": 88553,
+    "probeW": 792,
+    "probeH": 549,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 16
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 183.5,
+    "y": 952.2,
+    "w": 963.6,
+    "h": 2087.9
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 481.797,
+    "oy": 1043.95
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

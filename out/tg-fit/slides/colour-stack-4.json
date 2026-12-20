@@ -1,0 +1,62 @@
+{
+ "card": "colour-stack-4",
+ "template": "colour-stack",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Rent, travel, cushion",
+   "rawText": "Rent, travel,\ncushion",
+   "box": {
+    "x": 201.953125,
+    "y": 172.078125,
+    "w": 905.515625,
+    "h": 531.09375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 177.038,
+   "lineHeight": 177.038,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "92.5%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 9,
+    "x1": 749,
+    "y1": 493,
+    "count": 140196,
+    "probeW": 986,
+    "probeH": 614,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -17.8,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,14 @@
+{
+ "card": "cast-depth-2",
+ "template": "cast-depth",
+ "slide": 2,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

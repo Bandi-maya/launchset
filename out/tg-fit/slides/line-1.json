@@ -1,0 +1,126 @@
+{
+ "card": "line-1",
+ "template": "line",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "A brighter you runs further",
+   "rawText": "A brighter you runs further",
+   "box": {
+    "x": 266.625,
+    "y": 114.71875,
+    "w": 883.078125,
+    "h": 207.875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 103.937,
+   "lineHeight": 103.937,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "81.75%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 13,
+    "x1": 718,
+    "y1": 191,
+    "count": 40219,
+    "probeW": 963,
+    "probeH": 298,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 40.4,
+    "y": -143.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 349.3,
+    "y": 631,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 668.7,
+    "y": 1405.3,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 977.6,
+    "y": 2179.7,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 13590,
+    "overlap": {
+     "x": 266.6,
+     "y": 114.7,
+     "w": 65.4,
+     "h": 207.9
+    }
+   },
+   "box": {
+    "x": 266.625,
+    "y": 114.71875,
+    "w": 883.078125,
+    "h": 207.875
+   }
+  }
+ ]
+}

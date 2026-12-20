@@ -1,0 +1,108 @@
+{
+ "card": "dot-chorus-5",
+ "template": "dot-chorus",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Every beat counts",
+   "rawText": "Every beat\ncounts",
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 842.15625,
+    "h": 788.90625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 262.97,
+   "lineHeight": 262.97,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "92.5%",
+   "color": "rgb(26, 24, 30)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 8,
+    "y0": 38,
+    "x1": 904,
+    "y1": 749,
+    "count": 220357,
+    "probeW": 1017,
+    "probeH": 906,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 439.5,
+    "y": 636.7,
+    "w": 1110.1,
+    "h": 2403.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 555.055,
+    "oy": 1201.69
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 61.84
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 842.2,
+    "boxH": 788.9,
+    "inkW": 896,
+    "inkH": 711,
+    "text": "Every beat counts"
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 842.15625,
+    "h": 788.90625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 154542,
+    "overlap": {
+     "x": 439.5,
+     "y": 636.7,
+     "w": 476.6,
+     "h": 324.3
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 842.15625,
+    "h": 788.90625
+   }
+  }
+ ]
+}

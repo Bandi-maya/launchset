@@ -1,0 +1,140 @@
+{
+ "card": "loom-4",
+ "template": "loom",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Grateful for small things",
+   "rawText": "Grateful for\nsmall things",
+   "box": {
+    "x": 99,
+    "y": 860.390625,
+    "w": 448.796875,
+    "h": 474
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 112.86,
+   "lineHeight": 118.503,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(74, 46, 30)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 17,
+    "x1": 403,
+    "y1": 483,
+    "count": 37225,
+    "probeW": 529,
+    "probeH": 570,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 9
+   }
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Recipes worth keeping.",
+   "rawText": "Recipes worth keeping.",
+   "box": {
+    "x": 99,
+    "y": 1161.359375,
+    "w": 422.390625,
+    "h": 149.65625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(74, 46, 30)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 15,
+    "x1": 366,
+    "y1": 145,
+    "count": 9150,
+    "probeW": 502,
+    "probeH": 230,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 660,
+    "y": 574,
+    "w": 592,
+    "h": 1286
+   },
+   "rot": {
+    "angle": -6.400003343786948,
+    "ox": 296,
+    "oy": 642.992
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#0 / caption#1",
+   "index": 0,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 860.4,
+      "w": 448.8,
+      "h": 474
+     },
+     {
+      "x": 99,
+      "y": 1161.4,
+      "w": 422.4,
+      "h": 149.7
+     }
+    ],
+    "overlapPx2": 63213,
+    "overlap": {
+     "x": 99,
+     "y": 1161.4,
+     "w": 422.4,
+     "h": 149.7
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 860.390625,
+    "w": 448.796875,
+    "h": 474
+   }
+  }
+ ]
+}

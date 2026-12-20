@@ -1,0 +1,14 @@
+{
+ "card": "side-label-4",
+ "template": "side-label",
+ "slide": 4,
+ "rendered": true,
+ "elements": [],
+ "devices": [],
+ "unresolved": [
+  {
+   "reason": "measurement failed: Error: page.$: Target page, context or browser has been closed"
+  }
+ ],
+ "fails": []
+}

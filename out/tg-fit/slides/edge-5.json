@@ -1,0 +1,84 @@
+{
+ "card": "edge-5",
+ "template": "edge",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Know where it went, and why",
+   "rawText": "Know where it went, and why",
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 260
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 129.994,
+   "lineHeight": 129.994,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "91.5%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 15,
+    "x1": 1071,
+    "y1": 258,
+    "count": 71294,
+    "probeW": 1242,
+    "probeH": 353,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -290.4,
+    "y": 0,
+    "w": 1320,
+    "h": 2868
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 660,
+    "oy": 1434
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 247107,
+    "overlap": {
+     "x": 79.2,
+     "y": 172.1,
+     "w": 950.4,
+     "h": 260
+    }
+   },
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 260
+   }
+  }
+ ]
+}
