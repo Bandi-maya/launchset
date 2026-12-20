@@ -19,11 +19,15 @@
   "name": "launchset",
   "scripts": {
     "build": "tsc --noEmit && vite build",
-    "dev": "vite",
+    "dev": "node scripts/dev-index.mjs && vite",
     "preview": "vite preview --port 4173",
     "check:composition": "node check.mjs",
     "check:capture": "node diff.mjs",
     "check:similar": "node similar.mjs",
-    "check:fit": "node fit.mjs"
+    "check:fit": "node fit.mjs",
+    "deploy:build": "node scripts/build-deploy.mjs",
+    "check:phone": "node phone.mjs",
+    "gen:descriptors": "node scripts/gen-descriptors.mjs",
+    "verify:descriptors": "node scripts/verify-descriptors.mjs"
   }
 }

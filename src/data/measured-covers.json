@@ -1,0 +1,6137 @@
+{
+ "table": {
+  "n": 31,
+  "name": "Table",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.04,
+    0.045,
+    0.6,
+    0.175
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Ideas,",
+   "organized."
+  ],
+  "treatment": "plain heavy grotesque, black, very tight leading, two lines, flush to left margin",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.15,
+    "y": 0.235,
+    "w": 0.68,
+    "h": 0.7,
+    "rotate": 4,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "tablet",
+    "note": "iPad portrait, tilted clockwise about 4 deg; no edge crop"
+   }
+  ],
+  "ground": {
+   "surface": "pale bleached wood, fine vertical grain, soft diagonal shadow at lower left",
+   "kind": "photograph",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "sage circle badge, words knocked out of the shape",
+    "x": 0.055,
+    "y": 0.315,
+    "w": 0.19,
+    "h": 0.135,
+    "words": [
+     "A CALMER WAY TO TAKE NOTES"
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "pool": {
+  "n": 33,
+  "name": "Pool",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.045,
+    0.06,
+    0.62,
+    0.17
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Music for",
+   "a deeper you."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines, break after the first line",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.085,
+    "y": 0.365,
+    "w": 0.29,
+    "h": 0.48,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   },
+   {
+    "x": 0.36,
+    "y": 0.245,
+    "w": 0.595,
+    "h": 0.575,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "no crop, right edge stops at 0.955",
+    "kind": "tablet"
+   }
+  ],
+  "ground": {
+   "surface": "near-black studio black",
+   "kind": "paint-a-fill",
+   "photoAsset": "none",
+   "note": "devices cast a mirror reflection into the lower third; the reflection is a render effect, not an image asset"
+  },
+  "extras": [
+   {
+    "what": "cyan rule under the headline",
+    "x": 0.045,
+    "y": 0.225,
+    "w": 0.055,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "hang": {
+  "n": 34,
+  "name": "Hang",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.09,
+    0.045,
+    0.63,
+    0.155
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Small steps.",
+   "A brighter you."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, break after the first line",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.095,
+    "y": 0.285,
+    "w": 0.73,
+    "h": 0.64,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "no crop",
+    "kind": "tablet"
+   }
+  ],
+  "ground": {
+   "surface": "flat off-white",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "hairline rectangle frame drawn behind the device",
+    "x": 0.055,
+    "y": 0.255,
+    "w": 0.845,
+    "h": 0.72
+   },
+   {
+    "what": "olive rule under the headline",
+    "x": 0.235,
+    "y": 0.232,
+    "w": 0.065,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "slant": {
+  "n": 39,
+  "name": "Slant",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.55,
+    0.06,
+    0.44,
+    0.28
+   ]
+  ],
+  "lines": 3,
+  "lineBreaks": [
+   "Better",
+   "Finds",
+   "Everyday"
+  ],
+  "treatment": "plain heavy grotesque, white, three lines, very tight leading, sits in the top right over the upper phone's empty side",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.015,
+    "y": 0.02,
+    "w": 0.585,
+    "h": 0.6,
+    "rotate": 30,
+    "bleed": true,
+    "bleedEdges": "upper phone, rotated clockwise, tight to the top-left corner but not cut",
+    "kind": "phone"
+   },
+   {
+    "x": 0.42,
+    "y": 0.4,
+    "w": 0.53,
+    "h": 0.59,
+    "rotate": 22,
+    "bleed": true,
+    "bleedEdges": "lower phone, rotated clockwise, bottom corner stops at 0.99, not cut",
+    "kind": "phone"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep plum",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "pink hand-drawn sparkle",
+    "x": 0.875,
+    "y": 0.375,
+    "w": 0.085,
+    "h": 0.08
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "depth": {
+  "n": 40,
+  "name": "Depth",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.03,
+    0.785,
+    0.37,
+    0.18
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Better",
+   "Photos."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines, bottom left",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.07,
+    "y": 0.13,
+    "w": 0.37,
+    "h": 0.5,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "left"
+    ],
+    "kind": "phone",
+    "note": "back phone, dimmed, cut by the left edge"
+   },
+   {
+    "x": 0.17,
+    "y": 0.015,
+    "w": 0.43,
+    "h": 0.835,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "front phone, nearly touches the top edge, not cut"
+   }
+  ],
+  "ground": {
+   "surface": "flat cobalt blue",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "yellow rule above the headline",
+    "x": 0.035,
+    "y": 0.752,
+    "w": 0.065,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "turn": {
+  "n": 41,
+  "name": "Turn",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.42,
+    0.065,
+    0.56,
+    0.17
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Edit videos.",
+   "Your way."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, break after the first line",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.055,
+    "y": 0.275,
+    "w": 0.32,
+    "h": 0.57,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   },
+   {
+    "x": 0.395,
+    "y": 0.525,
+    "w": 0.635,
+    "h": 0.305,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "right"
+    ],
+    "kind": "tablet",
+    "note": "tablet in landscape, cut by the right edge, true right edge 1.03"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale mint",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "coral hand-drawn ticks",
+    "x": 0.875,
+    "y": 0.42,
+    "w": 0.1,
+    "h": 0.08
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": false,
+  "bleed": true
+ },
+ "steps": {
+  "n": 44,
+  "name": "Steps",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.235,
+    0.045,
+    0.52,
+    0.19
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Squad Up.",
+   "Play Now."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, top right of the step",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.005,
+    "y": 0.1,
+    "w": 0.265,
+    "h": 0.73,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "left"
+    ],
+    "kind": "phone",
+    "note": "back phone, true left edge -0.01"
+   },
+   {
+    "x": 0.1,
+    "y": 0.13,
+    "w": 0.26,
+    "h": 0.74,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   },
+   {
+    "x": 0.22,
+    "y": 0.2,
+    "w": 0.26,
+    "h": 0.72,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale sand",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "green rule under the headline",
+    "x": 0.415,
+    "y": 0.222,
+    "w": 0.075,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "exit": {
+  "n": 46,
+  "name": "Exit",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.52,
+    0.3,
+    0.36,
+    0.19
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Music",
+   "for today."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, sits mid-card between the cut phones",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.79,
+    "y": -0.06,
+    "w": 0.3,
+    "h": 0.42,
+    "rotate": 14,
+    "bleed": true,
+    "bleedEdges": [
+     "top",
+     "right"
+    ],
+    "kind": "phone",
+    "note": "upper phone, cut on two edges"
+   },
+   {
+    "x": 0.83,
+    "y": 0.24,
+    "w": 0.3,
+    "h": 0.5,
+    "rotate": 12,
+    "bleed": true,
+    "bleedEdges": [
+     "right"
+    ],
+    "kind": "phone",
+    "note": "middle phone, cut right"
+   },
+   {
+    "x": 0.74,
+    "y": 0.66,
+    "w": 0.32,
+    "h": 0.44,
+    "rotate": 10,
+    "bleed": true,
+    "bleedEdges": [
+     "right",
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "lower phone, cut on two edges"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm off-white",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "purple waveform glyph under the headline",
+    "x": 0.53,
+    "y": 0.515,
+    "w": 0.045,
+    "h": 0.06
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "pyramid": {
+  "n": 47,
+  "name": "Pyramid",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.035,
+    0.045,
+    0.62,
+    0.155
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Your money.",
+   "A calmer you."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, top left",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.335,
+    "y": 0.165,
+    "w": 0.31,
+    "h": 0.4,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "apex phone, fully inside",
+    "kind": "phone"
+   },
+   {
+    "x": 0.165,
+    "y": 0.6,
+    "w": 0.32,
+    "h": 0.42,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "base left, cut by the bottom edge"
+   },
+   {
+    "x": 0.5,
+    "y": 0.6,
+    "w": 0.33,
+    "h": 0.42,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "base right, cut by the bottom edge"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm off-white",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "teal rule under the headline",
+    "x": 0.035,
+    "y": 0.182,
+    "w": 0.12,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "diamond": {
+  "n": 49,
+  "name": "Diamond",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.52,
+    0.05,
+    0.46,
+    0.15
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Your week.",
+   "Your way."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines, top right",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.675,
+    "y": 0.16,
+    "w": 0.155,
+    "h": 0.39,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "top",
+    "kind": "phone"
+   },
+   {
+    "x": 0.525,
+    "y": 0.35,
+    "w": 0.155,
+    "h": 0.4,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "left",
+    "kind": "phone"
+   },
+   {
+    "x": 0.83,
+    "y": 0.34,
+    "w": 0.155,
+    "h": 0.4,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "right, right edge 0.985, not cut",
+    "kind": "phone"
+   },
+   {
+    "x": 0.68,
+    "y": 0.55,
+    "w": 0.155,
+    "h": 0.415,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "bottom",
+    "kind": "phone"
+   }
+  ],
+  "ground": {
+   "surface": "flat near-black",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "amber rule under the headline",
+    "x": 0.525,
+    "y": 0.178,
+    "w": 0.075,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "spill": {
+  "n": 54,
+  "name": "Spill",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.235,
+    0.045,
+    0.53,
+    0.19
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Squad Up.",
+   "Play Now."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, top right",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.02,
+    "y": 0.12,
+    "w": 0.16,
+    "h": 0.71,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "left"
+    ],
+    "kind": "phone",
+    "note": "back phone, cut by the left edge"
+   },
+   {
+    "x": 0.06,
+    "y": 0.13,
+    "w": 0.14,
+    "h": 0.73,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   },
+   {
+    "x": 0.14,
+    "y": 0.15,
+    "w": 0.15,
+    "h": 0.73,
+    "rotate": 0,
+    "bleed": false,
+    "bleedEdges": [],
+    "kind": "phone"
+   },
+   {
+    "x": 0.225,
+    "y": 0.195,
+    "w": 0.225,
+    "h": 0.735,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "front phone, the largest of the four",
+    "kind": "phone"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale sand",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "green rule under the headline",
+    "x": 0.415,
+    "y": 0.222,
+    "w": 0.075,
+    "h": 0.006
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "bouquet": {
+  "n": 56,
+  "name": "Bouquet",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.605,
+    0.05,
+    0.38,
+    0.19
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Great Food.",
+   "Near You."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, top right",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.665,
+    "y": 0.2,
+    "w": 0.165,
+    "h": 0.63,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "centre, upright, largest",
+    "kind": "phone"
+   },
+   {
+    "x": 0.57,
+    "y": 0.28,
+    "w": 0.155,
+    "h": 0.62,
+    "rotate": -12,
+    "bleed": true,
+    "bleedEdges": "inner left",
+    "kind": "phone"
+   },
+   {
+    "x": 0.8,
+    "y": 0.28,
+    "w": 0.155,
+    "h": 0.62,
+    "rotate": 12,
+    "bleed": true,
+    "bleedEdges": "inner right",
+    "kind": "phone"
+   },
+   {
+    "x": 0.5,
+    "y": 0.33,
+    "w": 0.15,
+    "h": 0.62,
+    "rotate": -22,
+    "bleed": true,
+    "bleedEdges": "outer left",
+    "kind": "phone"
+   },
+   {
+    "x": 0.87,
+    "y": 0.33,
+    "w": 0.15,
+    "h": 0.62,
+    "rotate": 22,
+    "bleed": true,
+    "bleedEdges": [
+     "right"
+    ],
+    "kind": "phone",
+    "note": "outer right, true right edge 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm white",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "orange rule under the headline",
+    "x": 0.66,
+    "y": 0.245,
+    "w": 0.075,
+    "h": 0.006
+   },
+   {
+    "what": "all five phones pivot to one point at the bottom centre of the card",
+    "x": 0.72,
+    "y": 0.97,
+    "w": 0.02,
+    "h": 0.02
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "vacancy": {
+  "n": 63,
+  "name": "Vacancy",
+  "measured": true,
+  "source": "covers-batch1-structural-7b0a6665.jsonl",
+  "type": [
+   [
+    0.09,
+    0.03,
+    0.5,
+    0.14
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Bigger",
+   "Brains Daily"
+  ],
+  "treatment": "plain heavy grotesque, white, two lines, flush left, sits over the first row's gutter",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.09,
+    "y": 0.14,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r1c1",
+    "kind": "phone"
+   },
+   {
+    "x": 0.395,
+    "y": 0.14,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r1c2",
+    "kind": "phone"
+   },
+   {
+    "x": 0.71,
+    "y": 0.14,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r1c3",
+    "kind": "phone"
+   },
+   {
+    "x": 0.09,
+    "y": 0.455,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r2c1",
+    "kind": "phone"
+   },
+   {
+    "x": 0.395,
+    "y": 0.455,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r2c2",
+    "kind": "phone"
+   },
+   {
+    "x": 0.71,
+    "y": 0.455,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": "r2c3",
+    "kind": "phone"
+   },
+   {
+    "x": 0.09,
+    "y": 0.77,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "r3c1, cut by the bottom edge"
+   },
+   {
+    "x": 0.395,
+    "y": 0.77,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "r3c2, cut by the bottom edge"
+   },
+   {
+    "x": 0.71,
+    "y": 0.77,
+    "w": 0.215,
+    "h": 0.27,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [
+     "bottom"
+    ],
+    "kind": "phone",
+    "note": "r3c3, cut by the bottom edge"
+   }
+  ],
+  "ground": {
+   "surface": "flat very dark charcoal",
+   "kind": "paint-a-fill",
+   "photoAsset": "none"
+  },
+  "extras": [
+   {
+    "what": "lime rule under the headline",
+    "x": 0.09,
+    "y": 0.172,
+    "w": 0.055,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 3,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 4,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   },
+   {
+    "slide": 5,
+    "reason": "no reference image exists for this slide: the kit rendered one 600x800 cover per template and nothing for slides 2 to 5, so there are no pixels to read"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "plinth": {
+  "n": 27,
+  "name": "Plinth",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.073,
+    0.054,
+    0.7,
+    0.158
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Your money.",
+   "A calmer you."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, flush left",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.28,
+    "y": 0.25,
+    "w": 0.52,
+    "h": 0.71,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "phone tilted about 7 deg with a cast shadow running right and down; the tilt is what carries the design"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm cream",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "rust rule under the headline",
+    "x": 0.089,
+    "y": 0.248,
+    "w": 0.12,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "edge": {
+  "n": 28,
+  "name": "Edge",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.645,
+    0.06,
+    0.28,
+    0.242
+   ]
+  ],
+  "lines": 4,
+  "lineBreaks": [
+   "Real",
+   "People.",
+   "Brighter",
+   "Days."
+  ],
+  "treatment": "plain heavy grotesque, black, four lines in a narrow right column",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.02,
+    "y": 0.05,
+    "w": 0.6,
+    "h": 1.25,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "one phone blown up past the card; visible width 0.573, true bottom about 1.30 extrapolated from the device aspect ratio"
+   }
+  ],
+  "ground": {
+   "surface": "flat mid grey",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "lime rule under the type column",
+    "x": 0.64,
+    "y": 0.333,
+    "w": 0.118,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": true
+ },
+ "rise": {
+  "n": 29,
+  "name": "Rise",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.089,
+    0.066,
+    0.77,
+    0.146
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Small steps.",
+   "Real progress."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.16,
+    "y": 0.27,
+    "w": 0.7,
+    "h": 0.75,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep forest green",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "amber rule under the headline",
+    "x": 0.097,
+    "y": 0.239,
+    "w": 0.113,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "corner": {
+  "n": 30,
+  "name": "Corner",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.379,
+    0.786,
+    0.573,
+    0.145
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Edit photos.",
+   "Your way."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, flush right",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.02,
+    "y": -0.05,
+    "w": 0.9,
+    "h": 0.84,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "tablet",
+    "note": "tablet laid at about -18 deg across the top of the card, cut by the top and left edges; photo editor screen"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale sand",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "terracotta rule above the type",
+    "x": 0.806,
+    "y": 0.747,
+    "w": 0.121,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "frost": {
+  "n": 32,
+  "name": "Frost",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.145,
+    0.073,
+    0.71,
+    0.157
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Your money",
+   "in focus"
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, second line indented and shorter",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.089,
+    "y": 0.351,
+    "w": 0.766,
+    "h": 0.649,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "the device is deliberately out of focus; a blue dot sits over the screen at 0.71,0.45"
+   }
+  ],
+  "ground": {
+   "surface": "flat very pale blue-white",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "blue dot over the blurred screen",
+    "x": 0.672,
+    "y": 0.412,
+    "w": 0.077,
+    "h": 0.077
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "many": {
+  "n": 35,
+  "name": "Many",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.121,
+    -0.012,
+    0.51,
+    0.169
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Convert",
+   "Everything."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, cut by the top edge",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.134,
+    "y": 0.169,
+    "w": 0.189,
+    "h": 0.26,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c1"
+   },
+   {
+    "x": 0.411,
+    "y": 0.169,
+    "w": 0.189,
+    "h": 0.26,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c2"
+   },
+   {
+    "x": 0.69,
+    "y": 0.169,
+    "w": 0.189,
+    "h": 0.26,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c3"
+   },
+   {
+    "x": 0.134,
+    "y": 0.447,
+    "w": 0.189,
+    "h": 0.254,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c1"
+   },
+   {
+    "x": 0.411,
+    "y": 0.447,
+    "w": 0.189,
+    "h": 0.254,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c2"
+   },
+   {
+    "x": 0.69,
+    "y": 0.447,
+    "w": 0.189,
+    "h": 0.254,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c3"
+   },
+   {
+    "x": 0.134,
+    "y": 0.726,
+    "w": 0.189,
+    "h": 0.253,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r3c1"
+   },
+   {
+    "x": 0.411,
+    "y": 0.726,
+    "w": 0.189,
+    "h": 0.253,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r3c2"
+   },
+   {
+    "x": 0.69,
+    "y": 0.726,
+    "w": 0.189,
+    "h": 0.253,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r3c3"
+   }
+  ],
+  "ground": {
+   "surface": "flat mid grey",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "orange dot after the headline",
+    "x": 0.634,
+    "y": 0.143,
+    "w": 0.016,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": true
+ },
+ "blowup": {
+  "n": 36,
+  "name": "Blowup",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.065,
+    0.738,
+    0.74,
+    0.199
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "HIGHER",
+   "TOGETHER"
+  ],
+  "treatment": "plain heavy grotesque, white, uppercase, two lines, bottom left",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": -0.15,
+    "y": -0.2,
+    "w": 1.15,
+    "h": 1.15,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "one phone blown up past every edge and tilted about -28 deg; only the middle of the screen is inside the card"
+   }
+  ],
+  "ground": {
+   "surface": "flat near-black",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "red crown glyph above the type",
+    "x": 0.081,
+    "y": 0.695,
+    "w": 0.08,
+    "h": 0.037
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ },
+ "spine": {
+  "n": 37,
+  "name": "Spine",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.242,
+    0.066,
+    0.564,
+    0.133
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Different days.",
+   "Same connection."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.206,
+    "y": 0.276,
+    "w": 0.294,
+    "h": 0.667,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "left of the pair"
+   },
+   {
+    "x": 0.5,
+    "y": 0.276,
+    "w": 0.298,
+    "h": 0.667,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "right of the pair; the two touch along the seam at x 0.50"
+   }
+  ],
+  "ground": {
+   "surface": "flat off-white",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "blue spark marks between type and pair",
+    "x": 0.444,
+    "y": 0.212,
+    "w": 0.112,
+    "h": 0.048
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "twin": {
+  "n": 38,
+  "name": "Twin",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.097,
+    0.024,
+    0.46,
+    0.103
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Less to think.",
+   "More to do."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.355,
+    "y": 0.148,
+    "w": 0.298,
+    "h": 0.445,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "upper"
+   },
+   {
+    "x": 0.358,
+    "y": 0.611,
+    "w": 0.295,
+    "h": 0.445,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "lower, cut by the bottom edge; true bottom about 1.056"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm stone grey",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "teal rule under the headline",
+    "x": 0.113,
+    "y": 0.157,
+    "w": 0.072,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "fan": {
+  "n": 42,
+  "name": "Fan",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.25,
+    0.066,
+    0.565,
+    0.133
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Good Food",
+   "Brighter Days"
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, centred",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.029,
+    "y": 0.327,
+    "w": 0.29,
+    "h": 0.52,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "left of the fan"
+   },
+   {
+    "x": 0.319,
+    "y": 0.281,
+    "w": 0.342,
+    "h": 0.584,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "centre, upright and largest"
+   },
+   {
+    "x": 0.661,
+    "y": 0.327,
+    "w": 0.315,
+    "h": 0.538,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "right of the fan"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm off-white",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "coral tick marks under the headline",
+    "x": 0.435,
+    "y": 0.224,
+    "w": 0.121,
+    "h": 0.036
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "shuffle": {
+  "n": 43,
+  "name": "Shuffle",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.073,
+    0.042,
+    0.556,
+    0.151
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "All your",
+   "passwords."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.073,
+    "y": 0.212,
+    "w": 0.382,
+    "h": 0.625,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "back"
+   },
+   {
+    "x": 0.306,
+    "y": 0.248,
+    "w": 0.363,
+    "h": 0.647,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "middle"
+   },
+   {
+    "x": 0.516,
+    "y": 0.284,
+    "w": 0.403,
+    "h": 0.659,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "front, largest, stepped right and down"
+   }
+  ],
+  "ground": {
+   "surface": "flat near-black",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "lime dot after the headline",
+    "x": 0.61,
+    "y": 0.16,
+    "w": 0.032,
+    "h": 0.024
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "carousel": {
+  "n": 45,
+  "name": "Carousel",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.21,
+    0.066,
+    0.572,
+    0.127
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Good Things.",
+   "Closer Now."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.04,
+    "y": 0.312,
+    "w": 0.25,
+    "h": 0.565,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "left"
+   },
+   {
+    "x": 0.303,
+    "y": 0.266,
+    "w": 0.382,
+    "h": 0.683,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "centre, upright and largest"
+   },
+   {
+    "x": 0.702,
+    "y": 0.312,
+    "w": 0.25,
+    "h": 0.571,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "right"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep teal-green",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "tan rule under the headline",
+    "x": 0.435,
+    "y": 0.22,
+    "w": 0.138,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "shelf": {
+  "n": 48,
+  "name": "Shelf",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.315,
+    0.762,
+    0.5,
+    0.121
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Brighter",
+   "Conversations"
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, centred at the bottom",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.013,
+    "y": 0.139,
+    "w": 0.285,
+    "h": 0.635,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "left, tilted -6"
+   },
+   {
+    "x": 0.315,
+    "y": 0.094,
+    "w": 0.403,
+    "h": 0.646,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "centre, upright and largest"
+   },
+   {
+    "x": 0.71,
+    "y": 0.157,
+    "w": 0.287,
+    "h": 0.599,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "right, tilted +6, right edge 0.997 inside the card"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale sky blue",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "orange rule under the type",
+    "x": 0.444,
+    "y": 0.889,
+    "w": 0.104,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "line": {
+  "n": 50,
+  "name": "Line",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.202,
+    0.139,
+    0.669,
+    0.121
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Forecast clarity.",
+   "Brighter days ahead."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines, centred",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.032,
+    "y": 0.369,
+    "w": 0.218,
+    "h": 0.381,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c1"
+   },
+   {
+    "x": 0.266,
+    "y": 0.369,
+    "w": 0.218,
+    "h": 0.381,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c2"
+   },
+   {
+    "x": 0.508,
+    "y": 0.369,
+    "w": 0.218,
+    "h": 0.381,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c3"
+   },
+   {
+    "x": 0.742,
+    "y": 0.369,
+    "w": 0.218,
+    "h": 0.381,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c4"
+   }
+  ],
+  "ground": {
+   "surface": "flat cream",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "olive rule under the headline",
+    "x": 0.468,
+    "y": 0.29,
+    "w": 0.105,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "checker": {
+  "n": 51,
+  "name": "Checker",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.048,
+    0.02,
+    0.5,
+    0.107
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "See more.",
+   "Shoot better."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.121,
+    "y": 0.115,
+    "w": 0.355,
+    "h": 0.453,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "top left"
+   },
+   {
+    "x": 0.556,
+    "y": 0.121,
+    "w": 0.363,
+    "h": 0.411,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "top right"
+   },
+   {
+    "x": 0.121,
+    "y": 0.568,
+    "w": 0.363,
+    "h": 0.405,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "bottom left"
+   },
+   {
+    "x": 0.516,
+    "y": 0.58,
+    "w": 0.387,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "bottom right"
+   }
+  ],
+  "ground": {
+   "surface": "flat off-white",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "red rule under the headline",
+    "x": 0.048,
+    "y": 0.139,
+    "w": 0.089,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "fall": {
+  "n": 52,
+  "name": "Fall",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.532,
+    0.066,
+    0.428,
+    0.127
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Plan less.",
+   "See more."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.008,
+    "y": 0.024,
+    "w": 0.323,
+    "h": 0.496,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "first, top left"
+   },
+   {
+    "x": 0.218,
+    "y": 0.193,
+    "w": 0.33,
+    "h": 0.466,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "second"
+   },
+   {
+    "x": 0.427,
+    "y": 0.345,
+    "w": 0.355,
+    "h": 0.501,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "third"
+   },
+   {
+    "x": 0.645,
+    "y": 0.484,
+    "w": 0.331,
+    "h": 0.516,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fourth, cut by the bottom edge; true bottom about 1.01"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep plum",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "gold plane glyph with a dashed flight line",
+    "x": 0.823,
+    "y": 0.218,
+    "w": 0.153,
+    "h": 0.06
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "ring": {
+  "n": 53,
+  "name": "Ring",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.169,
+    0.073,
+    0.654,
+    0.163
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "MUSIC",
+   "YOUR WAY"
+  ],
+  "treatment": "plain heavy grotesque, white, uppercase, two lines, centred",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.013,
+    "y": 0.399,
+    "w": 0.156,
+    "h": 0.448,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "far left of the arc"
+   },
+   {
+    "x": 0.073,
+    "y": 0.333,
+    "w": 0.258,
+    "h": 0.532,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "inner left"
+   },
+   {
+    "x": 0.282,
+    "y": 0.302,
+    "w": 0.347,
+    "h": 0.581,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "centre, upright and largest"
+   },
+   {
+    "x": 0.645,
+    "y": 0.327,
+    "w": 0.194,
+    "h": 0.538,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "inner right"
+   },
+   {
+    "x": 0.831,
+    "y": 0.387,
+    "w": 0.137,
+    "h": 0.46,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "far right of the arc"
+   }
+  ],
+  "ground": {
+   "surface": "flat near-black",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "cyan rule under the type",
+    "x": 0.444,
+    "y": 0.264,
+    "w": 0.088,
+    "h": 0.007
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "ladder": {
+  "n": 55,
+  "name": "Ladder",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.056,
+    0.435,
+    0.613,
+    0.133
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Learn",
+   "for what's next."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.718,
+    "y": 0.01,
+    "w": 0.36,
+    "h": 0.19,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1, cut by the right edge; true right edge about 1.078"
+   },
+   {
+    "x": 0.718,
+    "y": 0.212,
+    "w": 0.36,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2"
+   },
+   {
+    "x": 0.718,
+    "y": 0.417,
+    "w": 0.36,
+    "h": 0.182,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r3"
+   },
+   {
+    "x": 0.718,
+    "y": 0.611,
+    "w": 0.36,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r4"
+   },
+   {
+    "x": 0.718,
+    "y": 0.81,
+    "w": 0.36,
+    "h": 0.19,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r5, cut by the right and bottom edges"
+   }
+  ],
+  "ground": {
+   "surface": "flat off-white",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "blue rule under the type",
+    "x": 0.056,
+    "y": 0.595,
+    "w": 0.129,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": true
+ },
+ "lean": {
+  "n": 57,
+  "name": "Lean",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.056,
+    0.079,
+    0.807,
+    0.157
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Better",
+   "Reading Days."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.024,
+    "y": 0.32,
+    "w": 0.274,
+    "h": 0.514,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "p1, upright"
+   },
+   {
+    "x": 0.266,
+    "y": 0.32,
+    "w": 0.218,
+    "h": 0.514,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "p2"
+   },
+   {
+    "x": 0.444,
+    "y": 0.333,
+    "w": 0.185,
+    "h": 0.501,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "p3"
+   },
+   {
+    "x": 0.605,
+    "y": 0.345,
+    "w": 0.153,
+    "h": 0.49,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "p4"
+   },
+   {
+    "x": 0.742,
+    "y": 0.363,
+    "w": 0.129,
+    "h": 0.471,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "p5, the last and most tilted"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm grey",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "amber rule under the headline",
+    "x": 0.065,
+    "y": 0.264,
+    "w": 0.104,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "band": {
+  "n": 58,
+  "name": "Band",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.185,
+    0.127,
+    0.686,
+    0.151
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Real People.",
+   "Brighter Days."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines, centred",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.024,
+    "y": 0.435,
+    "w": 0.202,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c1"
+   },
+   {
+    "x": 0.234,
+    "y": 0.435,
+    "w": 0.201,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c2"
+   },
+   {
+    "x": 0.435,
+    "y": 0.435,
+    "w": 0.202,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c3"
+   },
+   {
+    "x": 0.645,
+    "y": 0.435,
+    "w": 0.202,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c4"
+   },
+   {
+    "x": 0.855,
+    "y": 0.435,
+    "w": 0.205,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c5, cut by the right edge; true right edge about 1.06"
+   }
+  ],
+  "ground": {
+   "surface": "flat near-black",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "pink heart between type and band",
+    "x": 0.468,
+    "y": 0.333,
+    "w": 0.056,
+    "h": 0.036
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": true
+ },
+ "rack": {
+  "n": 59,
+  "name": "Rack",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.056,
+    0.03,
+    0.621,
+    0.115
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Insights",
+   "for what's next."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.061,
+    "y": 0.169,
+    "w": 0.27,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c1"
+   },
+   {
+    "x": 0.368,
+    "y": 0.169,
+    "w": 0.269,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c2"
+   },
+   {
+    "x": 0.677,
+    "y": 0.169,
+    "w": 0.267,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c3"
+   },
+   {
+    "x": 0.061,
+    "y": 0.58,
+    "w": 0.27,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c1"
+   },
+   {
+    "x": 0.368,
+    "y": 0.58,
+    "w": 0.269,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c2"
+   },
+   {
+    "x": 0.677,
+    "y": 0.58,
+    "w": 0.267,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c3"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale grey-green",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "green arrow glyph top right",
+    "x": 0.839,
+    "y": 0.079,
+    "w": 0.121,
+    "h": 0.048
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "sweep": {
+  "n": 60,
+  "name": "Sweep",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.258,
+    0.109,
+    0.548,
+    0.175
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Stays for",
+   "a better you"
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.016,
+    "y": 0.423,
+    "w": 0.145,
+    "h": 0.303,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "far left of the arc"
+   },
+   {
+    "x": 0.185,
+    "y": 0.375,
+    "w": 0.162,
+    "h": 0.351,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "inner left"
+   },
+   {
+    "x": 0.379,
+    "y": 0.345,
+    "w": 0.234,
+    "h": 0.417,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "centre, upright and largest"
+   },
+   {
+    "x": 0.629,
+    "y": 0.375,
+    "w": 0.169,
+    "h": 0.351,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "inner right"
+   },
+   {
+    "x": 0.815,
+    "y": 0.423,
+    "w": 0.153,
+    "h": 0.303,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "far right of the arc"
+   }
+  ],
+  "ground": {
+   "surface": "flat pale peach",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "thin maroon arc under the fan with a filled dot at its centre",
+    "x": 0.06,
+    "y": 0.775,
+    "w": 0.84,
+    "h": 0.045
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "contact": {
+  "n": 61,
+  "name": "Contact",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.056,
+    0.109,
+    0.879,
+    0.175
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Notes",
+   "for what's next."
+  ],
+  "treatment": "plain heavy grotesque, black, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.032,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c1"
+   },
+   {
+    "x": 0.177,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c2"
+   },
+   {
+    "x": 0.315,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c3"
+   },
+   {
+    "x": 0.456,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c4"
+   },
+   {
+    "x": 0.594,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c5"
+   },
+   {
+    "x": 0.734,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c6"
+   },
+   {
+    "x": 0.871,
+    "y": 0.726,
+    "w": 0.129,
+    "h": 0.187,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "c7"
+   }
+  ],
+  "ground": {
+   "surface": "flat light grey",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "blue rule under the headline",
+    "x": 0.061,
+    "y": 0.333,
+    "w": 0.113,
+    "h": 0.008
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "quilt": {
+  "n": 62,
+  "name": "Quilt",
+  "measured": true,
+  "source": "covers-batch2-scale-bleed-54dd83bc.jsonl",
+  "type": [
+   [
+    0.25,
+    0.036,
+    0.508,
+    0.127
+   ]
+  ],
+  "lines": 2,
+  "lineBreaks": [
+   "Good food.",
+   "Less effort."
+  ],
+  "treatment": "plain heavy grotesque, white, two lines",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.032,
+    "y": 0.199,
+    "w": 0.202,
+    "h": 0.369,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c1"
+   },
+   {
+    "x": 0.29,
+    "y": 0.199,
+    "w": 0.202,
+    "h": 0.369,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c2"
+   },
+   {
+    "x": 0.524,
+    "y": 0.199,
+    "w": 0.202,
+    "h": 0.369,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c3"
+   },
+   {
+    "x": 0.75,
+    "y": 0.199,
+    "w": 0.202,
+    "h": 0.369,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r1c4"
+   },
+   {
+    "x": 0.032,
+    "y": 0.586,
+    "w": 0.202,
+    "h": 0.357,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c1"
+   },
+   {
+    "x": 0.29,
+    "y": 0.586,
+    "w": 0.202,
+    "h": 0.357,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c2"
+   },
+   {
+    "x": 0.524,
+    "y": 0.586,
+    "w": 0.202,
+    "h": 0.357,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c3"
+   },
+   {
+    "x": 0.75,
+    "y": 0.586,
+    "w": 0.202,
+    "h": 0.357,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "r2c4"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep olive green",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "coral tick marks beside the headline",
+    "x": 0.758,
+    "y": 0.121,
+    "w": 0.065,
+    "h": 0.066
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit rendered one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "cut-field": {
+  "n": 64,
+  "name": "Cut Field",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.073,
+    0.109,
+    0.403,
+    0.151
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.548,
+    "y": 0.453,
+    "w": 0.363,
+    "h": 0.56,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.013"
+   }
+  ],
+  "ground": {
+   "surface": "flat deep green with a faint horizontal tone step at about y 0.32",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "thin cream rule under the subline",
+    "x": 0.073,
+    "y": 0.302,
+    "w": 0.457,
+    "h": 0.004
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "paper-punch": {
+  "n": 65,
+  "name": "Paper Punch",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.115,
+    0.395,
+    0.109
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.556,
+    "y": 0.397,
+    "w": 0.379,
+    "h": 0.615,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "warm cream paper, photographed, visible fibre and a faint vignette",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "printer registration crosses at the top right and bottom left corners",
+    "x": 0.968,
+    "y": 0.018,
+    "w": 0.03,
+    "h": 0.03
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "stamp-shape": {
+  "n": 66,
+  "name": "Stamp Shape",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.371,
+    0.157,
+    0.258,
+    0.206
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.315,
+    "y": 0.484,
+    "w": 0.363,
+    "h": 0.536,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "flat warm sand with a large pale disc behind the type",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "pale disc behind the headline",
+    "x": 0.21,
+    "y": 0.03,
+    "w": 0.58,
+    "h": 0.46
+   },
+   {
+    "what": "timecode 20:00 top left",
+    "x": 0.043,
+    "y": 0.052,
+    "w": 0.06,
+    "h": 0.018
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "ink-bowl": {
+  "n": 67,
+  "name": "Ink Bowl",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.347,
+    0.187,
+    0.411,
+    0.176
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.556,
+    "y": 0.49,
+    "w": 0.315,
+    "h": 0.53,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "off-white paper, photographed, visible fibre",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "large soft black ink oval behind the headline",
+    "x": 0.113,
+    "y": 0.073,
+    "w": 0.782,
+    "h": 0.417
+   },
+   {
+    "what": "small red glyph under the headline",
+    "x": 0.686,
+    "y": 0.392,
+    "w": 0.016,
+    "h": 0.018
+   },
+   {
+    "what": "caps line SLEEP - 6H 12M near the bottom left",
+    "x": 0.24,
+    "y": 0.94,
+    "w": 0.14,
+    "h": 0.018
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "arc-press": {
+  "n": 68,
+  "name": "Arc Press",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.161,
+    0.073,
+    0.678,
+    0.139
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.29,
+    "y": 0.393,
+    "w": 0.404,
+    "h": 0.625,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "drawn as a thin blue outline, cut by the bottom edge; true bottom about 1.018"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, photographed, with a faint ruled grid",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line SIDE A top left",
+    "x": 0.058,
+    "y": 0.058,
+    "w": 0.06,
+    "h": 0.016
+   },
+   {
+    "what": "caps line VOL. 04 - TWELVE TRACKS at the bottom right",
+    "x": 0.36,
+    "y": 0.94,
+    "w": 0.25,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "arc-plate": {
+  "n": 69,
+  "name": "Arc Plate",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.202,
+    0.139,
+    0.588,
+    0.115
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.315,
+    "y": 0.369,
+    "w": 0.354,
+    "h": 0.55,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card"
+   }
+  ],
+  "ground": {
+   "surface": "grey plate, photographed, graduated lighter at the left to darker at the right with faint vertical striations",
+   "kind": "photograph",
+   "asset": "metal plate texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line 01 - PORTFOLIO top left",
+    "x": 0.04,
+    "y": 0.054,
+    "w": 0.15,
+    "h": 0.016
+   },
+   {
+    "what": "caps line SERIES A top right",
+    "x": 0.72,
+    "y": 0.054,
+    "w": 0.12,
+    "h": 0.016
+   },
+   {
+    "what": "caps line STEADY COMPOUNDING - 4.2% A YEAR near the bottom",
+    "x": 0.31,
+    "y": 0.94,
+    "w": 0.33,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "split-duotone": {
+  "n": 70,
+  "name": "Split Duotone",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.079,
+    0.403,
+    0.12
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.105,
+    "y": 0.517,
+    "w": 0.355,
+    "h": 0.513,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.03"
+   }
+  ],
+  "ground": {
+   "surface": "a mountain landscape photographed in two flat inks, pale sand above the ridge and olive below, with the split running diagonally from about y 0.55 at the left edge to y 0.42 at the right",
+   "kind": "photograph",
+   "asset": "unnamed landscape photograph from the 64-100 kit, no credit line in the folder"
+  },
+  "extras": [
+   {
+    "what": "caps line YELLOWSTONE - 06:14 at the bottom centre",
+    "x": 0.28,
+    "y": 0.94,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "split-stone": {
+  "n": 71,
+  "name": "Split Stone",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.089,
+    0.121,
+    0.242,
+    0.133
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.556,
+    "y": 0.399,
+    "w": 0.379,
+    "h": 0.613,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "grey stone photographed, one surface in two exposures, split diagonally from about y 0.55 at the left edge to y 0.42 at the right",
+   "kind": "photograph",
+   "asset": "unnamed stone photograph from the 64-100 kit, no credit line in the folder"
+  },
+  "extras": [
+   {
+    "what": "caps line 60 FPS - NO ADS near the bottom left",
+    "x": 0.24,
+    "y": 0.94,
+    "w": 0.18,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "dot-chorus": {
+  "n": 72,
+  "name": "Dot Chorus",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.056,
+    0.351,
+    0.638,
+    0.115
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.548,
+    "y": 0.484,
+    "w": 0.411,
+    "h": 0.536,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with a printed dot-matrix field across the top left quadrant fading out to the right",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "dot-matrix halftone field",
+    "x": 0,
+    "y": 0,
+    "w": 0.44,
+    "h": 0.44
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "microtype-sheet": {
+  "n": 73,
+  "name": "Microtype Sheet",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.115,
+    0.161,
+    0.084
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.548,
+    "y": 0.435,
+    "w": 0.379,
+    "h": 0.577,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, photographed, with two columns of microtype set from y 0.31 to 0.79",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "two columns of body microtype",
+    "x": 0.52,
+    "y": 0.31,
+    "w": 0.44,
+    "h": 0.48
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "sideways-press": {
+  "n": 74,
+  "name": "Sideways Press",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.097,
+    0.127,
+    0.338,
+    0.466
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.532,
+    "y": 0.399,
+    "w": 0.379,
+    "h": 0.613,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "mid grey, flat with a faint graduation",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "caps line GREYSCALE / NO COLOUR bottom left",
+    "x": 0.04,
+    "y": 0.948,
+    "w": 0.18,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "canvas-outline": {
+  "n": 75,
+  "name": "Canvas Outline",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.133,
+    0.532,
+    0.187
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.347,
+    "y": 0.417,
+    "w": 0.363,
+    "h": 0.562,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card"
+   }
+  ],
+  "ground": {
+   "surface": "raw canvas, photographed, visible weave",
+   "kind": "photograph",
+   "asset": "canvas texture, no named photo credit in the kit"
+  },
+  "extras": [],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "cast-relief": {
+  "n": 76,
+  "name": "Cast Relief",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.133,
+    0.895,
+    0.218
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.355,
+    "y": 0.417,
+    "w": 0.363,
+    "h": 0.593,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.01"
+   }
+  ],
+  "ground": {
+   "surface": "grey concrete, photographed, mottled with a soft raking light",
+   "kind": "photograph",
+   "asset": "concrete texture, no named photo credit in the kit"
+  },
+  "extras": [],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "behind-the-print": {
+  "n": 77,
+  "name": "Behind the Print",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.139,
+    0.483,
+    0.429
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.032,
+    "y": 0.617,
+    "w": 0.347,
+    "h": 0.393,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, photographed, with a black and white landscape photograph printed as a panel down the right third",
+   "kind": "photograph",
+   "asset": "unnamed landscape photograph from the 64-100 kit, no credit line in the folder"
+  },
+  "extras": [
+   {
+    "what": "landscape photograph panel, running off the right and bottom edges",
+    "x": 0.516,
+    "y": 0.073,
+    "w": 0.484,
+    "h": 0.927
+   },
+   {
+    "what": "caps line YELLOWSTONE / SIX DAYS at the top",
+    "x": 0.073,
+    "y": 0.058,
+    "w": 0.346,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "through-line": {
+  "n": 78,
+  "name": "Through Line",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.212,
+    0.87,
+    0.574
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.282,
+    "y": 0.151,
+    "w": 0.444,
+    "h": 0.696,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card; the headline runs behind it"
+   }
+  ],
+  "ground": {
+   "surface": "rust red, flat, with a fine darker grid ruled across it",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "caps line BANKING / NO BRANCHES top left",
+    "x": 0.065,
+    "y": 0.112,
+    "w": 0.24,
+    "h": 0.016
+   },
+   {
+    "what": "caps line FOUR ACCOUNTS IN ONE bottom left",
+    "x": 0.065,
+    "y": 0.95,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "colour-stack": {
+  "n": 79,
+  "name": "Colour Stack",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.153,
+    0.199,
+    0.686,
+    0.254
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.177,
+    "y": 0.542,
+    "w": 0.331,
+    "h": 0.47,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with three sheets stacked and offset behind it, one rust, one teal, one cream, each turned a degree or two",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "rust sheet at the top of the stack",
+    "x": 0.19,
+    "y": 0.045,
+    "w": 0.81,
+    "h": 0.2
+   },
+   {
+    "what": "teal sheet behind, turned the other way",
+    "x": 0.065,
+    "y": 0.075,
+    "w": 0.935,
+    "h": 0.85
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "press-sheet": {
+  "n": 80,
+  "name": "Press Sheet",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.073,
+    0.109,
+    0.532,
+    0.193
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.331,
+    "y": 0.447,
+    "w": 0.347,
+    "h": 0.532,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the printed sheet"
+   }
+  ],
+  "ground": {
+   "surface": "a cream sheet laid on a warm grey surface, photographed, with a soft shadow along the sheet's edges; the sheet occupies about x 0.04 to 0.96 and y 0.045 to 0.965",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "margin-spec": {
+  "n": 81,
+  "name": "Margin Spec",
+  "measured": true,
+  "source": "covers-batch3-64-81-3e331606.jsonl",
+  "type": [
+   [
+    0.065,
+    0.05,
+    0.215,
+    0.27
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.315,
+    "y": 0.36,
+    "w": 0.371,
+    "h": 0.561,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "drawn as a blue outline spec drawing, fully inside the card"
+   }
+  ],
+  "ground": {
+   "surface": "deep blue, flat, ruled with a fine lighter grid like a drawing sheet",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "caps line SPECIMEN / DRAWN AT FULL SIZE at the bottom right",
+    "x": 0.3,
+    "y": 0.94,
+    "w": 0.3,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "plate-transparency": {
+  "n": 82,
+  "name": "Plate Transparency",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.153,
+    0.26,
+    0.532,
+    0.157
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.363,
+    "y": 0.441,
+    "w": 0.347,
+    "h": 0.57,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "grey vellum sheets laid over one another, photographed, soft tonal edges and a lighter panel through the middle",
+   "kind": "photograph",
+   "asset": "vellum texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line LAYERED VELLUM top left",
+    "x": 0.075,
+    "y": 0.11,
+    "w": 0.16,
+    "h": 0.016
+   },
+   {
+    "what": "caps line ONE SHEET OVER ANOTHER bottom left",
+    "x": 0.075,
+    "y": 0.95,
+    "w": 0.26,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "edge-to-edge": {
+  "n": 83,
+  "name": "Edge to Edge",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.056,
+    0.206,
+    0.888,
+    0.229
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.363,
+    "y": 0.459,
+    "w": 0.331,
+    "h": 0.553,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with a printed halftone dot panel set inside it, the panel running from about x 0.056 to 0.944 and y 0.036 to 0.955",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "halftone dot panel",
+    "x": 0.056,
+    "y": 0.036,
+    "w": 0.888,
+    "h": 0.919
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "dense-field": {
+  "n": 84,
+  "name": "Dense Field",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.073,
+    0.151,
+    0.806,
+    0.381
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.677,
+    "y": 0.526,
+    "w": 0.323,
+    "h": 0.494,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the right and bottom edges; true right about 1.01, true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "near-black, flat",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "painted-wall": {
+  "n": 85,
+  "name": "Painted Wall",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.065,
+    0.127,
+    0.838,
+    0.332
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.605,
+    "y": 0.566,
+    "w": 0.395,
+    "h": 0.454,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the right and bottom edges; true right about 1.02, true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "grey plaster wall, photographed, mottled with a soft raking light",
+   "kind": "photograph",
+   "asset": "plaster texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line BRUSHED ON / NOTHING TO DO near the bottom",
+    "x": 0.44,
+    "y": 0.944,
+    "w": 0.28,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "paper-rings": {
+  "n": 86,
+  "name": "Paper Rings",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.226,
+    0.157,
+    0.564,
+    0.635
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.371,
+    "y": 0.278,
+    "w": 0.274,
+    "h": 0.405,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card, seated in the centre of the ring"
+   }
+  ],
+  "ground": {
+   "surface": "warm sand, flat, with one large white paper ring laid on it",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "white paper ring",
+    "x": 0.16,
+    "y": 0.135,
+    "w": 0.68,
+    "h": 0.68
+   },
+   {
+    "what": "caps line CUT FROM CARD / ONE RING top left",
+    "x": 0.065,
+    "y": 0.054,
+    "w": 0.24,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": false
+ },
+ "ink-shape": {
+  "n": 87,
+  "name": "Ink Shape",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.105,
+    0.284,
+    0.532,
+    0.266
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.677,
+    "y": 0.532,
+    "w": 0.323,
+    "h": 0.488,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the right and bottom edges; true right about 1.02, true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with one large dark ink wash brushed down it, the wash running from about x 0.008 to 0.758 and y 0.054 to 0.955",
+   "kind": "photograph",
+   "asset": "paper and ink texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line INK AND WASH / ONE SHAPE",
+    "x": 0.105,
+    "y": 0.222,
+    "w": 0.26,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "diagonal-plate": {
+  "n": 88,
+  "name": "Diagonal Plate",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.056,
+    0.284,
+    0.888,
+    0.29
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.597,
+    "y": 0.619,
+    "w": 0.339,
+    "h": 0.395,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with one dark grey plate printed across it on a rising diagonal, running from about y 0.36 at the left edge up to y 0.26 at mid card",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line SHEET OVER SHEET / NO GLASS bottom left",
+    "x": 0.03,
+    "y": 0.94,
+    "w": 0.28,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "giant-cut": {
+  "n": 89,
+  "name": "Giant Cut",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.056,
+    0.103,
+    0.871,
+    0.423
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.669,
+    "y": 0.53,
+    "w": 0.299,
+    "h": 0.49,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, flat, with a soft shadow along the cut edges",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line CUT FROM ONE SHEET / NO INK bottom left",
+    "x": 0.06,
+    "y": 0.94,
+    "w": 0.28,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "tiled-spec": {
+  "n": 90,
+  "name": "Tiled Spec",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.081,
+    0.121,
+    0.604,
+    0.242
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.347,
+    "y": 0.538,
+    "w": 0.331,
+    "h": 0.474,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "deep blue, flat, ruled with a fine grid and a three by three set of outlined cells each labelled SCALE",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "three by three outlined spec cells with SCALE labels",
+    "x": 0.06,
+    "y": 0.502,
+    "w": 0.7,
+    "h": 0.33
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "over-the-photo": {
+  "n": 91,
+  "name": "Over the Photo",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.065,
+    0.139,
+    0.725,
+    0.26
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.089,
+    "y": 0.496,
+    "w": 0.387,
+    "h": 0.516,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "a snowy mountain and river landscape, photographed in black and white, full bleed to every edge",
+   "kind": "photograph",
+   "asset": "unnamed landscape photograph from the 64-100 kit, no credit line in the folder"
+  },
+  "extras": [
+   {
+    "what": "caps line GRADED TO ONE INK at the top left",
+    "x": 0.065,
+    "y": 0.058,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "side-label": {
+  "n": 92,
+  "name": "Side Label",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.798,
+    0.145,
+    0.17,
+    0.266
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.04,
+    "y": 0.411,
+    "w": 0.46,
+    "h": 0.601,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "woven label cloth, photographed, visible weave",
+   "kind": "photograph",
+   "asset": "woven fabric texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line WOVEN LABEL / NO GLASS top left",
+    "x": 0.043,
+    "y": 0.1,
+    "w": 0.24,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "clear-outline": {
+  "n": 93,
+  "name": "Clear Outline",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.065,
+    0.133,
+    0.661,
+    0.296
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.097,
+    "y": 0.502,
+    "w": 0.387,
+    "h": 0.51,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.012"
+   }
+  ],
+  "ground": {
+   "surface": "dark blue-grey, flat, with one crease line running down from the top right corner",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "caps line SHEET OVER STROKE / NO GLASS top right",
+    "x": 0.54,
+    "y": 0.054,
+    "w": 0.3,
+    "h": 0.016
+   },
+   {
+    "what": "caps line ONE WEIGHT / NO FILL bottom right",
+    "x": 0.6,
+    "y": 0.94,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "between-words": {
+  "n": 94,
+  "name": "Between Words",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.065,
+    0.109,
+    0.419,
+    0.52
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.516,
+    "y": 0.208,
+    "w": 0.481,
+    "h": 0.759,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card; the right edge lands at 0.997"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, flat, photographed",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line A GAP IS LEFT / NOTHING IS CUT bottom left",
+    "x": 0.04,
+    "y": 0.94,
+    "w": 0.26,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "cast-depth": {
+  "n": 95,
+  "name": "Cast Depth",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.089,
+    0.169,
+    0.782,
+    0.339
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.556,
+    "y": 0.586,
+    "w": 0.315,
+    "h": 0.43,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.016"
+   }
+  ],
+  "ground": {
+   "surface": "grey wall, photographed, with a soft vertical band of light down the middle",
+   "kind": "photograph",
+   "asset": "plaster texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line CAST IN ONE PIECE / NO PRINT",
+    "x": 0.073,
+    "y": 0.564,
+    "w": 0.26,
+    "h": 0.016
+   },
+   {
+    "what": "caps line PAID EARLY - 0.0% FEE bottom left",
+    "x": 0.065,
+    "y": 0.94,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "turned-spec": {
+  "n": 96,
+  "name": "Turned Spec",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.105,
+    0.079,
+    0.21,
+    0.647
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.355,
+    "y": 0.526,
+    "w": 0.29,
+    "h": 0.494,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "deep blue, flat, ruled with a fine grid and dimension marks",
+   "kind": "paint-a-fill",
+   "asset": "none"
+  },
+  "extras": [
+   {
+    "what": "caps line SPECIMEN / DRAWN AT FULL SIZE top left",
+    "x": 0.045,
+    "y": 0.054,
+    "w": 0.28,
+    "h": 0.016
+   },
+   {
+    "what": "caps line NO SCALE / NO CROP bottom left",
+    "x": 0.045,
+    "y": 0.948,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "block-shape": {
+  "n": 97,
+  "name": "Block Shape",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.073,
+    0.175,
+    0.379,
+    0.218
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.508,
+    "y": 0.206,
+    "w": 0.339,
+    "h": 0.507,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "fully inside the card, standing over the blue block"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper with one blue block printed on it, running from the left edge to about x 0.782 and from y 0.066 to 0.695",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "blue block panel",
+    "x": 0,
+    "y": 0.066,
+    "w": 0.782,
+    "h": 0.629
+   },
+   {
+    "what": "caps line TWO INKS / ONE BLOCK",
+    "x": 0.065,
+    "y": 0.746,
+    "w": 0.22,
+    "h": 0.016
+   },
+   {
+    "what": "caps line PRINTED / NOT SCREENED bottom left",
+    "x": 0.065,
+    "y": 0.936,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "sheet-on-wall": {
+  "n": 98,
+  "name": "Sheet on Wall",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.153,
+    0.157,
+    0.645,
+    0.242
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.363,
+    "y": 0.559,
+    "w": 0.274,
+    "h": 0.461,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.02"
+   }
+  ],
+  "ground": {
+   "surface": "grey wall, photographed, with a large cream sheet taped to it, the sheet running from about x 0.045 to 0.90 and y 0.045 to 0.66",
+   "kind": "photograph",
+   "asset": "paper on plaster, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line ONE SHEET / FOUR TAPES bottom left",
+    "x": 0.06,
+    "y": 0.936,
+    "w": 0.22,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "copy-block": {
+  "n": 99,
+  "name": "Copy Block",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    0.065,
+    0.133,
+    0.709,
+    0.266
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.54,
+    "y": 0.586,
+    "w": 0.29,
+    "h": 0.43,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.016"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, flat, with a screened block of body copy running down the left from y 0.405 to the bottom edge",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "screened body copy block",
+    "x": 0.056,
+    "y": 0.405,
+    "w": 0.234,
+    "h": 0.595
+   },
+   {
+    "what": "caps line BODY COPY / SCREENED at the top left",
+    "x": 0.075,
+    "y": 0.062,
+    "w": 0.2,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": false,
+  "bleed": false
+ },
+ "crop-word": {
+  "n": 100,
+  "name": "Crop Word",
+  "measured": true,
+  "source": "covers-batch4-82-100-0200108c.jsonl",
+  "type": [
+   [
+    -0.02,
+    0.423,
+    1.02,
+    0.182
+   ]
+  ],
+  "lines": 1,
+  "lineBreaks": [],
+  "treatment": "",
+  "rotate": 0,
+  "align": "left",
+  "devices": [
+   {
+    "x": 0.653,
+    "y": 0.59,
+    "w": 0.29,
+    "h": 0.426,
+    "rotate": 0,
+    "bleed": true,
+    "bleedEdges": [],
+    "kind": "phone",
+    "note": "cut by the bottom edge; true bottom about 1.016"
+   }
+  ],
+  "ground": {
+   "surface": "cream paper, flat",
+   "kind": "photograph",
+   "asset": "paper texture, no named photo credit in the kit"
+  },
+  "extras": [
+   {
+    "what": "caps line ONE WORD / ONE INK top left",
+    "x": 0.075,
+    "y": 0.062,
+    "w": 0.18,
+    "h": 0.016
+   },
+   {
+    "what": "caps line CROPPED BY THE FRAME bottom left",
+    "x": 0.075,
+    "y": 0.94,
+    "w": 0.2,
+    "h": 0.016
+   }
+  ],
+  "gaps": [
+   {
+    "slide": 2,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 3,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 4,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   },
+   {
+    "slide": 5,
+    "reason": "no render exists for this slide: the kit holds one cover per template and nothing else"
+   }
+  ],
+  "intent": true,
+  "bleed": true
+ }
+}

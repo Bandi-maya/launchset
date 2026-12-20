@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react'
 import { Image as ImageIcon, Search, X } from 'lucide-react'
 import type { ImageMeta } from '../../types'
-import { RHYTHM_LABEL, TEMPLATES, type Template } from '../../data/templates'
+import { RHYTHM_LABEL, TEMPLATES as TRY_SOURCE, type Template as TryTemplate } from '../../data/templates'
+import { GALLERY, type GalleryTemplate as Template } from '../../data/gallery'
 import { setSeed } from '../../lib/seed'
 import { TemplateSlide } from '../templates/TemplateSlide'
-import { TemplateStrip } from '../templates/TemplateStrip'
+import { DescriptorStrip } from '../templates/DescriptorStrip'
 import { Button, cn, useToast } from '../ui/ui'
 
 type Filter = 'all' | 'covers' | 'photo'
@@ -15,9 +16,9 @@ export function TemplateGallery({ onUse }: { onUse: (template: Template) => void
   const [open, setOpen] = useState<Template | null>(null)
   const list = useMemo(
     () =>
-      TEMPLATES.filter((t) =>
-        filter === 'all' ? true : filter === 'covers' ? t.rhythm === 'alternate' : Boolean(t.photo),
-      ).filter((t) => `${t.name} ${t.direction} ${RHYTHM_LABEL[t.rhythm]}`.toLowerCase().includes(query.trim().toLowerCase())),
+      GALLERY.filter((t) =>
+        filter === 'all' ? true : filter === 'covers' ? t.rhythm === 'alternate' : Boolean(t.measured),
+      ).filter((t) => `${t.name} ${t.direction} ${RHYTHM_LABEL[t.rhythm] ?? t.rhythm}`.toLowerCase().includes(query.trim().toLowerCase())),
     [filter, query],
   )
 
@@ -73,14 +74,14 @@ export function TemplateGallery({ onUse }: { onUse: (template: Template) => void
               aria-label={`Preview the ${t.name} set`}
               className="block w-full overflow-hidden bg-[#f8fafc] px-2.5 py-2.5 text-left"
             >
-              <TemplateStrip t={t} width={54} gap={5} radius={4} />
+              <DescriptorStrip id={t.id} width={54} gap={5} radius={4} />
             </button>
             <div className="flex items-start justify-between gap-2 px-3 py-2.5">
               <div className="min-w-0">
                 <div className="flex items-center gap-1.5">
                   <h3 className="text-[12.5px] font-semibold text-[#0f172a]">{t.name}</h3>
                   <span className="rounded-full bg-[#f1f5f9] px-1.5 py-0.5 text-[9px] font-medium uppercase tracking-[0.08em] text-[#64748b]">
-                    {RHYTHM_LABEL[t.rhythm]}
+                    {RHYTHM_LABEL[t.rhythm] ?? t.rhythm}
                   </span>
                 </div>
                 <p className="mt-0.5 text-[10.5px] leading-[1.4] text-[#64748b]">{t.direction}</p>
@@ -114,7 +115,7 @@ function TemplatePreview({ open, onClose, onUse }: { open: Template | null; onCl
             <div className="flex items-center gap-2">
               <h2 className="text-[17px] font-semibold tracking-[-0.01em] text-[#0f172a]">{t.name}</h2>
               <span className="rounded-full bg-[#f1f5f9] px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.08em] text-[#64748b]">
-                {RHYTHM_LABEL[t.rhythm]}
+                {RHYTHM_LABEL[t.rhythm] ?? t.rhythm}
               </span>
             </div>
             <p className="mt-0.5 text-[11.5px] text-[#64748b]">{t.direction}</p>
@@ -129,7 +130,7 @@ function TemplatePreview({ open, onClose, onUse }: { open: Template | null; onCl
           </div>
         </div>
         <div className="mt-3 overflow-x-auto">
-          <TemplateStrip t={t} width={196} gap={10} radius={8} />
+          <DescriptorStrip id={t.id} width={196} gap={10} radius={8} />
         </div>
         <p className="mt-3 text-[10.5px] text-[#64748b]">
           Five slides, five compositions. The rhythm decides how the device count, the crop and the type move from one screen to the next.
@@ -148,7 +149,7 @@ export function TryScreenDialog({
 }: {
   open: boolean
   onClose: () => void
-  onUse: (template: Template, image: ImageMeta, headline: string) => void
+  onUse: (template: TryTemplate, image: ImageMeta, headline: string) => void
 }) {
   const toast = useToast()
   const [image, setImage] = useState<ImageMeta | null>(null)
@@ -175,7 +176,7 @@ export function TryScreenDialog({
     reader.readAsDataURL(file)
   }
 
-  const templates = TRY_TEMPLATES.map((id) => TEMPLATES.find((t) => t.id === id)).filter(Boolean) as Template[]
+  const templates = TRY_TEMPLATES.map((id) => TRY_SOURCE.find((t) => t.id === id)).filter(Boolean) as TryTemplate[]
   const chosen = templates.find((t) => t.id === picked) ?? templates[0]
 
   return (

@@ -1,0 +1,1810 @@
+{
+ "atlas": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "crop",
+   "tilt": 0,
+   "align": "right"
+  },
+  "placements": [
+   "L",
+   "R",
+   "C",
+   "B",
+   "E"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop",
+     "align": "right"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop",
+     "align": "left"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#0F1211"
+  },
+  "roles": {
+   "base": "#0F1211",
+   "type": "#F2EFE6",
+   "accent": "#B6F36A",
+   "frame": "#0B0D0C"
+  },
+  "headline": "Everything in one place.",
+  "app": "North",
+  "treatment": "oversized",
+  "dropBodies": [
+   0
+  ],
+  "extraBodies": {
+   "0": [
+    {
+     "x": 0.223,
+     "y": 0.098,
+     "w": 0.263
+    }
+   ]
+  },
+  "overrides": [
+   {
+    "slide": 0,
+    "slot": 0,
+    "top": 0.094,
+    "w": 0.5,
+    "size": 0.1
+   }
+  ],
+  "id": "atlas"
+ },
+ "bloom": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "placed",
+   "align": "right"
+  },
+  "placements": [
+   "C",
+   "L",
+   "A",
+   "B",
+   "E"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 0
+   }
+  ],
+  "surface": {
+   "kind": "cloth",
+   "from": "#33452F",
+   "to": "#1C3A2A",
+   "base": "/src/assets/photos/bloom-cloth-crop.webp",
+   "typeZone": 58,
+   "deviceZone": 100
+  },
+  "roles": {
+   "base": "#1C3A2A",
+   "type": "#F4EDDF",
+   "accent": "#E2703A",
+   "frame": "#EFE7D6"
+  },
+  "headline": "Good food\na calmer you.",
+  "app": "Ladle",
+  "screen": "cards",
+  "extraBodies": {
+   "0": [
+    {
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.5
+    }
+   ]
+  },
+  "overrides": [
+   {
+    "slide": 0,
+    "slot": 0,
+    "dx": 0.055,
+    "top": 0.085,
+    "w": 0.95,
+    "size": 0.132,
+    "lines": 2,
+    "rule": true
+   },
+   {
+    "slide": 0,
+    "slot": 1,
+    "drop": true
+   }
+  ],
+  "treatment": "serif-italic",
+  "id": "bloom"
+ },
+ "tandem": {
+  "arrangement": "pair",
+  "params": {
+   "tilt": 9,
+   "align": "right"
+  },
+  "placements": [
+   "K",
+   "A",
+   "S",
+   "B",
+   "E"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "align": "right",
+     "scale": 0.68
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": 9,
+     "align": "right"
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "triangle",
+    "params": {
+     "tilt": 5
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop",
+     "align": "right"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 0
+   }
+  ],
+  "surface": {
+   "kind": "gradient",
+   "from": "#EDE7DE",
+   "to": "#D9C9B4"
+  },
+  "roles": {
+   "base": "#EDE7DE",
+   "type": "#232323",
+   "accent": "#C4633F",
+   "frame": "#1A1A1A"
+  },
+  "headline": "Shared lists, no repeats.",
+  "app": "Twogether",
+  "treatment": "stacked-bold",
+  "id": "tandem"
+ },
+ "ledger": {
+  "arrangement": "grid",
+  "params": {
+   "gridMode": "even"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "even"
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "even"
+    },
+    "bodies": 4
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "hero"
+    },
+    "bodies": 4
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "even"
+    },
+    "bodies": 4
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#FFFFFF"
+  },
+  "roles": {
+   "base": "#FFFFFF",
+   "type": "#1C1F24",
+   "accent": "#2B5CE6",
+   "frame": "#111318"
+  },
+  "headline": "TRACK EXPENSES\nLIVE BETTER",
+  "app": "Tab",
+  "framed": false,
+  "dropBodies": [
+   0
+  ],
+  "extraBodies": {
+   "0": [
+    {
+     "x": 0.39,
+     "y": 0,
+     "w": 0.29
+    },
+    {
+     "x": 0.69,
+     "y": 0,
+     "w": 0.3
+    },
+    {
+     "x": 0.39,
+     "y": 0.5,
+     "w": 0.29
+    },
+    {
+     "x": 0.69,
+     "y": 0.5,
+     "w": 0.3
+    }
+   ]
+  },
+  "overrides": [
+   {
+    "slide": 0,
+    "slot": 0,
+    "top": 0.055,
+    "w": 0.34,
+    "size": 0.032,
+    "rule": true
+   },
+   {
+    "slide": 0,
+    "slot": 1,
+    "drop": true
+   }
+  ],
+  "id": "ledger"
+ },
+ "halo": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "stand",
+   "tilt": 3
+  },
+  "placements": [
+   "B",
+   "A",
+   "A",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.82
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "glass"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.82
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#B65A3C"
+  },
+  "roles": {
+   "base": "#B65A3C",
+   "type": "#FBF3E7",
+   "accent": "#F2D8B0",
+   "frame": "#14161A"
+  },
+  "headline": "A calmer, brighter you.",
+  "app": "Still",
+  "id": "halo"
+ },
+ "monolith": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "placed",
+   "tilt": 8
+  },
+  "placements": [
+   "L",
+   "R",
+   "L",
+   "R",
+   "A"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "tilt": 8
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "tilt": -8
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#07080A"
+  },
+  "roles": {
+   "base": "#07080A",
+   "type": "#F4F5F7",
+   "accent": "#3B82F6",
+   "frame": "#101216"
+  },
+  "headline": "Stronger every week.",
+  "app": "Rep",
+  "overrides": [
+   {
+    "slide": 4,
+    "slot": 2,
+    "dy": 0.004532775453277545
+   }
+  ],
+  "id": "monolith"
+ },
+ "stack": {
+  "arrangement": "stack",
+  "params": {
+   "stackMode": "cascade",
+   "tilt": 6
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "depth",
+     "tilt": 6
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "cascade",
+     "tilt": 6
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "overlap",
+     "tilt": 4
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "cascade",
+     "tilt": 6,
+     "scale": 0.8
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "split-v",
+   "from": "#14161A",
+   "to": "#F0EBE2"
+  },
+  "roles": {
+   "base": "#14161A",
+   "type": "#14161A",
+   "accent": "#C8F169",
+   "frame": "#0E1013",
+   "base2": "#F0EBE2"
+  },
+  "headline": "Done by six.",
+  "app": "Chip",
+  "overrides": [
+   {
+    "slide": 0,
+    "slot": 0,
+    "color": "base2"
+   }
+  ],
+  "id": "stack"
+ },
+ "frame": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "panel"
+  },
+  "placements": [
+   "R",
+   "R",
+   "L",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "panel"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "panel"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "frame"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "panel"
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "panel",
+   "from": "#CFC9BF",
+   "to": "#F6F1E7"
+  },
+  "roles": {
+   "base": "#CFC9BF",
+   "type": "#6B2B2B",
+   "accent": "#6B2B2B",
+   "frame": "#1B1B1B"
+  },
+  "headline": "Notes, kept quiet.",
+  "app": "Plain",
+  "id": "frame"
+ },
+ "orbit": {
+  "arrangement": "fan",
+  "params": {
+   "fanMode": "curve",
+   "tilt": 4
+  },
+  "placements": [
+   "L",
+   "A",
+   "L",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "fan",
+    "params": {
+     "fanMode": "curve",
+     "tilt": 4
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "fan",
+    "params": {
+     "fanMode": "curve",
+     "tilt": 4
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "fan",
+    "params": {
+     "fanMode": "shallow",
+     "tilt": 4,
+     "overlap": 0.25
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "fan",
+    "params": {
+     "fanMode": "curve",
+     "tilt": 4,
+     "scale": 0.72
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "gradient-v",
+   "from": "#C98B3E",
+   "to": "#3A2418"
+  },
+  "roles": {
+   "base": "#C98B3E",
+   "type": "#FBF1E2",
+   "accent": "#FBF1E2",
+   "frame": "#14100C"
+  },
+  "headline": "Ten minutes a day.",
+  "app": "Lingo",
+  "overrides": [
+   {
+    "slide": 0,
+    "slot": 1,
+    "drop": true
+   }
+  ],
+  "id": "orbit"
+ },
+ "column": {
+  "arrangement": "column",
+  "params": {
+   "tilt": 0
+  },
+  "placements": [
+   "L",
+   "L",
+   "R",
+   "O",
+   "L"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "column",
+    "params": {
+     "tilt": 0
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "column",
+    "params": {
+     "tilt": 0,
+     "alternate": true
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "overlap",
+     "tilt": 0
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "column",
+    "params": {
+     "tilt": 0,
+     "scale": 0.8
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#F2EEE6"
+  },
+  "roles": {
+   "base": "#F2EEE6",
+   "type": "#3B3F9E",
+   "accent": "#3B3F9E",
+   "frame": "#17181C"
+  },
+  "headline": "Read more this year.",
+  "app": "Folio",
+  "id": "column"
+ },
+ "quarry": {
+  "arrangement": "macro-crop",
+  "params": {},
+  "placements": [
+   "L",
+   "L",
+   "A",
+   "R",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 0
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {
+     "cropEdges": 2
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.72
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#F3EDE3"
+  },
+  "roles": {
+   "base": "#F3EDE3",
+   "type": "#1B1A17",
+   "accent": "#B4552D",
+   "frame": "#1B1A17"
+  },
+  "headline": "Twenty five minutes.",
+  "app": "Quiet",
+  "id": "quarry"
+ },
+ "drift": {
+  "arrangement": "pair",
+  "params": {
+   "tilt": -7,
+   "alternate": true
+  },
+  "placements": [
+   "A",
+   "A",
+   "C",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "align": "left"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": -7
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": -7,
+     "alternate": true
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": -9,
+     "edgeOffset": 0.2
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": -5,
+     "scale": 0.72
+    },
+    "bodies": 2
+   }
+  ],
+  "surface": {
+   "kind": "gradient-v",
+   "from": "#AFC6DA",
+   "to": "#E8EEF3"
+  },
+  "roles": {
+   "base": "#AFC6DA",
+   "type": "#1B2A38",
+   "accent": "#1B2A38",
+   "frame": "#12181F"
+  },
+  "headline": "fall asleep faster.",
+  "app": "Dusk",
+  "id": "drift"
+ },
+ "poster": {
+  "arrangement": "blowup",
+  "params": {},
+  "placements": [
+   "O",
+   "S",
+   "O",
+   "A",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.7
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "photo",
+   "from": "#B9B3A8",
+   "photo": "/src/assets/photos/poster.jpg"
+  },
+  "roles": {
+   "base": "#B9B3A8",
+   "type": "#FFFFFF",
+   "accent": "#C4643C",
+   "frame": "#1A1A1A"
+  },
+  "headline": "Make room.",
+  "app": "Reef",
+  "id": "poster"
+ },
+ "relay": {
+  "arrangement": "row",
+  "params": {
+   "rowMode": "band"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "band"
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "even"
+    },
+    "bodies": 5
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "band",
+     "scale": 0.8
+    },
+    "bodies": 5
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#9FAE9B"
+  },
+  "roles": {
+   "base": "#9FAE9B",
+   "type": "#F3F0E7",
+   "accent": "#F3F0E7",
+   "frame": "#14161A"
+  },
+  "headline": "Sell it in a minute.",
+  "app": "Swap",
+  "id": "relay"
+ },
+ "chorus": {
+  "arrangement": "triangle",
+  "params": {
+   "tilt": 5,
+   "overlap": 0.2
+  },
+  "placements": [
+   "O",
+   "R",
+   "A",
+   "L",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": 5
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "triangle",
+    "params": {
+     "tilt": 5
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "overlap",
+     "tilt": 5
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "triangle",
+    "params": {
+     "tilt": 5,
+     "scale": 0.72
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "panel",
+   "from": "#F4F2ED",
+   "to": "#FFFFFF"
+  },
+  "roles": {
+   "base": "#F4F2ED",
+   "type": "#24262B",
+   "accent": "#E4694B",
+   "frame": "#1A1B1F"
+  },
+  "headline": "Your plants, in good hands.",
+  "app": "Fern",
+  "id": "chorus"
+ },
+ "meridian": {
+  "arrangement": "diagonal",
+  "params": {
+   "tilt": 0
+  },
+  "placements": [
+   "R",
+   "R",
+   "R",
+   "A",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "diagonal",
+    "params": {},
+    "bodies": 0
+   },
+   {
+    "arrangement": "diagonal",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "diagonal",
+    "params": {
+     "edgeOffset": 0.15
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "scale": 0.7
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#10454A"
+  },
+  "roles": {
+   "base": "#10454A",
+   "type": "#F6F1E6",
+   "accent": "#F6F1E6",
+   "frame": "#12181A"
+  },
+  "headline": "4.9",
+  "app": "Yield",
+  "id": "meridian"
+ },
+ "loom": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "hand",
+   "tilt": -4
+  },
+  "placements": [
+   "R",
+   "L",
+   "R",
+   "O",
+   "L"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "hand"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "hand",
+     "tilt": -4
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "hand",
+     "tilt": 4
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "hand",
+     "tilt": -12
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "hand",
+     "scale": 0.7
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "photo",
+   "from": "#C9B7A3",
+   "photo": "/src/assets/photos/loom.jpg"
+  },
+  "roles": {
+   "base": "#C9B7A3",
+   "type": "#FBF6EE",
+   "accent": "#4A2E1E",
+   "frame": "#2A211B"
+  },
+  "headline": "Cook something good.",
+  "app": "Ladle",
+  "id": "loom"
+ },
+ "foundry": {
+  "arrangement": "stack",
+  "params": {
+   "stackMode": "vertical",
+   "tilt": 0
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "O",
+   "A"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "vertical"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "vertical"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "vertical",
+     "edgeOffset": 0.2
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "vertical",
+     "scale": 0.85
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "vertical",
+     "scale": 0.7
+    },
+    "bodies": 2
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#191A1C"
+  },
+  "roles": {
+   "base": "#191A1C",
+   "type": "#F1EBDD",
+   "accent": "#E0A32E",
+   "frame": "#0F1011"
+  },
+  "headline": "Built to last.",
+  "app": "Iron",
+  "id": "foundry"
+ },
+ "mosaic": {
+  "arrangement": "grid",
+  "params": {
+   "gridMode": "empty-cell"
+  },
+  "placements": [
+   "A",
+   "A",
+   "L",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "empty-cell"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "empty-cell"
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "even"
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "overlap"
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "even",
+     "scale": 0.75
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#C26D44"
+  },
+  "roles": {
+   "base": "#C26D44",
+   "type": "#1B1B1B",
+   "accent": "#1B1B1B",
+   "frame": "#141414"
+  },
+  "headline": "Work worth showing.",
+  "app": "Grid",
+  "id": "mosaic"
+ },
+ "signal": {
+  "arrangement": "band",
+  "params": {},
+  "placements": [
+   "O",
+   "O",
+   "A",
+   "L",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "band",
+    "params": {},
+    "bodies": 0
+   },
+   {
+    "arrangement": "band",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "crop"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.72
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#F4F1EA"
+  },
+  "roles": {
+   "base": "#F4F1EA",
+   "type": "#14161A",
+   "accent": "#D2452C",
+   "frame": "#14161A"
+  },
+  "headline": "Deals that shout.",
+  "app": "Holler",
+  "id": "signal"
+ },
+ "terrace": {
+  "arrangement": "row",
+  "params": {
+   "rowMode": "even"
+  },
+  "placements": [
+   "O",
+   "A",
+   "R",
+   "L",
+   "L"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": 0
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "even"
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "lean"
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "row",
+    "params": {
+     "rowMode": "even",
+     "scale": 0.72
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "gradient-v",
+   "from": "#A44A28",
+   "to": "#5E2A18"
+  },
+  "roles": {
+   "base": "#A44A28",
+   "type": "#F7EDDF",
+   "accent": "#F7EDDF",
+   "frame": "#1A1512"
+  },
+  "headline": "Go somewhere.",
+  "app": "Wander",
+  "id": "terrace"
+ },
+ "patch": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "stickers"
+  },
+  "placements": [
+   "A",
+   "L",
+   "R",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "scatter",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "scatter",
+    "params": {
+     "scale": 1.1
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "scatter",
+    "params": {
+     "scale": 0.85
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#1D3BE0"
+  },
+  "roles": {
+   "base": "#1D3BE0",
+   "type": "#12131A",
+   "accent": "#F6F1E2",
+   "frame": "#12131A"
+  },
+  "headline": "Fresh drops, found.",
+  "app": "Kicks",
+  "id": "patch"
+ },
+ "pulse": {
+  "arrangement": "grid",
+  "params": {
+   "gridMode": "hero"
+  },
+  "placements": [
+   "L",
+   "L",
+   "R",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.8
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "hero"
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "hero"
+    },
+    "bodies": 4
+   },
+   {
+    "arrangement": "macro-crop",
+    "params": {},
+    "bodies": 1
+   },
+   {
+    "arrangement": "grid",
+    "params": {
+     "gridMode": "alternate-size",
+     "scale": 0.75
+    },
+    "bodies": 4
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#0B0C0E"
+  },
+  "roles": {
+   "base": "#0B0C0E",
+   "type": "#F7F8FA",
+   "accent": "#38E1E6",
+   "frame": "#14161A"
+  },
+  "headline": "Tonight, nearby.",
+  "app": "After",
+  "id": "pulse"
+ },
+ "veil": {
+  "arrangement": "single",
+  "params": {
+   "singleMode": "ghost"
+  },
+  "placements": [
+   "B",
+   "B",
+   "L",
+   "L",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "ghost"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "ghost"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "glass"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand",
+     "scale": 0.7
+    },
+    "bodies": 1
+   }
+  ],
+  "surface": {
+   "kind": "photo",
+   "from": "#26343F",
+   "photo": "/src/assets/photos/veil.jpg"
+  },
+  "roles": {
+   "base": "#26343F",
+   "type": "#F2EDE2",
+   "accent": "#F2B25C",
+   "frame": "#E9E3D5"
+  },
+  "headline": "Explore. Travel. Belong.",
+  "app": "Voyage",
+  "id": "veil"
+ },
+ "atelier": {
+  "arrangement": "pair",
+  "params": {
+   "align": "right"
+  },
+  "placements": [
+   "L",
+   "L",
+   "L",
+   "R",
+   "A"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 0
+   },
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "placed",
+     "align": "right"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "align": "right"
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "align": "right",
+     "tilt": 4
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "pair",
+    "params": {
+     "tilt": 0,
+     "scale": 0.72
+    },
+    "bodies": 2
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#F3EEE4"
+  },
+  "roles": {
+   "base": "#F3EEE4",
+   "type": "#1B1A18",
+   "accent": "#7E8F73",
+   "frame": "#1B1A18"
+  },
+  "headline": "A kinder way to see more.",
+  "app": "Sheen",
+  "id": "atelier"
+ },
+ "cascade": {
+  "arrangement": "stack",
+  "params": {
+   "stackMode": "cascade",
+   "tilt": 11
+  },
+  "placements": [
+   "L",
+   "L",
+   "R",
+   "O",
+   "B"
+  ],
+  "perSlide": [
+   {
+    "arrangement": "single",
+    "params": {
+     "singleMode": "stand"
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "depth",
+     "tilt": 11
+    },
+    "bodies": 2
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "cascade",
+     "tilt": 11
+    },
+    "bodies": 3
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "overlap",
+     "tilt": 14
+    },
+    "bodies": 1
+   },
+   {
+    "arrangement": "stack",
+    "params": {
+     "stackMode": "cascade",
+     "tilt": 11,
+     "scale": 0.75
+    },
+    "bodies": 3
+   }
+  ],
+  "surface": {
+   "kind": "flat",
+   "from": "#4A1218"
+  },
+  "roles": {
+   "base": "#4A1218",
+   "type": "#F1E7D8",
+   "accent": "#F1E7D8",
+   "frame": "#12100F"
+  },
+  "headline": "Your brand, everywhere.",
+  "app": "Crest",
+  "id": "cascade"
+ }
+}

@@ -248,8 +248,17 @@ export function DescriptorSlide({
    */
   showAllSlots?: boolean
 }) {
-  const text = headline ?? (index === 0 ? HEADLINES[(d as unknown as { id?: string }).id ?? '']?.[0] : undefined) ?? d.headline
-  const g = d.geometry?.[index]
+  const selfId = (d as unknown as { id?: string }).id ?? ''
+  const copyFrom = (d as unknown as { copyFrom?: string }).copyFrom
+  // A provisional record (27-100) has no copy of its own yet; it borrows a donor
+  // of the same arrangement, and the record says so rather than shipping a blank.
+  const engine = index === 0 ? HEADLINES[selfId]?.[0] : undefined
+  const donor = copyFrom ? HEADLINES[copyFrom]?.[index] : undefined
+  const text = headline ?? engine ?? donor ?? d.headline
+  const slidesMode = (d as unknown as { slides?: 'measured' | 'derived' | 'kit' }).slides ?? 'measured'
+  // A derived record has one measured picture: the cover. Its other slides reuse
+  // that geometry rather than inventing a second one.
+  const g = d.geometry?.[slidesMode === 'derived' ? 0 : index]
   const placement = d.placements[index % d.placements.length]
   const step = d.perSlide?.[index]
   const arrangement = step?.arrangement ?? d.arrangement
@@ -268,9 +277,12 @@ export function DescriptorSlide({
     rotate: number
     align: 'left' | 'center'
     type: number[][]
-    devices: number[][]
+    devices: Array<number[] | { x: number; y: number; w: number; h?: number | null; rotate?: number }>
   }
-  const cm = index === 0 ? ((COVER as Record<string, CoverMeasure>)[tid ?? ''] ?? undefined) : undefined
+  // The cover measurement rides on the descriptor when it came from the
+  // generator, so a template added as data needs no second lookup.
+  const own = (d as unknown as { cover?: CoverMeasure }).cover
+  const cm = index === 0 || slidesMode === 'derived' ? (own ?? (COVER as Record<string, CoverMeasure>)[tid ?? '']) : undefined
   const extra = d.extraBodies?.[index] ?? []
   const bodies = g?.bodies?.length
     ? g.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate }))
@@ -281,7 +293,11 @@ export function DescriptorSlide({
   // The measured device box carries its own aspect, read off the reference: a
   // phone drawn at a fixed 2.17 was shorter than the box it was measured into.
   const measuredBodies = cm?.devices?.length
-    ? cm.devices.map((b) => ({ x: b[0], y: b[1], w: b[2], h: (b[2] * (b[3] ?? 2.17) * W) / H, rotate: 0 }))
+    ? cm.devices.map((b) =>
+        Array.isArray(b)
+          ? { x: b[0], y: b[1], w: b[2], h: (b[2] * ((b[3] as number) ?? 2.17) * W) / H, rotate: 0 }
+          : { x: b.x, y: b.y, w: b.w, h: b.h ? (b.h * H) / H : (b.w * 2.17 * W) / H, rotate: b.rotate ?? 0 },
+      )
     : null
   const allBodies = measuredBodies ?? [
     ...kept,

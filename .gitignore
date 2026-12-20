@@ -4,5 +4,6 @@ shots
 tmp
 fixtures
 *.mjs
+!scripts/*.mjs
 .DS_Store
 refs27

@@ -1,9 +1,11 @@
 import { useEffect, useState, type KeyboardEvent } from 'react'
-import { ArrowRight, LayoutTemplate, Sparkles, Wand2, X } from 'lucide-react'
+import { ArrowRight, Check, LayoutTemplate, Sparkles, Wand2, X } from 'lucide-react'
 import { PROMPT_EXAMPLES } from '../../data/copy'
 import type { Intent } from '../../lib/intent'
 import { intentSummary } from '../../lib/intent'
 import { cn } from '../ui/ui'
+import { DESCRIPTORS } from '../../data/descriptors'
+import { DescriptorSlide } from '../templates/DescriptorSlide'
 
 export const CREATE_TYPES = [
   { id: 'screenshots', label: 'Screenshot layouts', note: 'Store-ready sets with copy, themes and frames.' },
@@ -23,12 +25,15 @@ export function StepCreate({
   intent,
   onClearIntent,
   onSubmitPrompt,
+  applied,
 }: {
   prompt: string
   onPrompt: (v: string) => void
   intent: Intent
   onClearIntent: () => void
   onSubmitPrompt: () => void
+  /** The template chosen on the gallery, shown so the choice is visible. */
+  applied?: { id: string; name: string } | null
 }) {
   const [focused, setFocused] = useState(false)
   const [narrow, setNarrow] = useState(() => (typeof window === 'undefined' ? false : window.innerWidth < 640))
@@ -48,6 +53,25 @@ export function StepCreate({
 
   return (
     <div className="mx-auto w-full max-w-[720px] px-4 pb-40 sm:px-6 sm:pb-28">
+      {applied ? (
+        <div className="mt-6 flex items-center gap-3 rounded-xl border border-[#dbe3ee] bg-white p-2.5 text-left shadow-[0_1px_0_rgba(15,23,42,0.03)] sm:mt-8">
+          <div className="h-[84px] w-[40px] shrink-0 overflow-hidden rounded-md ring-1 ring-[#e2e8f0]">
+            <div style={{ width: 40, height: 84, position: 'relative' }}>
+              <DescriptorSlide d={DESCRIPTORS[applied.id]} index={0} W={40} H={84} />
+            </div>
+          </div>
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 text-[12.5px] font-semibold text-[#0f172a]">
+              <Check size={13} className="text-[#16a34a]" aria-hidden />
+              {applied.name} applied
+            </div>
+            <p className="mt-0.5 text-[11.5px] leading-[1.45] text-[#64748b]">
+              This set will use the {applied.name} template. Add your screens next.
+            </p>
+          </div>
+        </div>
+      ) : null}
+
       <div className="pt-8 text-center sm:pt-12">
         <h1 className="text-[24px] font-semibold leading-[1.2] tracking-[-0.02em] text-[#0f172a] sm:text-[30px]">
           What would you like to create?

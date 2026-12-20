@@ -235,6 +235,7 @@ export function CreateFlow({
       <main className="flex-1">
         {step === 0 && (
           <StepCreate
+              applied={seeded ? { id: seeded.templateId, name: TEMPLATE_BY_ID[seeded.templateId]?.name ?? seeded.templateId } : null}
             prompt={prompt}
             onPrompt={(value) => {
               setPrompt(value)

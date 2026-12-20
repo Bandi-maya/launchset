@@ -44,10 +44,23 @@ const BY_CATEGORY: Record<string, string[]> = {
   Productivity: ['work-today', 'work-project', 'work-calendar', 'work-stats'],
 }
 
-/** The screen id for one device on one slide. */
+/**
+ * The screen id for one device on one slide.
+ *
+ * Templates 27-100 have no category recorded yet, so they get a stable one from
+ * their id rather than a blank device: an empty phone reads as broken, and there
+ * are seventy-four of them. Recorded categories always win.
+ */
+const FALLBACK = Object.keys(BY_CATEGORY)
+function fallbackCategory(template: string): string {
+  let h = 0
+  for (let i = 0; i < template.length; i++) h = (h * 31 + template.charCodeAt(i)) >>> 0
+  return FALLBACK[h % FALLBACK.length]
+}
+
 export function screenFor(template: string, slide: number, device: number): string | null {
-  const cat = SCREEN_CATEGORY[template]
-  const pool = cat ? BY_CATEGORY[cat] : undefined
+  const cat = SCREEN_CATEGORY[template] ?? fallbackCategory(template)
+  const pool = BY_CATEGORY[cat]
   if (!pool) return null
   return pool[(slide + device) % pool.length]
 }
