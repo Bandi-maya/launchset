@@ -882,7 +882,7 @@ export function DescriptorSlide({
             )
           })}
         </>
-      ) : t ? (
+      ) : t && !(g as unknown as { arcs?: unknown[] | null }).arcs?.length ? (
       <div
         data-text="headline"
         data-placement={placement}
