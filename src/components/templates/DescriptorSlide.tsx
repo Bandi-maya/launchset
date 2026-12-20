@@ -14,6 +14,7 @@ import TYPE_FIT from '../../data/type-fit.json'
 import CAPTION_PUSH from '../../data/type-caption-push.json'
 import FACE_TABLE from '../../data/face-table.json'
 import SPACE_RECORDS from '../../data/space-records.json'
+import GROUND_SURFACE from '../../data/ground-surface.json'
 import { HighlightedText } from '../canvas/HighlightedText'
 import type { Highlight } from '../../types'
 import { useEffect, useRef } from 'react'
@@ -633,6 +634,21 @@ export function DescriptorSlide({
             mixBlendMode: 'luminosity',
           }}
         />
+      ) : null}
+      {/* A measured surface: the ground's own gradient and vignette, nothing else.
+          Only the templates in the table carry one; every other card keeps its fill. */}
+      {(GROUND_SURFACE as Record<string, { dir: string; from: string; to: string; vignette: number } | undefined>)[selfId] ? (
+        (() => {
+          const gs = (GROUND_SURFACE as Record<string, { dir: string; from: string; to: string; vignette: number }>)[selfId]
+          return (
+            <>
+              <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(${gs.dir}, ${gs.from}, ${gs.to})` }} />
+              {gs.vignette > 0.05 ? (
+                <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 52%, rgba(0,0,0,${Math.min(0.55, gs.vignette).toFixed(3)}) 100%)` }} />
+              ) : null}
+            </>
+          )
+        })()
       ) : null}
       {allBodies.map((b, i) => {
         const bb = b as { x: number; y: number; w: number; h: number | null; rotate: number; frame?: boolean; crop?: { x: number; y: number; w: number; h: number } | null }
