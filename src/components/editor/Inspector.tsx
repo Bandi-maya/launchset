@@ -2,9 +2,12 @@ import { useState } from 'react'
 import { ArrowDown, ArrowUp, Copy, Eye, EyeOff, Image as ImageIcon, Lock, LockOpen, Pipette, Plus, RotateCcw, Shuffle, Square, Trash2, Type } from 'lucide-react'
 import type { DeviceStyle, Doc, Format, Layer, Palette, ScreenDoc, ScreenPartId } from '../../types'
 import { PALETTES, gradientCss } from '../../data/palettes'
-import { FONTS, LAYOUTS } from '../../data/layouts'
+import { LAYOUTS } from '../../data/layouts'
 import { HEADLINE_BANK } from '../../data/copy'
-import { cn, Segmented, Switch, TextArea, useToast } from '../ui/ui'
+import { cn, Segmented, Switch, TextArea, TextField, useToast } from '../ui/ui'
+import { TypefacePanel } from './TypefacePanel'
+import { hasRun } from '../../lib/highlight'
+import type { Highlight } from '../../types'
 import { LayoutSchematic } from '../create/LayoutSchematic'
 import { paletteFromImage } from '../../lib/image'
 import { TemplateSlide } from '../templates/TemplateSlide'
@@ -79,6 +82,12 @@ export function Inspector({
   const layers = screen.layers ?? []
   const setLayers = (next: Layer[]) => onScreen({ layers: next })
   const selectedLayer = layers.find((l) => l.id === selectedLayerId) ?? null
+
+  const hl = screen.highlight
+  const lastWord = (screen.headline.trim().split(/\s+/).pop() ?? '').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')
+  const hlFound = hl ? hasRun(screen.headline, hl.run) : false
+  const setHl = (patch: Partial<Highlight>) =>
+    onScreen({ highlight: { run: '', style: 'marker', tone: 'accent', ink: false, ...(hl ?? {}), ...patch } }, 'highlight')
 
   const addLayer = (type: Layer['type']) => {
     const id = `ly${Math.random().toString(36).slice(2, 9)}`
@@ -626,29 +635,8 @@ export function Inspector({
               ) : null}
             </Section>
 
-            <Section title="Typeface">
-              <div className="grid grid-cols-2 gap-1.5">
-                {FONTS.map((f) => {
-                  const selected = doc.fontId === f.id
-                  return (
-                    <button
-                      key={f.id}
-                      onClick={() => onDoc({ fontId: f.id })}
-                      aria-pressed={selected}
-                      aria-label={`${f.name} typeface`}
-                      className={cn(
-                        'flex h-9 items-center gap-1.5 rounded-lg border px-2 transition-colors',
-                        selected ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0] hover:border-[#cbd5e1]',
-                      )}
-                    >
-                      <span style={{ fontFamily: f.css, fontWeight: f.weight }} className="text-[14px] text-[#0f172a]">
-                        Aa
-                      </span>
-                      <span className="truncate text-[10.5px] font-medium text-[#475569]">{f.name}</span>
-                    </button>
-                  )
-                })}
-              </div>
+            <Section title="Typeface" hint="open licence">
+              <TypefacePanel doc={doc} onDoc={onDoc} />
             </Section>
           </>
         )}
@@ -824,6 +812,102 @@ export function Inspector({
                   Another line
                 </button>
               </div>
+            </Section>
+
+            <Section title="Highlight" hint={hl ? hl.style : 'off'}>
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] text-[#475569]">A run of words on colour</span>
+                <Switch
+                  checked={!!hl}
+                  onChange={(on) =>
+                    onScreen(
+                      {
+                        highlight: on
+                          ? { run: lastWord || screen.headline.trim(), style: 'marker', tone: 'accent', ink: false }
+                          : undefined,
+                      },
+                      'highlight',
+                    )
+                  }
+                  label="Highlight a run in the headline"
+                />
+              </div>
+              {hl ? (
+                <div className="mt-2 space-y-2">
+                  <TextField
+                    value={hl.run}
+                    onChange={(v) => setHl({ run: v })}
+                    placeholder="the words to cover"
+                    ariaLabel="Highlighted words"
+                    maxLength={64}
+                  />
+                  <p className={cn('text-[10px] leading-[1.4]', hlFound ? 'text-[#475569]' : 'text-[#b45309]')}>
+                    {hlFound ? 'Covers those words in this headline.' : 'Not in this headline. '}
+                    {!hlFound && lastWord ? (
+                      <button onClick={() => setHl({ run: lastWord })} className="font-medium text-[#2563eb] hover:underline">
+                        Use “{lastWord}”
+                      </button>
+                    ) : null}
+                  </p>
+                  <Segmented
+                    size="sm"
+                    ariaLabel="Highlight style"
+                    value={hl.style}
+                    onChange={(v) => setHl({ style: v })}
+                    options={[
+                      { value: 'bar', label: 'Bar' },
+                      { value: 'marker', label: 'Marker' },
+                      { value: 'block', label: 'Block' },
+                    ]}
+                  />
+                  <div className="flex items-center gap-1">
+                    {(['accent', 'ink', 'custom'] as const).map((tone) => (
+                      <button
+                        key={tone}
+                        onClick={() => setHl({ tone })}
+                        aria-pressed={hl.tone === tone}
+                        className={cn(
+                          'flex h-7 flex-1 items-center justify-center gap-1 rounded-md border text-[10px] font-medium capitalize transition-colors',
+                          hl.tone === tone
+                            ? 'border-[#2563eb] bg-[#f5f9ff] text-[#1e3a8a]'
+                            : 'border-[#e2e8f0] text-[#475569] hover:border-[#cbd5e1]',
+                        )}
+                      >
+                        <span
+                          className="h-2.5 w-2.5 rounded-full border border-black/10"
+                          style={{
+                            background:
+                              tone === 'accent' ? palette.accent : tone === 'ink' ? palette.ink : hl.color || palette.accent,
+                          }}
+                          aria-hidden
+                        />
+                        {tone}
+                      </button>
+                    ))}
+                  </div>
+                  {hl.tone === 'custom' ? (
+                    <label className="flex items-center justify-between gap-2">
+                      <span className="text-[10.5px] text-[#475569]">Colour</span>
+                      <input
+                        type="color"
+                        value={hl.color || palette.accent}
+                        aria-label="Highlight colour"
+                        onChange={(e) => setHl({ color: e.target.value })}
+                        className="h-6 w-8 cursor-pointer rounded border border-[#e2e8f0] bg-white p-0.5"
+                      />
+                    </label>
+                  ) : null}
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[10.5px] text-[#475569]">Recolour the words</span>
+                    <Switch checked={hl.ink} onChange={(v) => setHl({ ink: v })} label="Recolour the highlighted words for contrast" />
+                  </div>
+                </div>
+              ) : (
+                <p className="mt-1.5 text-[10px] leading-[1.45] text-[#64748b]">
+                  A bar, a marker stroke or a block behind part of the headline. Matched on the words, so it survives the copy
+                  being rewritten.
+                </p>
+              )}
             </Section>
 
             <Section title="Supporting line" hint="optional">

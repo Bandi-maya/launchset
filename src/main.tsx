@@ -13,6 +13,7 @@ import { KitPage } from './dev/KitPage'
 import { AllPage } from './dev/AllPage'
 import { OnePage } from './dev/OnePage'
 import { BoxesPage } from './dev/BoxesPage'
+import { TypePage } from './dev/TypePage'
 import { StoreProvider } from './state/store'
 import { ToastProvider } from './components/ui/ui'
 
@@ -42,6 +43,8 @@ createRoot(document.getElementById('root')!).render(
           <DescPage />
         ) : window.location.hash === '#/__boxes' ? (
           <BoxesPage />
+        ) : window.location.hash === '#/__type' ? (
+          <TypePage />
         ) : (
           <App />
         )}

@@ -4,42 +4,6 @@
 @layer theme, base, components, utilities;
 @import "tailwindcss";
 
-@font-face {
-  font-family: "Geist";
-  src: url("./assets/fonts/geist-normal.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: block;
-}
-@font-face {
-  font-family: "Inter";
-  src: url("./assets/fonts/inter-normal.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: block;
-}
-@font-face {
-  font-family: "Playfair Display";
-  src: url("./assets/fonts/playfair-normal.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: block;
-}
-@font-face {
-  font-family: "Playfair Display";
-  src: url("./assets/fonts/playfair-italic.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: italic;
-  font-display: block;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("./assets/fonts/space-normal.woff2") format("woff2");
-  font-weight: 300 700;
-  font-style: normal;
-  font-display: block;
-}
-
 @theme {
   --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --color-canvas: #f5f5f7;
@@ -159,49 +123,72 @@
 }
 
 
-/* The thirteen headline faces, subset to Latin and its accents. Family names are
-   the manifest's: Launchset Compressed is Six Caps and Launchset Serif Display is
-   Playfair, both renamed under the OFL reserved-name rule. */
+/* ---------------------------------------------------------------------------
+   Typefaces.
+
+   The sixteen the type panel offers, then the seven more that a template
+   record names by family. Every file is a latin subset of its family, and every
+   family is under the SIL Open Font License 1.1 - no paid plan, no account, no
+   on-screen credit. The licence, its source URL and the copyright line for each
+   family are in src/data/font-licences.json; the licence text itself sits beside
+   the files in src/assets/fonts/LICENCES/.
+
+   font-display: swap on all of them, including the four originals that used to
+   say `block`: a face must never hold up first paint. The export waits for
+   document.fonts.ready before it rasterises, so a swap still in flight cannot
+   reach a PNG.
+   --------------------------------------------------------------------------- */
+
+/* Geist */
 @font-face {
-  font-family: "Saira";
-  src: url("./assets/fonts/saira-variable.woff2") format("woff2");
+  font-family: "Geist";
+  src: url("./assets/fonts/geist-normal.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
+
+/* Inter */
 @font-face {
-  font-family: "Saira";
-  src: url("./assets/fonts/saira-italic-variable.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("./assets/fonts/inter-normal.woff2") format("woff2");
   font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Playfair Display */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./assets/fonts/playfair-italic.woff2") format("woff2");
+  font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
+
+/* Space Grotesk */
 @font-face {
-  font-family: "League Gothic";
-  src: url("./assets/fonts/league-gothic-variable.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Space Grotesk";
+  src: url("./assets/fonts/space-normal.woff2") format("woff2");
+  font-weight: 300 700;
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: "Launchset Compressed";
-  src: url("./assets/fonts/launchset-compressed.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Oswald";
-  src: url("./assets/fonts/oswald-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
+
+/* Archivo */
 @font-face {
   font-family: "Archivo";
   src: url("./assets/fonts/archivo-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-stretch: 62% 125%;
   font-display: swap;
 }
 @font-face {
@@ -209,29 +196,99 @@
   src: url("./assets/fonts/archivo-italic-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: italic;
+  font-stretch: 62% 125%;
   font-display: swap;
 }
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("./assets/fonts/instrument-sans-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("./assets/fonts/instrument-sans-italic-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
+
+/* Bricolage Grotesque */
 @font-face {
   font-family: "Bricolage Grotesque";
   src: url("./assets/fonts/bricolage-grotesque-variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+/* Outfit */
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
+
+/* Source Sans 3 */
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("./assets/fonts/source-sans-3-variable.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Oswald */
+@font-face {
+  font-family: "Oswald";
+  src: url("./assets/fonts/oswald-variable.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Nunito */
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/nunito-variable.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Martian Mono */
+@font-face {
+  font-family: "Martian Mono";
+  src: url("./assets/fonts/martian-mono-variable.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-stretch: 75% 112%;
+  font-display: swap;
+}
+
+/* Newsreader */
+@font-face {
+  font-family: "Newsreader";
+  src: url("./assets/fonts/newsreader-variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("./assets/fonts/newsreader-italic-variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bodoni Moda */
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("./assets/fonts/bodoni-moda-variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("./assets/fonts/bodoni-moda-italic-variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Fraunces */
 @font-face {
   font-family: "Fraunces";
   src: url("./assets/fonts/fraunces-variable.woff2") format("woff2");
@@ -246,60 +303,23 @@
   font-style: italic;
   font-display: swap;
 }
+
+/* Cormorant Garamond */
 @font-face {
-  font-family: "Bodoni Moda";
-  src: url("./assets/fonts/bodoni-moda-variable.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Cormorant Garamond";
+  src: url("./assets/fonts/cormorant-garamond-variable.woff2") format("woff2");
+  font-weight: 300 700;
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: "Bodoni Moda";
-  src: url("./assets/fonts/bodoni-moda-italic-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Newsreader";
-  src: url("./assets/fonts/newsreader-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Newsreader";
-  src: url("./assets/fonts/newsreader-italic-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Launchset Serif Display";
-  src: url("./assets/fonts/launchset-serif-display-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Launchset Serif Display";
-  src: url("./assets/fonts/launchset-serif-display-italic-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Martian Mono";
-  src: url("./assets/fonts/martian-mono-variable.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
+
+/* Anybody */
 @font-face {
   font-family: "Anybody";
   src: url("./assets/fonts/anybody-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-stretch: 50% 150%;
   font-display: swap;
 }
 @font-face {
@@ -307,15 +327,90 @@
   src: url("./assets/fonts/anybody-italic-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: italic;
+  font-stretch: 50% 150%;
   font-display: swap;
 }
 
-/* The three serif additions, same rule as the first thirteen. */
+/* Named by the template records (face-table.json), not offered in the panel. */
+
+/* Saira */
+@font-face {
+  font-family: "Saira";
+  src: url("./assets/fonts/saira-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-stretch: 50% 125%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Saira";
+  src: url("./assets/fonts/saira-italic-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-stretch: 50% 125%;
+  font-display: swap;
+}
+
+/* League Gothic */
+@font-face {
+  font-family: "League Gothic";
+  src: url("./assets/fonts/league-gothic-variable.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+/* Launchset Compressed */
+@font-face {
+  font-family: "Launchset Compressed";
+  src: url("./assets/fonts/launchset-compressed.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Instrument Sans */
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("./assets/fonts/instrument-sans-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("./assets/fonts/instrument-sans-italic-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+/* Instrument Serif */
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./assets/fonts/instrument-serif-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./assets/fonts/instrument-serif-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Roboto Serif */
 @font-face {
   font-family: "Roboto Serif";
   src: url("./assets/fonts/roboto-serif-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-stretch: 50% 150%;
   font-display: swap;
 }
 @font-face {
@@ -323,13 +418,17 @@
   src: url("./assets/fonts/roboto-serif-italic-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: italic;
+  font-stretch: 50% 150%;
   font-display: swap;
 }
+
+/* Noto Serif Display */
 @font-face {
   font-family: "Noto Serif Display";
   src: url("./assets/fonts/noto-serif-display-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-stretch: 62% 100%;
   font-display: swap;
 }
 @font-face {
@@ -337,19 +436,22 @@
   src: url("./assets/fonts/noto-serif-display-italic-variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: italic;
+  font-stretch: 62% 100%;
   font-display: swap;
 }
+
+/* Launchset Serif Display */
 @font-face {
-  font-family: "Instrument Serif";
-  src: url("./assets/fonts/instrument-serif-regular.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Launchset Serif Display";
+  src: url("./assets/fonts/launchset-serif-display-variable.woff2") format("woff2");
+  font-weight: 400 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Instrument Serif";
-  src: url("./assets/fonts/instrument-serif-italic.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Launchset Serif Display";
+  src: url("./assets/fonts/launchset-serif-display-italic-variable.woff2") format("woff2");
+  font-weight: 400 900;
   font-style: italic;
   font-display: swap;
 }

@@ -1,4 +1,5 @@
 import type { LayoutId } from '../types'
+import { FACES, type FontOption } from './fonts'
 
 export interface LayoutMeta {
   id: LayoutId
@@ -25,15 +26,11 @@ export const LAYOUTS: LayoutMeta[] = [
 
 export const LAYOUT_BY_ID = Object.fromEntries(LAYOUTS.map((l) => [l.id, l])) as Record<LayoutId, LayoutMeta>
 
-export const FONTS = [
-  { id: 'geist', name: 'Geist', css: '"Geist", system-ui, sans-serif', weight: 600, tracking: '-0.03em' },
-  { id: 'inter', name: 'Inter', css: '"Inter", system-ui, sans-serif', weight: 600, tracking: '-0.028em' },
-  { id: 'playfair', name: 'Playfair', css: '"Playfair Display", Georgia, serif', weight: 500, tracking: '-0.02em' },
-  { id: 'space', name: 'Space Grotesk', css: '"Space Grotesk", system-ui, sans-serif', weight: 600, tracking: '-0.02em' },
-] as const
+/**
+ * The type panel's faces live in `fonts.ts`, with the licence for each in
+ * `font-licences.json`. `FONTS` stays as the flat list the create flow reads.
+ */
+export const FONTS: FontOption[] = FACES
 
-export type FontOption = (typeof FONTS)[number]
-
-export function fontFor(id: string): FontOption {
-  return FONTS.find((f) => f.id === id) ?? FONTS[0]
-}
+export { FACES, FACE_BY_ID, FACE_GROUPS, FONT_WEIGHTS, faceFor, fontFor, weightsFor, clampWeight } from './fonts'
+export type { Face, FaceClass, FontOption, FontWeight } from './fonts'

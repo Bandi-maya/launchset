@@ -146,8 +146,11 @@ export function StepSetup({
                     selected ? 'border-[#2563eb] bg-[#f5f9ff]' : 'border-[#e2e8f0] hover:border-[#cbd5e1]',
                   )}
                 >
-                  <span style={{ fontFamily: f.css, fontWeight: f.weight }} className="text-[14px] text-[#0f172a]">
-                    Aa
+                  <span
+                    style={{ fontFamily: f.css, fontWeight: f.weight, letterSpacing: (f as { tracking?: string }).tracking }}
+                    className="text-[13px] leading-none text-[#0f172a]"
+                  >
+                    {(f as { specimen?: string }).specimen ?? 'Aa'}
                   </span>
                   <span className="truncate text-[10.5px] font-medium text-[#475569]">{f.name}</span>
                 </button>

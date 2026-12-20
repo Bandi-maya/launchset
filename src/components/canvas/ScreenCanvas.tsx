@@ -1,7 +1,7 @@
 import { forwardRef, type CSSProperties } from 'react'
 import type { Doc, Format, ImageMeta, LayoutId, Palette, ScreenDoc } from '../../types'
 import { PALETTE_BY_ID, gradientCss, resolvePalette } from '../../data/palettes'
-import { fontFor, type FontOption } from '../../data/layouts'
+import { clampWeight, fontFor, type FontOption } from '../../data/layouts'
 import { Device } from './Device'
 import { Decor, type DecorKind } from './Decor'
 import { MockScreen, type MockKind } from './MockScreen'
@@ -10,6 +10,8 @@ import { deviceRatio, frameForFormat, type Frame } from '../../data/frames'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
 import { backgroundFor } from '../../lib/background'
+import { HighlightProvider, HighlightedText } from './HighlightedText'
+import type { HighlightGround } from '../../lib/highlight'
 
 export interface ScreenCanvasProps {
   doc: Doc
@@ -94,12 +96,12 @@ function Text({
         textAlign: align,
         whiteSpace: 'pre-wrap',
         textWrap: 'balance',
-        ...line(lh),
+        ...line(Math.max(lh, font.leading ?? 1)),
         zIndex,
         ...style,
       }}
     >
-      {text}
+      <HighlightedText text={text} enabled={!!mark} />
     </div>
   )
 }
@@ -374,7 +376,7 @@ function ScenePortrait({ ctx }: { ctx: Ctx }) {
                 textWrap: 'balance',
               }}
             >
-              {headline}
+              <HighlightedText text={headline} />
             </div>
             {sub ? (
               <div
@@ -797,7 +799,7 @@ function SceneLandscape({ ctx }: { ctx: Ctx }) {
             textWrap: 'balance',
           }}
         >
-          {headline}
+          <HighlightedText text={headline} />
         </div>
         {sub ? (
           <div
@@ -849,7 +851,10 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
         accent: screen.colors.accent ?? base.accent,
       }
     : base
-  const font = fontFor(doc.fontId)
+  const face = fontFor(doc.fontId)
+  // The doc's weight is the default for every headline; a layout that sets its
+  // own weight still wins. Clamped to what the face can draw.
+  const font: FontOption = { ...face, weight: clampWeight(face, doc.fontWeight) }
   const bg = bgImage
   const W = format.w
   const H = format.h
@@ -876,6 +881,7 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
           H={H}
           image={image?.dataUrl}
           headline={screen.headline?.trim() ? screen.headline : undefined}
+          highlight={screen.highlight}
           background={doc.background ? backgroundFor(doc.background.preset, index, total) : null}
         />
       </div>
@@ -905,7 +911,14 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
     ),
   }
 
+  const ground: HighlightGround = {
+    ink: palette.ink,
+    accent: palette.accent,
+    bg: Array.isArray(palette.bg) ? palette.bg[0] : palette.bg,
+  }
+
   return (
+    <HighlightProvider highlight={screen.highlight} ground={ground}>
     <div
       ref={ref}
       data-screen-canvas
@@ -940,5 +953,6 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
       {H > W * 1.15 ? <ScenePortrait ctx={ctx} /> : <SceneLandscape ctx={ctx} />}
       <ScreenLayers layers={screen.layers ?? []} W={W} H={H} palette={palette} font={font} />
     </div>
+    </HighlightProvider>
   )
 })

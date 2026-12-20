@@ -11,6 +11,8 @@ import { HEADLINE_BOXES } from '../../data/headline-boxes'
 import { DESCRIPTORS } from '../../data/descriptors'
 import SPACE_DECLARED from '../../data/space-declared.json'
 import FACE_TABLE from '../../data/face-table.json'
+import { HighlightedText } from '../canvas/HighlightedText'
+import type { Highlight } from '../../types'
 import { useEffect, useRef } from 'react'
 
 /** Approved geometry for one slide, measured from the signed-off render. */
@@ -323,6 +325,7 @@ export function DescriptorSlide({
   headline,
   showAllSlots,
   background,
+  highlight,
 }: {
   d: Descriptor
   index: number
@@ -333,6 +336,8 @@ export function DescriptorSlide({
   headline?: string
   /** A background the user chose. Absent or null means the record's own ground. */
   background?: Record<string, string> | null
+  /** A run of words in the type block, drawn on a bar or a marker stroke. */
+  highlight?: Highlight
   /**
    * Draw every slot the template has, including one whose copy repeats another.
    * The measurement baseline needs the whole set; the card itself does not.
@@ -970,7 +975,11 @@ export function DescriptorSlide({
                   zIndex: 12,
                 }}
               >
-                {body}
+                <HighlightedText
+                  text={body}
+                  highlight={highlight}
+                  ground={{ ink: slotColor, accent: d.roles.accent, bg: d.roles.base }}
+                />
                 {ov?.rule ? (
                   <div
                     data-rule="true"
@@ -1018,7 +1027,11 @@ export function DescriptorSlide({
           zIndex: 6,
         }}
       >
-        {text}
+        <HighlightedText
+          text={text}
+          highlight={highlight}
+          ground={{ ink: d.roles.type, accent: d.roles.accent, bg: d.roles.base }}
+        />
       </div>
       ) : (g as unknown as { arcs?: unknown[] | null }).arcs?.length ? null : (
         // A refusal is a fact about the record, not something a customer should

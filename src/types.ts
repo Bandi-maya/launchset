@@ -41,7 +41,42 @@ export type LayoutId =
   | 'label'
 
 export type DeviceStyle = 'framed' | 'bare'
-export type FontId = 'geist' | 'inter' | 'playfair' | 'space'
+
+/** Every face the type panel offers. Ids are persisted, so they never change. */
+export type FontId =
+  | 'geist'
+  | 'inter'
+  | 'space'
+  | 'archivo'
+  | 'bricolage'
+  | 'outfit'
+  | 'source-sans'
+  | 'oswald'
+  | 'nunito'
+  | 'martian-mono'
+  | 'newsreader'
+  | 'playfair'
+  | 'bodoni-moda'
+  | 'fraunces'
+  | 'cormorant'
+  | 'anybody'
+
+/**
+ * A run of words inside a headline, drawn on top of a bar, a marker stroke or a
+ * block. The run is matched case-insensitively against the headline text, so it
+ * survives a headline being retyped or a template's own copy being swapped.
+ */
+export interface Highlight {
+  /** The words to cover. Empty means no highlight. */
+  run: string
+  style: 'bar' | 'marker' | 'block'
+  /** Colour role, resolved against the screen's palette. */
+  tone: 'accent' | 'ink' | 'custom'
+  /** Used when tone is custom. */
+  color?: string
+  /** Whether the words are also set in the accent colour. */
+  ink: boolean
+}
 
 export interface Palette {
   id: string
@@ -141,6 +176,8 @@ export interface ScreenDoc {
   colors?: { bg?: string; ink?: string; accent?: string }
   /** When present, these objects are the truth for this slide. */
   elements?: SlideElement[]
+  /** A run of words in this slide's headline, drawn on a bar or a marker stroke. */
+  highlight?: Highlight
 }
 
 export interface IconSettings {
@@ -203,6 +240,8 @@ export interface Doc {
   /** A background the user chose. Absent means the template paints its own ground. */
   background?: { preset: string }
   fontId: FontId
+  /** Headline weight, clamped to the range the chosen face carries. */
+  fontWeight?: number
   /** The element a template's art direction names, drawn behind the type. */
   decor?: string
   /** The template this project was started from; its rhythm drives the slides. */
