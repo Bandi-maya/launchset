@@ -186,6 +186,8 @@ export interface Doc {
   deviceStyle: DeviceStyle
   /** Device style per export format, when a format needs its own. */
   deviceByFormat?: Record<string, DeviceStyle>
+  /** A background the user chose. Absent means the template paints its own ground. */
+  background?: { preset: string }
   fontId: FontId
   /** The element a template's art direction names, drawn behind the type. */
   decor?: string

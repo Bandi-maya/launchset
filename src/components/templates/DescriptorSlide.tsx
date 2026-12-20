@@ -260,6 +260,7 @@ export function DescriptorSlide({
   image,
   headline,
   showAllSlots,
+  background,
 }: {
   d: Descriptor
   index: number
@@ -268,6 +269,8 @@ export function DescriptorSlide({
   image?: string
   /** Override copy, so a check can push a long headline through the same path. */
   headline?: string
+  /** A background the user chose. Absent or null means the record's own ground. */
+  background?: Record<string, string> | null
   /**
    * Draw every slot the template has, including one whose copy repeats another.
    * The measurement baseline needs the whole set; the card itself does not.
@@ -459,7 +462,14 @@ export function DescriptorSlide({
       data-intent={cm ? String(cm.intent) : undefined}
       data-copy={index === 0 && !headline && HEADLINES[(d as unknown as { id?: string }).id ?? '']?.[0] ? 'engine' : undefined}
       data-bleed={cm?.bleed ? 'true' : undefined}
-      style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: surface }}
+      style={{
+        position: 'absolute',
+        inset: 0,
+        overflow: 'hidden',
+        // One writer at a time: a chosen background replaces the record's ground
+        // outright, and removing it restores the record's ground untouched.
+        ...(background ? background : { background: surface }),
+      }}
     >
       {d.surface.kind === 'cloth' ? (
         <ClothGround W={W} H={H} tint={d.surface.from} base={d.surface.base} typeZone={d.surface.typeZone} deviceZone={d.surface.deviceZone} />

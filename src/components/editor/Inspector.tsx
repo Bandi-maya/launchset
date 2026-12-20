@@ -9,6 +9,9 @@ import { LayoutSchematic } from '../create/LayoutSchematic'
 import { paletteFromImage } from '../../lib/image'
 import { TemplateSlide } from '../templates/TemplateSlide'
 import type { Template } from '../../data/templates'
+import { BACKGROUND_PRESETS, backgroundFor } from '../../lib/background'
+import { DESCRIPTORS } from '../../data/descriptors'
+import { DescriptorSlide } from '../templates/DescriptorSlide'
 
 type Tab = 'layout' | 'theme' | 'text' | 'layers'
 
@@ -287,6 +290,55 @@ export function Inspector({
                 <span className="text-[11.5px] text-[#475569]">Gradient</span>
                 <Switch checked={doc.gradient} onChange={(v) => onDoc({ gradient: v })} label="Gradient background" />
               </div>
+            </Section>
+            {doc.templateId && DESCRIPTORS[doc.templateId] ? (
+                <Section title="Background" hint={doc.background ? 'your choice' : "the template's"}>
+                  <div className="grid grid-cols-4 gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => onDoc({ background: undefined })}
+                      aria-label="Reset to the template's ground"
+                      className={cn(
+                        'relative overflow-hidden rounded-md border text-[9px] font-medium',
+                        !doc.background ? 'border-[#2563eb] ring-1 ring-[#2563eb]' : 'border-[#e2e8f0]',
+                      )}
+                      style={{ aspectRatio: '0.46' }}
+                    >
+                      <span className="absolute inset-x-0 bottom-0 bg-white/85 py-0.5 text-center text-[#0f172a]">Template</span>
+                    </button>
+                    {BACKGROUND_PRESETS.map((p) => (
+                      <button
+                        key={p.name}
+                        type="button"
+                        onClick={() => onDoc({ background: { preset: p.name } })}
+                        aria-label={`Background ${p.name}`}
+                        className={cn(
+                          'relative overflow-hidden rounded-md border',
+                          doc.background?.preset === p.name ? 'border-[#2563eb] ring-1 ring-[#2563eb]' : 'border-[#e2e8f0]',
+                        )}
+                        style={{ aspectRatio: '0.46' }}
+                      >
+                        <span style={{ position: 'absolute', inset: 0, transform: 'scale(0.14)', transformOrigin: 'top left', width: 1320 / 0.14, height: 2868 / 0.14 }}>
+                          <DescriptorSlide
+                            d={DESCRIPTORS[doc.templateId as string]}
+                            index={0}
+                            W={1320}
+                            H={2868}
+                            background={backgroundFor(p.name, 0, 1)}
+                          />
+                        </span>
+                        <span className="absolute inset-x-0 bottom-0 bg-white/85 py-0.5 text-center text-[9px] font-medium text-[#0f172a]">
+                          {p.name}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                  <p className="mt-1.5 text-[10px] leading-snug text-[#64748b]">
+                    A chosen background replaces the template's ground. The grain in some presets shifts the colour a
+                    few levels, which is the preset, not a fault. Reset returns to what the template was drawn with.
+                  </p>
+                </Section>
+              ) : null}
               <div className="mt-2.5 flex items-baseline justify-between">
                 <span className="text-[11.5px] text-[#475569]">Image behind the composition</span>
                 {screen.bgImageId ? (
@@ -335,7 +387,6 @@ export function Inspector({
                   />
                 </div>
               ) : null}
-            </Section>
 
             <Section title="This screen">
               <label className="mb-1.5 flex h-8 w-full cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-[#e2e8f0] text-[11px] font-medium text-[#334155] hover:border-[#cbd5e1]">

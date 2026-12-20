@@ -1,0 +1,550 @@
+{
+  "version": 1,
+  "note": "Twelve launchset background presets. Data only: pass one of these .stack objects to render(). Authored against the 1320x2868 design space. Glow x/y are in surface space (0..1 across the whole virtual surface, see continuity.span); glow r is a fraction of the card width. Grain lifts a ground by about opacity*255/2, so Paper and Ink declare a base a few levels away from the colour they render as.",
+  "presets": [
+    {
+      "id": "paper",
+      "name": "Paper",
+      "tone": "light",
+      "note": "Warm off-white with a fine grain. The default light ground.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "solid",
+            "color": "#FAF7F0"
+          }
+        ],
+        "texture": {
+          "type": "grain",
+          "opacity": 0.06,
+          "scale": 0.19,
+          "seed": 11
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.35,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "tone": "dark",
+      "note": "Near-black with grain. Reads as a photograph of paper, not a fill.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "solid",
+            "color": "#060708"
+          }
+        ],
+        "texture": {
+          "type": "grain",
+          "opacity": 0.055,
+          "scale": 0.19,
+          "seed": 5
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.35,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "tone": "light",
+      "note": "True white with a whisper of noise so it does not look like #FFFFFF.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "solid",
+            "color": "#FFFFFF"
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 3
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.35,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "tone": "dark",
+      "note": "Cool graphite falling into black. The ground continues down the set.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "linear",
+            "angle": 168,
+            "stops": [
+              {
+                "color": "#0E1317",
+                "at": 0
+              },
+              {
+                "color": "#2B343D",
+                "at": 52
+              },
+              {
+                "color": "#10161B",
+                "at": 100
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 21
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.6,
+          "travel": {
+            "x": 0,
+            "y": 1
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "tone": "light",
+      "note": "Warm cream into a low peach band. Safe behind a screenshot on white.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "linear",
+            "angle": 174,
+            "stops": [
+              {
+                "color": "#FFF7EE",
+                "at": 0
+              },
+              {
+                "color": "#FFE9D6",
+                "at": 58
+              },
+              {
+                "color": "#F8DCC6",
+                "at": 100
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 33
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.6,
+          "travel": {
+            "x": 0,
+            "y": 1
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "tone": "dark",
+      "note": "One large terracotta bloom off the top left over umber.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "radial",
+            "base": "#1A0F0B",
+            "x": 0.36,
+            "y": 0.3,
+            "r": 1.05,
+            "color": "#C2633A",
+            "strength": 0.9
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 41
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "tone": "dark",
+      "note": "Four warm glows over umber. Reads as a lit surface, not a gradient.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "mesh",
+            "base": "#140B08",
+            "glows": [
+              {
+                "x": 0.22,
+                "y": 0.16,
+                "r": 0.95,
+                "color": "#FF7A3D",
+                "strength": 0.72
+              },
+              {
+                "x": 0.68,
+                "y": 0.42,
+                "r": 1.25,
+                "color": "#C13B2A",
+                "strength": 0.6
+              },
+              {
+                "x": 0.38,
+                "y": 0.68,
+                "r": 0.85,
+                "color": "#7A2418",
+                "strength": 0.85
+              },
+              {
+                "x": 0.86,
+                "y": 0.82,
+                "r": 1.1,
+                "color": "#FFB25E",
+                "strength": 0.4
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 51
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "tone": "dark",
+      "note": "Cold blue with a cyan bloom. The safe dark default for product shots.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "mesh",
+            "base": "#071019",
+            "glows": [
+              {
+                "x": 0.2,
+                "y": 0.24,
+                "r": 1.1,
+                "color": "#2E7FB8",
+                "strength": 0.6
+              },
+              {
+                "x": 0.6,
+                "y": 0.14,
+                "r": 0.8,
+                "color": "#43C6D8",
+                "strength": 0.45
+              },
+              {
+                "x": 0.44,
+                "y": 0.56,
+                "r": 1.35,
+                "color": "#1B3B63",
+                "strength": 0.9
+              },
+              {
+                "x": 0.82,
+                "y": 0.74,
+                "r": 0.95,
+                "color": "#8FE3F0",
+                "strength": 0.3
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 61
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "tone": "dark",
+      "note": "Deep green with a lime bloom low in the frame.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "mesh",
+            "base": "#08110C",
+            "glows": [
+              {
+                "x": 0.3,
+                "y": 0.2,
+                "r": 1.0,
+                "color": "#3E7A4E",
+                "strength": 0.6
+              },
+              {
+                "x": 0.74,
+                "y": 0.38,
+                "r": 1.2,
+                "color": "#1E4A34",
+                "strength": 0.85
+              },
+              {
+                "x": 0.46,
+                "y": 0.66,
+                "r": 0.9,
+                "color": "#9BCB5A",
+                "strength": 0.42
+              },
+              {
+                "x": 0.9,
+                "y": 0.2,
+                "r": 0.7,
+                "color": "#D6E8A8",
+                "strength": 0.22
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 71
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "nocturne",
+      "name": "Nocturne",
+      "tone": "dark",
+      "note": "Indigo and steel. Cool, quiet, keeps white type at full contrast.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "mesh",
+            "base": "#0A0B14",
+            "glows": [
+              {
+                "x": 0.18,
+                "y": 0.14,
+                "r": 1.05,
+                "color": "#2B3A8C",
+                "strength": 0.62
+              },
+              {
+                "x": 0.72,
+                "y": 0.3,
+                "r": 1.15,
+                "color": "#121A3A",
+                "strength": 0.9
+              },
+              {
+                "x": 0.4,
+                "y": 0.62,
+                "r": 0.95,
+                "color": "#5B6BE0",
+                "strength": 0.38
+              },
+              {
+                "x": 0.88,
+                "y": 0.8,
+                "r": 0.8,
+                "color": "#9AA7F0",
+                "strength": 0.2
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 81
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "tone": "light",
+      "note": "Warm linen with soft light blooms. The light counterpart to Ember.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "mesh",
+            "base": "#E9DFCF",
+            "glows": [
+              {
+                "x": 0.24,
+                "y": 0.18,
+                "r": 1.1,
+                "color": "#FFF6E6",
+                "strength": 0.9
+              },
+              {
+                "x": 0.7,
+                "y": 0.36,
+                "r": 1.2,
+                "color": "#D9C4A6",
+                "strength": 0.5
+              },
+              {
+                "x": 0.4,
+                "y": 0.64,
+                "r": 1.0,
+                "color": "#F7EEDF",
+                "strength": 0.7
+              },
+              {
+                "x": 0.88,
+                "y": 0.84,
+                "r": 0.9,
+                "color": "#CBB79A",
+                "strength": 0.45
+              }
+            ]
+          }
+        ],
+        "texture": {
+          "type": "noise",
+          "opacity": 0.01,
+          "scale": 0.16667,
+          "seed": 91
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.5,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete",
+      "tone": "light",
+      "note": "Grey with a 16-column grid. For screenshots of tables, specs and dashboards.",
+      "stack": {
+        "version": 1,
+        "layers": [
+          {
+            "type": "solid",
+            "color": "#C9C9C6"
+          }
+        ],
+        "texture": {
+          "type": "grid",
+          "opacity": 0.06,
+          "cell": 0.0625,
+          "line": 0.0015,
+          "color": "rgba(20, 22, 24, 1)"
+        },
+        "continuity": {
+          "mode": "pan",
+          "span": 1.35,
+          "travel": {
+            "x": 1,
+            "y": 0.35
+          },
+          "ease": "smoothstep"
+        }
+      }
+    }
+  ]
+}

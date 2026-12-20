@@ -9,6 +9,7 @@ import { ScreenLayers } from './Layers'
 import { deviceRatio, frameForFormat, type Frame } from '../../data/frames'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
+import { backgroundFor } from '../../lib/background'
 
 export interface ScreenCanvasProps {
   doc: Doc
@@ -875,6 +876,7 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
           H={H}
           image={image?.dataUrl}
           headline={screen.headline?.trim() ? screen.headline : undefined}
+          background={doc.background ? backgroundFor(doc.background.preset, index, total) : null}
         />
       </div>
     )
