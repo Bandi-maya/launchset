@@ -34,7 +34,9 @@ export function VideoStudio({
   const [stageScreen, setStageScreen] = useState(0)
   const cancelRef = useRef(false)
 
-  const format = FORMAT_BY_ID[formatId]
+  // A format id this build does not know must not become an undefined format that
+  // is read for its width later.
+  const format = FORMAT_BY_ID[formatId] ?? FORMAT_BY_ID['ios-69']
 
   const shootFrames = async (): Promise<HTMLImageElement[]> => {
     const shots: HTMLImageElement[] = []

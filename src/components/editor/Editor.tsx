@@ -202,7 +202,10 @@ export function Editor({ onExit }: { onExit: () => void }) {
     setExportState({ running: true, done: 0, total, label: 'Preparing the renderer…', results: [], error: null })
     try {
       for (const fid of formatIds) {
+        // A saved project can name a format this build no longer has. Skipping it
+        // is right; reading .short off undefined would take the whole export down.
         const fmt = FORMAT_BY_ID[fid]
+        if (!fmt) continue
         for (const index of indices) {
           setExportState((s) => ({
             ...s,
