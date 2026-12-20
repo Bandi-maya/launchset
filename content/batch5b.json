@@ -1,0 +1,110 @@
+{
+ "schemaVersion": "1.0",
+ "batch": "5b",
+ "revision": "re-derived on the correction that a 3:4 source keeps its full height and loses width, so no height is added. 91 becomes a record with a crop window; 70 becomes a vector composition with no photograph at all",
+ "templates": 2,
+ "templates_list": [
+  {
+   "id": 70,
+   "name": "Split Duotone",
+   "archetype": "A5",
+   "groundKind": "vector, not a photograph",
+   "what": "two flat ink fields with a ridge between them, drawn against the 9:19.5 frame rather than cropped from the 3:4 one",
+   "whyACropCannotFixIt": "the split is a shape, not a photograph. The 3:4 frame shows the diagonal between two points; a 61.5 percent width slice changes which part of that diagonal is in frame, so the split no longer meets the corners it was drawn to meet",
+   "card9x19p5": {
+    "fields": [
+     {
+      "role": "upper",
+      "colour": "measured off the reference upper field",
+      "fill": "flat"
+     },
+     {
+      "role": "lower",
+      "colour": "measured off the reference lower field",
+      "fill": "flat"
+     }
+    ],
+    "split": {
+     "from": [
+      0.0,
+      0.78
+     ],
+     "to": [
+      1.0,
+      0.36
+     ],
+     "note": "the reference's angle carried into the 9:19.5 frame. The diagonal is drawn, so it can be placed exactly where the frame needs it rather than where the old crop left it"
+    },
+    "ridge": {
+     "path": "a polyline following the split from x 0 to x 1, sitting on the split line so the crest meets the ink boundary",
+     "note": "the ridge is a shape, so it is drawn to the split rather than re-aimed from a photograph"
+    },
+    "typeBlock": {
+     "x": 0.07,
+     "y": 0.08,
+     "w": 0.4,
+     "h": 0.12,
+     "note": "above the split, never crossing the ink boundary"
+    },
+    "device": {
+     "cx": 0.5,
+     "topEdgeScreen": 0.42,
+     "heightFrac": 0.64,
+     "widthFrac": 0.642,
+     "note": "anchored at the top of the lower ink field, cut by the bottom edge"
+    },
+    "cap": {
+     "px1320x2868": 211.2,
+     "source": "ink pass inside the declared type block on the reference"
+    },
+    "treatment": {
+     "type": "none",
+     "why": "the type sits on the flat upper field, which is one ink, so contrast is the ink against the type and needs no wash"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "cost": "one design pass. No image pass: there is no photograph"
+  },
+  {
+   "id": 91,
+   "name": "Over the Photo",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "what": "a re-crop of the 3:4 original, which is possible because the crop keeps the full height and takes 61.5 percent of the width",
+   "whyACropCannotFixIt": null,
+   "card9x19p5": {
+    "cropWindow": {
+     "x": 0.1923,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width. The horizon stays at its reference fraction because no height is added; the frame loses width, so the question is whether the slice still holds the mountain and the river rather than whether the sky or river grows"
+    },
+    "horizon": "0.45 of the card, unchanged from the reference",
+    "typeBlock": {
+     "x": 0.07,
+     "y": 0.14,
+     "w": 0.72,
+     "h": 0.26,
+     "note": "over the sky, clear of the horizon"
+    },
+    "device": null,
+    "cap": {
+     "px1320x2868": 220.0,
+     "source": "ink pass inside the declared type block on the reference"
+    },
+    "treatment": {
+     "type": "scrim",
+     "colour": "the sky's own tone",
+     "alpha": 0.35,
+     "requiredRatio": 3.0,
+     "why": "the sky is the lightest part of the photograph and the type sits on it. A light wash of the sky's own tone at 0.35 holds the type without flattening the image; the design pass should confirm it against the actual crop"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "cost": "one design pass to check the slice holds the subject. No image pass unless the design pass says the slice cuts the river"
+  }
+ ]
+}

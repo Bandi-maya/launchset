@@ -526,5 +526,77 @@
   "name": "Vacancy",
   "space": "1320x2868, 9:19.5",
   "archetype": "A4"
+ },
+ "bloom": {
+  "id": 2,
+  "name": "Bloom",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "loom": {
+  "id": 17,
+  "name": "Loom",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "veil": {
+  "id": 24,
+  "name": "Veil",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "plinth": {
+  "id": 27,
+  "name": "Plinth",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "table": {
+  "id": 31,
+  "name": "Flat Lay",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "arc-plate": {
+  "id": 69,
+  "name": "Arc Plate",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "canvas-outline": {
+  "id": 75,
+  "name": "Canvas Outline",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "press-sheet": {
+  "id": 80,
+  "name": "Press Sheet",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "between-words": {
+  "id": 94,
+  "name": "Between Words",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "block-shape": {
+  "id": 97,
+  "name": "Block Shape",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "split-duotone": {
+  "id": 70,
+  "name": "Split Duotone",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
+ },
+ "over-the-photo": {
+  "id": 91,
+  "name": "Over the Photo",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A5"
  }
 }

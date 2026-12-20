@@ -1,0 +1,659 @@
+{
+ "schemaVersion": "1.0",
+ "batch": "5a",
+ "what": "A5, the ten that are a re-crop. 70 Split Duotone and 91 Over the Photo are held back for a separate file because they need new compositions, not crops",
+ "archetype": "A5",
+ "templates": 10,
+ "cropRule": "the ground is a photograph, re-cropped to 9:19.5 and never stretched. A 3:4 source keeps its full height and 61.5 percent of its width, so the crop window is the full height and that width, moved to keep the subject and its light",
+ "deviceRule": "device and type follow A2 where the reference cut the device by an edge, A3 where the device sits inside the frame",
+ "templates_list": [
+  {
+   "id": 2,
+   "name": "Bloom",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": null,
+    "surface": "photograph, dark green canvas folds, full bleed",
+    "cropWindow": {
+     "x": 0.3223,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.63 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.63,
+     "top": 0.35,
+     "w": 0.501,
+     "h": 0.5
+    },
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.03,
+     "w": 0.56,
+     "h": 0.17
+    },
+    "lineBreaks": [
+     "Good food",
+     "a calmer you"
+    ]
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.63,
+     "topEdgeScreen": 0.24,
+     "topEdgeFrame": 0.23,
+     "heightFrac": 0.72,
+     "widthFrac": 0.722
+    },
+    "deviceRule": "A3",
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.03,
+     "w": 0.56,
+     "h": 0.073
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 96.8,
+     "px600x800": 44.0,
+     "source": "eye-read against the reference when the 1 to 26 descriptors were written, in the 600x800 space and scaled here. The ink pass gives a different number on this card and the eye read is the one that was checked against the reference"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 17,
+   "name": "Loom",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": null,
+    "surface": "photograph, warm interior with a hand, full bleed",
+    "cropWindow": {
+     "x": 0.2423,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.55 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.55,
+     "top": 0.225,
+     "w": 0.552,
+     "h": 0.55
+    },
+    "typeBlock": {
+     "x": 0.42,
+     "y": 0.12,
+     "w": 0.3,
+     "h": 0.16
+    },
+    "lineBreaks": [
+     "daily",
+     "journal"
+    ]
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.55,
+     "topEdgeScreen": 0.32,
+     "topEdgeFrame": 0.31,
+     "heightFrac": 0.64,
+     "widthFrac": 0.642
+    },
+    "deviceRule": "A3",
+    "typeBlock": {
+     "x": 0.42,
+     "y": 0.12,
+     "w": 0.3,
+     "h": 0.066
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 88.0,
+     "px600x800": 40.0,
+     "source": "eye-read against the reference when the 1 to 26 descriptors were written, in the 600x800 space and scaled here. The ink pass gives a different number on this card and the eye read is the one that was checked against the reference"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 24,
+   "name": "Veil",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": null,
+    "surface": "photograph, foggy city at dusk, full bleed",
+    "cropWindow": {
+     "x": 0.1923,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.5 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.5,
+     "top": 0.225,
+     "w": 0.552,
+     "h": 0.55
+    },
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.9,
+     "w": 0.9,
+     "h": 0.06
+    },
+    "lineBreaks": [
+     "EXPLORE",
+     "TRAVEL",
+     "BELONG"
+    ]
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.5,
+     "topEdgeScreen": 0.04,
+     "topEdgeFrame": 0.03,
+     "heightFrac": 0.82,
+     "widthFrac": 0.822
+    },
+    "deviceRule": "A3, type below",
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.9,
+     "w": 0.9,
+     "h": 0.06
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 44.0,
+     "px600x800": 20.0,
+     "source": "eye-read against the reference when the 1 to 26 descriptors were written, in the 600x800 space and scaled here. The ink pass gives a different number on this card and the eye read is the one that was checked against the reference"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 27,
+   "name": "Plinth",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "none",
+    "surface": "flat warm cream",
+    "cropWindow": {
+     "x": 0.2323,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.54 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.54,
+     "top": 0.25,
+     "w": 0.52,
+     "h": 0.71
+    },
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.054,
+     "w": 0.7,
+     "h": 0.158
+    },
+    "lineBreaks": [
+     "Your money.",
+     "A calmer you."
+    ]
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.54,
+     "topEdgeScreen": 0.252,
+     "topEdgeFrame": 0.242,
+     "heightFrac": 0.708,
+     "widthFrac": 0.71
+    },
+    "deviceRule": "A3",
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.054,
+     "w": 0.7,
+     "h": 0.075
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 99.0,
+     "px600x800": 45.0,
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 31,
+   "name": "Flat Lay",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": null,
+    "surface": "pale bleached wood, fine vertical grain, soft diagonal shadow at lower left",
+    "cropWindow": {
+     "x": 0.1823,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.49 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.49,
+     "top": 0.235,
+     "w": 0.68,
+     "h": 0.7
+    },
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.045,
+     "w": 0.6,
+     "h": 0.175
+    },
+    "lineBreaks": [
+     "Ideas,",
+     "organized."
+    ]
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.49,
+     "topEdgeScreen": 0.26,
+     "topEdgeFrame": 0.25,
+     "heightFrac": 0.7,
+     "widthFrac": 0.702
+    },
+    "deviceRule": "A3",
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.045,
+     "w": 0.6,
+     "h": 0.08
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 106.7,
+     "px600x800": 48.5,
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 69,
+   "name": "Arc Plate",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "metal plate texture, no named photo credit in the kit",
+    "surface": "grey plate, photographed, graduated lighter at the left to darker at the right with faint vertical striations",
+    "cropWindow": {
+     "x": 0.1843,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.492 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.492,
+     "top": 0.369,
+     "w": 0.354,
+     "h": 0.55
+    },
+    "typeBlock": {
+     "x": 0.202,
+     "y": 0.139,
+     "w": 0.588,
+     "h": 0.115
+    },
+    "lineBreaks": []
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.492,
+     "topEdgeScreen": 0.294,
+     "topEdgeFrame": 0.284,
+     "heightFrac": 0.666,
+     "widthFrac": 0.668
+    },
+    "deviceRule": "A3",
+    "typeBlock": {
+     "x": 0.202,
+     "y": 0.139,
+     "w": 0.588,
+     "h": 0.06
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 77.0,
+     "px600x800": 35.0,
+     "source": "hand-measured: the reference sets QUIET MONEY as two lines at the same cap, 77.0 in the 1320 space. The block ink pass gave 41.8, which is a small element in the block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 75,
+   "name": "Canvas Outline",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "canvas texture, no named photo credit in the kit",
+    "surface": "raw canvas, photographed, visible weave",
+    "cropWindow": {
+     "x": 0.2208,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.528 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.528,
+     "top": 0.417,
+     "w": 0.363,
+     "h": 0.562
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.133,
+     "w": 0.532,
+     "h": 0.187
+    },
+    "lineBreaks": []
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.528,
+     "topEdgeScreen": 0.35,
+     "topEdgeFrame": 0.34,
+     "heightFrac": 0.71,
+     "widthFrac": 0.712
+    },
+    "deviceRule": "A2",
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.133,
+     "w": 0.532,
+     "h": 0.06
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 171.6,
+     "px600x800": 78.0,
+     "source": "measured off the reference: the P's stem is 78px tall on the 600x800 reference, which is 0.130 of the card width and 171.6 on a 1320 card. The record carried 184, which is 7 percent high; the sheet reading of 0.118 is 10 percent low because the sheet is a downscale and loses the antialiased edge"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 80,
+   "name": "Press Sheet",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "paper texture, no named photo credit in the kit",
+    "surface": "a cream sheet laid on a warm grey surface, photographed, with a soft shadow along the sheet's edges; the sheet occupies about x 0.04 to 0.96 and y 0.045 to 0.965",
+    "cropWindow": {
+     "x": 0.1968,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.504 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.504,
+     "top": 0.447,
+     "w": 0.347,
+     "h": 0.532
+    },
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.109,
+     "w": 0.532,
+     "h": 0.193
+    },
+    "lineBreaks": []
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.504,
+     "topEdgeScreen": 0.332,
+     "topEdgeFrame": 0.322,
+     "heightFrac": 0.728,
+     "widthFrac": 0.73
+    },
+    "deviceRule": "A2",
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.109,
+     "w": 0.532,
+     "h": 0.06
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 156.2,
+     "px600x800": 71.0,
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 94,
+   "name": "Between Words",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "paper texture, no named photo credit in the kit",
+    "surface": "cream paper, flat, photographed",
+    "cropWindow": {
+     "x": 0.3846,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.756 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.756,
+     "top": 0.208,
+     "w": 0.481,
+     "h": 0.759
+    },
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.109,
+     "w": 0.419,
+     "h": 0.52
+    },
+    "lineBreaks": []
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.756,
+     "topEdgeScreen": 0.181,
+     "topEdgeFrame": 0.171,
+     "heightFrac": 0.739,
+     "widthFrac": 0.741
+    },
+    "deviceRule": "A3 beside",
+    "typeBlock": {
+     "x": 0.065,
+     "y": 0.109,
+     "w": 0.419,
+     "h": 0.06
+    },
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of the device"
+    },
+    "cap": {
+     "px1320x2868": 101.2,
+     "px600x800": 46.0,
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  },
+  {
+   "id": 97,
+   "name": "Block Shape",
+   "archetype": "A5",
+   "groundKind": "photograph",
+   "photo": {
+    "asset": "paper texture, no named photo credit in the kit",
+    "surface": "cream paper with one blue block printed on it, running from the left edge to about x 0.782 and from y 0.066 to 0.695",
+    "cropWindow": {
+     "x": 0.3698,
+     "y": 0.0,
+     "w": 0.6154,
+     "h": 1.0,
+     "note": "the full height and 61.5 percent of the width, centred on the device's centre at 0.677 so the subject and its light stay in the frame. Re-cropped, never stretched"
+    }
+   },
+   "source3x4": {
+    "device": {
+     "cx": 0.677,
+     "top": 0.206,
+     "w": 0.339,
+     "h": 0.507
+    },
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.15,
+     "w": 0.42,
+     "h": 0.22,
+     "correction": "the earlier block sat on the phone's screen; the headline is KEEP TIME in white on the blue block"
+    },
+    "lineBreaks": []
+   },
+   "card9x19p5": {
+    "device": {
+     "cx": 0.677,
+     "topEdgeScreen": 0.206,
+     "topEdgeFrame": 0.196,
+     "heightFrac": 0.714,
+     "widthFrac": 0.716
+    },
+    "deviceRule": "A3 beside",
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.15,
+     "w": 0.42,
+     "h": 0.096
+    },
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "band",
+     "colour": "#243F8E",
+     "alpha": 1.0,
+     "requiredRatio": 3.0,
+     "why": "the type is white on a solid blue block measured at #243F8E, which runs from x 0.00 to 0.78 and y 0.07 to 0.75. The block is the treatment: a band, which is a scrim at full alpha in a colour that is not the ground. The band is a shape with hard edges at x 0.00 to 0.78 and y 0.07 to 0.75: it is drawn as a block, not as a wash, because a wash would soften an edge the reference keeps sharp",
+     "bounds": {
+      "x0": 0.0,
+      "x1": 0.78,
+      "y0": 0.07,
+      "y1": 0.75
+     },
+     "edges": "hard"
+    },
+    "cap": {
+     "px1320x2868": 127.6,
+     "px600x800": 58.0,
+     "source": "measured off the reference: KEEP and TIME are 58px tall on the 600x800 reference, 0.0967 of the card width, 127.6 on a 1320 card. This agrees with the 0.0964 read off the contact sheet to within a third of a percent"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "needs": null,
+   "cost": "a re-crop, no new composition"
+  }
+ ],
+ "capNote": "every cap names its instrument. 75 and 97 are measured off the reference in the 1320 space; 2, 17 and 24 carry the eye-read descriptor numbers; the rest are the block ink pass"
+}
