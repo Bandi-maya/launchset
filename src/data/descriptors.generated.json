@@ -4575,8 +4575,10 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#B9B3A8"
+   "kind": "ground",
+   "from": "#D2C2AC",
+   "photo": "13.jpg",
+   "gradeFilter": "none"
   },
   "roles": {
    "base": "#B9B3A8",
