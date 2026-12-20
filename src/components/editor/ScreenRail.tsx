@@ -11,7 +11,10 @@ export function ScreenRail({
   format,
   images,
   selection,
+  alsoSelected = [],
   onSelect,
+  onSelectToggle,
+  onSelectRange,
   onAdd,
   onDuplicate,
   onRemove,
@@ -24,7 +27,11 @@ export function ScreenRail({
   format: Format
   images: Record<string, ImageMeta>
   selection: number
+  /** Slides selected besides the primary one, for a paste across several. */
+  alsoSelected?: number[]
   onSelect: (i: number) => void
+  onSelectToggle?: (i: number) => void
+  onSelectRange?: (i: number) => void
   onAdd: () => void
   onDuplicate: (i: number) => void
   onRemove: (i: number) => void
@@ -111,8 +118,27 @@ export function ScreenRail({
       />
     )
 
+  /**
+   * Click selects one slide. Shift extends the range from it, Cmd/Ctrl adds or
+   * removes one slide, so a single paste can cover several slides at once.
+   */
+  const pick = (e: React.MouseEvent, i: number) => {
+    if (e.shiftKey && onSelectRange) {
+      e.preventDefault()
+      onSelectRange(i)
+      return
+    }
+    if ((e.metaKey || e.ctrlKey) && onSelectToggle) {
+      e.preventDefault()
+      onSelectToggle(i)
+      return
+    }
+    onSelect(i)
+  }
+
   const item = (screen: Doc['screens'][number], i: number) => {
     const selected = i === selection
+    const multi = !selected && alsoSelected.includes(i)
     const isDragging = dragFrom.current === i
 
     if (variant === 'strip') {
@@ -121,12 +147,12 @@ export function ScreenRail({
           key={screen.id}
           data-screen-item
           data-index={i}
-          onClick={() => onSelect(i)}
+          onClick={(e) => pick(e, i)}
           aria-label={`Screen ${i + 1}`}
           aria-current={selected ? 'true' : undefined}
           className={cn(
             'relative flex shrink-0 flex-col items-center gap-1 rounded-lg p-1 transition-colors',
-            selected ? 'bg-[#eff6ff]' : 'hover:bg-[#f1f5f9]',
+            selected ? 'bg-[#eff6ff]' : multi ? 'bg-[#f5f9ff]' : 'hover:bg-[#f1f5f9]',
           )}
         >
           <span className={cn('rounded-[5px] p-[2px]', selected ? 'bg-[#2563eb]' : 'bg-transparent')}>
@@ -146,7 +172,11 @@ export function ScreenRail({
         data-index={i}
         className={cn(
           'group relative flex items-center gap-2 rounded-xl border p-1.5 transition-colors',
-          selected ? 'border-[#2563eb] bg-[#eff6ff]' : 'border-transparent hover:border-[#e2e8f0] hover:bg-white',
+          selected
+            ? 'border-[#2563eb] bg-[#eff6ff]'
+            : multi
+              ? 'border-[#bfdbfe] bg-[#f5f9ff]'
+              : 'border-transparent hover:border-[#e2e8f0] hover:bg-white',
           isDragging && 'opacity-50',
         )}
       >
@@ -158,7 +188,7 @@ export function ScreenRail({
           <GripVertical size={13} aria-hidden />
         </button>
         <button
-          onClick={() => onSelect(i)}
+          onClick={(e) => pick(e, i)}
           aria-label={`Screen ${i + 1}`}
           aria-current={selected ? 'true' : undefined}
           className="flex min-w-0 flex-1 items-center gap-2 text-left"

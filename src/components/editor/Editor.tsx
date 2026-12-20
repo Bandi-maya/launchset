@@ -42,6 +42,9 @@ import {
 } from './ExportDialog'
 import { download, rasterise, verifyPng, zipFiles } from '../../lib/export'
 import { slug } from '../../lib/project'
+import { ShortcutsPanel } from './ShortcutsPanel'
+import { EMPTY_SELECTION, selectionSize, type ObjectMove, type ObjectSelection } from '../../lib/objects'
+import { cloneElements, cloneLayers, readClip, writeClip } from '../../lib/clipboard'
 
 function useWidth(): number {
   const [width, setWidth] = useState(typeof window === 'undefined' ? 1440 : window.innerWidth)
@@ -76,7 +79,8 @@ export function Editor({ onExit }: { onExit: () => void }) {
   const [stage, setStage] = useState<{ formatId: FormatId; index: number; headline?: string } | null>(null)
   const stageResolve = useRef<(() => void) | null>(null)
   const [sheet, setSheet] = useState<'screens' | 'design'>('design')
-  const [selectedLayerId, setSelectedLayerId] = useState<string | null>(null)
+  const [selection, setSelection] = useState<ObjectSelection>(EMPTY_SELECTION)
+  const [shortcutsOpen, setShortcutsOpen] = useState(false)
   const [selectedPart, setSelectedPart] = useState<string | null>(null)
   const klass = format.kind === 'tablet' ? 'tablet' : format.kind === 'phone' ? 'phone' : 'desktop'
   const directions =
@@ -119,22 +123,283 @@ export function Editor({ onExit }: { onExit: () => void }) {
     [screen, store, localeCode, doc],
   )
 
+  // A selection only survives while the objects it names exist on this slide.
+  const liveSelection: ObjectSelection = {
+    elements: (screen?.elements ?? []).filter((el) => selection.elements.includes(el.id)).map((el) => el.id),
+    layers: (screen?.layers ?? []).filter((l) => selection.layers.includes(l.id)).map((l) => l.id),
+  }
+  const selectedLayerId = liveSelection.layers[0] ?? null
+  const selectionCount = selectionSize(liveSelection)
+
+  // Moving to another slide drops the selection: the objects it names are not there.
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null
-      const typing = target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'z') {
+    setSelection(EMPTY_SELECTION)
+  }, [screen?.id])
+
+  /** The slides an action covers: the one on screen plus anything multi-selected in the rail. */
+  const targetIndices = useCallback(() => {
+    const primary = Math.min(store.selection, doc.screens.length - 1)
+    return Array.from(new Set([primary, ...store.alsoSelected]))
+      .filter((i) => i >= 0 && i < doc.screens.length)
+      .sort((a, b) => a - b)
+  }, [doc.screens.length, store.selection, store.alsoSelected])
+
+  const copySelection = useCallback(() => {
+    if (!screen) return false
+    const els = (screen.elements ?? []).filter((el) => liveSelection.elements.includes(el.id))
+    const lys = (screen.layers ?? []).filter((l) => liveSelection.layers.includes(l.id))
+    if (!els.length && !lys.length) return false
+    writeClip({ elements: els, layers: lys, from: store.selection })
+    return true
+  }, [screen, liveSelection.elements, liveSelection.layers, store.selection])
+
+  const deleteSelection = useCallback(() => {
+    if (!screen || !selectionCount) return
+    const patch: Partial<ScreenDoc> = {}
+    if (liveSelection.elements.length) {
+      patch.elements = (screen.elements ?? []).filter((el) => !liveSelection.elements.includes(el.id))
+    }
+    if (liveSelection.layers.length) {
+      patch.layers = (screen.layers ?? []).filter((l) => !liveSelection.layers.includes(l.id))
+    }
+    patchScreen(patch)
+    setSelection(EMPTY_SELECTION)
+  }, [screen, liveSelection.elements, liveSelection.layers, selectionCount, patchScreen])
+
+  /**
+   * Paste onto every selected slide at once. The objects keep their fractions of
+   * the card, so the copy lands where it sat on the slide it came from. A slide
+   * with no objects of its own is drawn by its template and is skipped rather
+   * than converted: writing one object onto it would replace the composition.
+   */
+  const pasteClipboard = useCallback(() => {
+    const clip = readClip()
+    if (!clip) {
+      toast('Nothing copied yet. Select an object and press Cmd/Ctrl + C.', 'default')
+      return
+    }
+    const patches = new Map<string, Partial<ScreenDoc>>()
+    const firstNew: ObjectSelection = { elements: [], layers: [] }
+    let slides = 0
+    let objects = 0
+    let skipped = 0
+    for (const i of targetIndices()) {
+      const target = doc.screens[i]
+      if (!target) continue
+      const canTakeElements = clip.elements.length > 0 && (target.elements?.length ?? 0) > 0
+      if (clip.elements.length && !canTakeElements && !clip.layers.length) {
+        skipped += 1
+        continue
+      }
+      const patch: Partial<ScreenDoc> = {}
+      if (canTakeElements) {
+        const copies = cloneElements(clip.elements)
+        patch.elements = [...(target.elements ?? []), ...copies]
+        objects += copies.length
+        if (i === store.selection) firstNew.elements = copies.map((c) => c.id)
+      }
+      if (clip.layers.length) {
+        const copies = cloneLayers(clip.layers)
+        patch.layers = [...(target.layers ?? []), ...copies]
+        objects += copies.length
+        if (i === store.selection) firstNew.layers = copies.map((c) => c.id)
+      }
+      patches.set(target.id, patch)
+      slides += 1
+    }
+    if (!patches.size) {
+      toast('This slide is drawn by its template, so there is no object layer to paste onto.', 'default')
+      return
+    }
+    store.updateScreens([...patches.keys()], (s) => patches.get(s.id) ?? {})
+    setSelection(firstNew)
+    toast(
+      slides > 1
+        ? `Pasted ${objects} object${objects === 1 ? '' : 's'} onto ${slides} slides`
+        : `Pasted ${objects} object${objects === 1 ? '' : 's'}`,
+      'success',
+    )
+    if (skipped) toast(`${skipped} slide${skipped === 1 ? '' : 's'} skipped: drawn by a template.`, 'default')
+  }, [doc.screens, store, targetIndices, toast])
+
+  const duplicateSelection = useCallback(() => {
+    if (!screen) return
+    if (!selectionCount) {
+      store.duplicateScreen(screen.id)
+      return
+    }
+    const offset = 0.02
+    const patch: Partial<ScreenDoc> = {}
+    const fresh: ObjectSelection = { elements: [], layers: [] }
+    if (liveSelection.elements.length) {
+      const copies = cloneElements((screen.elements ?? []).filter((el) => liveSelection.elements.includes(el.id))).map(
+        (el) => ({
+          ...el,
+          x: Math.min(1 - el.w, el.x + offset),
+          y: Math.min(1 - el.h, el.y + offset),
+        }),
+      )
+      patch.elements = [...(screen.elements ?? []), ...copies]
+      fresh.elements = copies.map((c) => c.id)
+    }
+    if (liveSelection.layers.length) {
+      const copies = cloneLayers((screen.layers ?? []).filter((l) => liveSelection.layers.includes(l.id))).map((l) => ({
+        ...l,
+        x: Math.min(0.98, l.x + offset),
+        y: Math.min(0.98, l.y + offset),
+      }))
+      patch.layers = [...(screen.layers ?? []), ...copies]
+      fresh.layers = copies.map((c) => c.id)
+    }
+    patchScreen(patch)
+    setSelection(fresh)
+  }, [screen, liveSelection.elements, liveSelection.layers, selectionCount, patchScreen, store])
+
+  const nudgeSelection = useCallback(
+    (dxPx: number, dyPx: number) => {
+      if (!screen || !selectionCount) return
+      const dx = dxPx / format.w
+      const dy = dyPx / format.h
+      const patch: Partial<ScreenDoc> = {}
+      if (liveSelection.elements.length) {
+        patch.elements = (screen.elements ?? []).map((el) =>
+          liveSelection.elements.includes(el.id) ? { ...el, x: el.x + dx, y: el.y + dy, touched: true } : el,
+        )
+      }
+      if (liveSelection.layers.length) {
+        patch.layers = (screen.layers ?? []).map((l) =>
+          liveSelection.layers.includes(l.id)
+            ? { ...l, x: Math.max(0, Math.min(0.98, l.x + dx)), y: Math.max(0, Math.min(0.98, l.y + dy)) }
+            : l,
+        )
+      }
+      patchScreen(patch, `nudge:${liveSelection.elements.join(',')}|${liveSelection.layers.join(',')}`)
+    },
+    [screen, liveSelection.elements, liveSelection.layers, selectionCount, patchScreen, format.w, format.h],
+  )
+
+  const selectAllOnSlide = useCallback(() => {
+    if (!screen) return
+    setSelection({
+      elements: (screen.elements ?? []).map((el) => el.id),
+      layers: (screen.layers ?? []).map((l) => l.id),
+    })
+  }, [screen])
+
+  /**
+   * A drag hands back where each moving object should sit. Only the objects the
+   * drag named are touched, and one coalesce key per drag keeps the whole
+   * gesture as a single undo step.
+   */
+  const moveObjects = useCallback(
+    (next: ObjectMove, key: string) => {
+      if (!screen) return
+      const patch: Partial<ScreenDoc> = {}
+      if (next.elements.length) {
+        const byId = new Map(next.elements.map((m) => [m.id, m]))
+        patch.elements = (screen.elements ?? []).map((el) => {
+          const move = byId.get(el.id)
+          return move ? { ...el, x: move.x, y: move.y, touched: true } : el
+        })
+      }
+      if (next.layers.length) {
+        const byId = new Map(next.layers.map((m) => [m.id, m]))
+        patch.layers = (screen.layers ?? []).map((l) => {
+          const move = byId.get(l.id)
+          return move ? { ...l, x: move.x, y: move.y } : l
+        })
+      }
+      patchScreen(patch, key)
+    },
+    [screen, patchScreen],
+  )
+
+  /**
+   * One key handler for the editor. It reads the latest render through a ref so
+   * the listener is bound once: a re-render during a drag must not leave a
+   * handler holding a stale slide or a stale selection.
+   */
+  const keyHandler = (e: KeyboardEvent) => {
+    const target = e.target as HTMLElement | null
+    const typing = !!target && (/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName) || target.isContentEditable)
+    const mod = e.metaKey || e.ctrlKey
+    const key = e.key.toLowerCase()
+
+    if (mod && key === 'z') {
+      e.preventDefault()
+      if (e.shiftKey) store.redo()
+      else store.undo()
+      return
+    }
+    if (mod && key === 'y') {
+      e.preventDefault()
+      store.redo()
+      return
+    }
+    if (mod && key === 'e') {
+      e.preventDefault()
+      setExportOpen(true)
+      return
+    }
+    if (typing) return
+    if (exportOpen || shortcutsOpen) {
+      if (e.key === 'Escape') setShortcutsOpen(false)
+      return
+    }
+    if (e.key === '?') {
+      e.preventDefault()
+      setShortcutsOpen(true)
+      return
+    }
+    if (e.key === 'Escape') {
+      if (selectionCount) {
         e.preventDefault()
-        if (e.shiftKey) store.redo()
-        else store.undo()
+        setSelection(EMPTY_SELECTION)
+      }
+      return
+    }
+    if (mod && key === 'a') {
+      e.preventDefault()
+      selectAllOnSlide()
+      return
+    }
+    if (mod && key === 'c') {
+      e.preventDefault()
+      if (copySelection()) toast('Copied', 'success')
+      return
+    }
+    if (mod && key === 'x') {
+      e.preventDefault()
+      if (copySelection()) deleteSelection()
+      return
+    }
+    if (mod && key === 'v') {
+      e.preventDefault()
+      pasteClipboard()
+      return
+    }
+    if (mod && key === 'd') {
+      e.preventDefault()
+      duplicateSelection()
+      return
+    }
+    if (e.key === 'Delete' || e.key === 'Backspace') {
+      if (selectionCount) {
+        e.preventDefault()
+        deleteSelection()
+      }
+      return
+    }
+    if (e.key.startsWith('Arrow')) {
+      if (selectionCount) {
+        e.preventDefault()
+        const step = e.shiftKey ? 10 : 1
+        if (e.key === 'ArrowLeft') nudgeSelection(-step, 0)
+        if (e.key === 'ArrowRight') nudgeSelection(step, 0)
+        if (e.key === 'ArrowUp') nudgeSelection(0, -step)
+        if (e.key === 'ArrowDown') nudgeSelection(0, step)
         return
       }
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'e') {
-        e.preventDefault()
-        setExportOpen(true)
-        return
-      }
-      if (typing) return
       if (e.key === 'ArrowRight') {
         e.preventDefault()
         store.select(Math.min(doc.screens.length - 1, store.selection + 1))
@@ -144,9 +409,16 @@ export function Editor({ onExit }: { onExit: () => void }) {
         store.select(Math.max(0, store.selection - 1))
       }
     }
+  }
+
+  const keyRef = useRef(keyHandler)
+  keyRef.current = keyHandler
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => keyRef.current(e)
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [doc?.screens.length, store])
+  }, [])
 
   /**
    * One file, rendered off-screen and then read back.
@@ -348,7 +620,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
         toast('Screen reset to the set', 'success')
       }}
       selectedLayerId={selectedLayerId}
-      onSelectLayer={setSelectedLayerId}
+      onSelectLayer={(id) => setSelection(id ? { elements: [], layers: [id] } : EMPTY_SELECTION)}
       template={template}
       onSelect={store.select}
       selectedPart={selectedPart}
@@ -661,17 +933,18 @@ export function Editor({ onExit }: { onExit: () => void }) {
             images={store.images as Record<string, ImageMeta>}
             selection={selected}
             canvasRef={canvasRef}
-            selectedLayerId={selectedLayerId}
-            onSelectLayer={setSelectedLayerId}
-            onMoveLayer={(id, x, y) => {
-              const layers = (screen.layers ?? []).map((l) => (l.id === id ? { ...l, x, y } : l))
-              store.updateScreen(screen.id, { layers }, `move:${id}`)
-            }}
+            objectSelection={liveSelection}
+            onSelectObjects={setSelection}
+            onMoveObjects={moveObjects}
+            onShowShortcuts={() => setShortcutsOpen(true)}
             selectedPart={selectedPart}
             template={template}
             copy={templateCopy}
             actions={{
               onSelect: store.select,
+              alsoSelected: store.alsoSelected,
+              onSelectToggle: store.selectToggle,
+              onSelectRange: store.selectRange,
               onMove: store.moveScreen,
               onDuplicate: (i) => store.duplicateScreen(doc.screens[i].id),
               onRemove: (i) => {
@@ -759,7 +1032,10 @@ export function Editor({ onExit }: { onExit: () => void }) {
                       format={format}
                       images={store.images as Record<string, ImageMeta>}
                       selection={selected}
+                      alsoSelected={store.alsoSelected}
                       onSelect={store.select}
+                      onSelectToggle={store.selectToggle}
+                      onSelectRange={store.selectRange}
                       onAdd={() => {
                         const unused = Object.values(store.images).filter(
                           (img) => !doc.screens.some((s) => s.imageId === img.id),
@@ -790,6 +1066,8 @@ export function Editor({ onExit }: { onExit: () => void }) {
       )}
 
       <ExportStage doc={doc} images={store.images} stage={stage} onReady={onStageReady} />
+
+      <ShortcutsPanel open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
 
       <ExportDialog
         open={exportOpen}

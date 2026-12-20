@@ -39,10 +39,18 @@ interface StoreValue {
   canUndo: boolean
   canRedo: boolean
   selection: number
+  /** Slides selected besides the primary one. Empty for a single selection. */
+  alsoSelected: number[]
   projects: ProjectSummary[]
   select: (index: number) => void
+  /** Add or remove a slide from the selection without dropping the others. */
+  selectToggle: (index: number) => void
+  /** Select every slide between the primary one and this one. */
+  selectRange: (index: number) => void
   update: (patch: Partial<Doc>, coalesceKey?: string) => void
   updateScreen: (id: string, patch: Partial<ScreenDoc>, coalesceKey?: string) => void
+  /** Patch several slides as one undo step, for a paste that lands on more than one. */
+  updateScreens: (ids: string[], patch: (screen: ScreenDoc) => Partial<ScreenDoc>) => void
   addImages: (metas: ImageMeta[]) => void
   addScreens: (metas: ImageMeta[]) => void
   removeScreen: (id: string) => void
@@ -141,6 +149,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [savedAt, setSavedAt] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
   const [selection, setSelection] = useState(0)
+  const [alsoSelected, setAlsoSelected] = useState<number[]>([])
   const [historyTick, setHistoryTick] = useState(0)
 
   const past = useRef<Doc[]>([])
@@ -148,6 +157,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const lastCoalesce = useRef<{ key: string; at: number } | null>(null)
   const docRef = useRef<Doc | null>(null)
   docRef.current = doc
+  const selectionRef = useRef(0)
+  selectionRef.current = doc ? Math.min(selection, doc.screens.length - 1) : 0
   const thumbRef = useRef<string | undefined>(undefined)
 
   const refresh = useCallback(async () => {
@@ -190,6 +201,26 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     future.current = []
   }, [])
 
+  const select = useCallback((index: number) => {
+    setSelection(index)
+    setAlsoSelected([])
+  }, [])
+
+  const selectToggle = useCallback((index: number) => {
+    const primary = selectionRef.current
+    if (index === primary) return
+    setAlsoSelected((also) => (also.includes(index) ? also.filter((i) => i !== index) : [...also, index]))
+  }, [])
+
+  const selectRange = useCallback((index: number) => {
+    const primary = selectionRef.current
+    const from = Math.min(primary, index)
+    const to = Math.max(primary, index)
+    const range: number[] = []
+    for (let i = from; i <= to; i += 1) if (i !== primary) range.push(i)
+    setAlsoSelected(range)
+  }, [])
+
   const update = useCallback(
     (patch: Partial<Doc>, coalesceKey?: string) => {
       setDoc((current) => {
@@ -224,6 +255,26 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           ...current,
           updatedAt: new Date().toISOString(),
           screens: current.screens.map((s) => (s.id === id ? { ...s, ...patch } : s)),
+        }
+      })
+    },
+    [pushHistory],
+  )
+
+  const updateScreens = useCallback(
+    (ids: string[], patch: (screen: ScreenDoc) => Partial<ScreenDoc>) => {
+      if (!ids.length) return
+      const wanted = new Set(ids)
+      setDoc((current) => {
+        if (!current) return current
+        if (!current.screens.some((s) => wanted.has(s.id))) return current
+        pushHistory(current)
+        setHistoryTick((t) => t + 1)
+        lastCoalesce.current = null
+        return {
+          ...current,
+          updatedAt: new Date().toISOString(),
+          screens: current.screens.map((s) => (wanted.has(s.id) ? { ...s, ...patch(s) } : s)),
         }
       })
     },
@@ -267,6 +318,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         setHistoryTick((t) => t + 1)
         const index = current.screens.findIndex((s) => s.id === id)
         setSelection((sel) => Math.max(0, Math.min(sel > index ? sel - 1 : sel, current.screens.length - 2)))
+        setAlsoSelected([])
         return { ...current, updatedAt: new Date().toISOString(), screens: current.screens.filter((s) => s.id !== id) }
       })
     },
@@ -285,6 +337,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         const screens = [...current.screens]
         screens.splice(index + 1, 0, copy)
         setSelection(index + 1)
+        setAlsoSelected([])
         return { ...current, updatedAt: new Date().toISOString(), screens }
       })
     },
@@ -302,6 +355,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         const [moved] = screens.splice(from, 1)
         screens.splice(to, 0, moved)
         setSelection(to)
+        setAlsoSelected([])
         return { ...current, updatedAt: new Date().toISOString(), screens }
       })
     },
@@ -341,6 +395,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       setDoc(nextDoc)
       setImages(nextImages)
       setSelection(0)
+      setAlsoSelected([])
       setHistoryTick((t) => t + 1)
       await persist(nextDoc, nextImages)
       return nextDoc.id
@@ -353,6 +408,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setImages({})
     setSavedAt(null)
     setSelection(0)
+    setAlsoSelected([])
     past.current = []
     future.current = []
     thumbRef.current = undefined
@@ -370,6 +426,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setImages(record.images ?? {})
     setSavedAt(record.savedAt)
     setSelection(0)
+    setAlsoSelected([])
     setHistoryTick((t) => t + 1)
     return true
   }, [])
@@ -441,10 +498,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       canUndo: past.current.length > 0,
       canRedo: future.current.length > 0,
       selection: doc ? Math.min(selection, doc.screens.length - 1) : 0,
+      alsoSelected: doc
+        ? alsoSelected.filter((i) => i !== Math.min(selection, doc.screens.length - 1) && i < doc.screens.length)
+        : [],
       projects,
-      select: setSelection,
+      select,
+      selectToggle,
+      selectRange,
       update,
       updateScreen,
+      updateScreens,
       addImages,
       addScreens,
       removeScreen,
@@ -461,7 +524,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       importProject,
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [doc, images, ready, savedAt, saving, selection, projects, historyTick, update, updateScreen, addImages, addScreens, removeScreen, duplicateScreen, moveScreen, undo, redo, start, close, openProject, deleteProject, duplicateProject, renameProject, importProject],
+    [doc, images, ready, savedAt, saving, selection, alsoSelected, projects, historyTick, select, selectToggle, selectRange, update, updateScreen, updateScreens, addImages, addScreens, removeScreen, duplicateScreen, moveScreen, undo, redo, start, close, openProject, deleteProject, duplicateProject, renameProject, importProject],
   )
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>

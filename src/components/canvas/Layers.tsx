@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import type { Layer, Palette } from '../../types'
 import type { FontOption } from '../../data/layouts'
+import { layerRect } from '../../lib/objects'
 
 export function layerColor(layer: Layer, palette: Palette): string {
   if (layer.color === 'accent') return palette.accent
@@ -11,12 +12,11 @@ export function layerColor(layer: Layer, palette: Palette): string {
 /** Geometry in canvas pixels, shared by the canvas and the editor overlay. */
 export function layerBox(layer: Layer, W: number, H: number) {
   const size = layer.size * W
+  const rect = layerRect(layer, W, H)
   if (layer.type === 'pill') {
-    const padX = size * 0.85
-    const width = Math.max(size * 3.2, layer.text.length * size * 0.62 + padX * 2)
-    return { left: layer.x * W, top: layer.y * H, width, height: size, fontSize: size * 0.46, padX }
+    return { ...rect, fontSize: size * 0.46, padX: size * 0.85 }
   }
-  return { left: layer.x * W, top: layer.y * H, width: Math.min(W * 0.9, W - layer.x * W), height: size * 1.3, fontSize: size, padX: 0 }
+  return { ...rect, fontSize: size, padX: 0 }
 }
 
 export function LayerView({
