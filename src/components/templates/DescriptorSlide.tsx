@@ -733,7 +733,19 @@ export function DescriptorSlide({
             <path
               fillRule="evenodd"
               fill={an.fill}
-              d={`M ${an.cx * W} ${an.cy * H - an.ory * H} a ${an.orx * W} ${an.ory * H} 0 1 0 0.001 0 Z M ${an.cx * W} ${an.cy * H - an.iry * H} a ${an.irx * W} ${an.iry * H} 0 1 0 0.001 0 Z`}
+              d={[
+                // Outer ellipse, then the inner one in the opposite direction. With
+                // even-odd the band is filled and the hole is not; drawn the same way
+                // round, the hole fills instead and the ring becomes a disc.
+                `M ${an.cx * W - an.orx * W} ${an.cy * H}`,
+                `A ${an.orx * W} ${an.ory * H} 0 1 0 ${an.cx * W + an.orx * W} ${an.cy * H}`,
+                `A ${an.orx * W} ${an.ory * H} 0 1 0 ${an.cx * W - an.orx * W} ${an.cy * H}`,
+                'Z',
+                `M ${an.cx * W - an.irx * W} ${an.cy * H}`,
+                `A ${an.irx * W} ${an.iry * H} 0 1 1 ${an.cx * W + an.irx * W} ${an.cy * H}`,
+                `A ${an.irx * W} ${an.iry * H} 0 1 1 ${an.cx * W - an.irx * W} ${an.cy * H}`,
+                'Z',
+              ].join(' ')}
             />
           </svg>
         ),
