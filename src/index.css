@@ -1,3 +1,7 @@
+/* Tailwind v4 emits its layers without an order statement, so preflight lands
+   after the utilities and wins: every padding/margin utility in the app resolves
+   to 0. Declaring the layer order before the import fixes it for the whole app. */
+@layer theme, base, components, utilities;
 @import "tailwindcss";
 
 @font-face {
