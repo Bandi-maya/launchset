@@ -1,0 +1,909 @@
+{
+ "what": "ordinal to slug to reference file, one row per card. Pairing is by ordinal: the record slug for card N is the slug of the render at /out/n100/NNN-slug.png. Twelve reference files were renamed after the records were authored, so filename and slug disagree on those cards; this table is the authority, not the filename.",
+ "space": "every reference is 600x800; measurements on them are in that space",
+ "in_repo": "refs26/ holds the first 26 references as PNG",
+ "external": "the remaining 74 are JPEG re-encodes held outside the repo, 600x800, quality 82 4:4:4; they are inputs, not source, and must be supplied alongside the handoff",
+ "count": 100,
+ "cards": [
+  {
+   "ordinal": 1,
+   "slug": "atlas",
+   "display": null,
+   "reference": "refs26/01-atlas.png",
+   "location": "repo",
+   "bytes": 381742,
+   "sha256": "9c177511c6cecb4ce6a3bc36105ed3a89d8cc8030d9dfe28d64f377709b295b5"
+  },
+  {
+   "ordinal": 2,
+   "slug": "bloom",
+   "display": null,
+   "reference": "refs26/02-bloom.png",
+   "location": "repo",
+   "bytes": 832896,
+   "sha256": "e5b312b4a56faa37343f089eb7b6f50d9b7e828d476e2e6f31c363a61e1925af"
+  },
+  {
+   "ordinal": 3,
+   "slug": "tandem",
+   "display": null,
+   "reference": "refs26/03-tandem.png",
+   "location": "repo",
+   "bytes": 488357,
+   "sha256": "df33e161e650ba3fa849b0a7b2289261e4bb9e3a2646f63a094eb18665ca6f22"
+  },
+  {
+   "ordinal": 4,
+   "slug": "ledger",
+   "display": null,
+   "reference": "refs26/04-ledger.png",
+   "location": "repo",
+   "bytes": 489454,
+   "sha256": "0b1003d5e3b25ab40617442c9ef86db10c6237ac5cac94fca8289447568a7cfc"
+  },
+  {
+   "ordinal": 5,
+   "slug": "halo",
+   "display": null,
+   "reference": "refs26/05-halo.png",
+   "location": "repo",
+   "bytes": 405671,
+   "sha256": "782fa4af71ceec47e79a50508b502658ed0a15cd8f0874a688c21d14d06c1e52"
+  },
+  {
+   "ordinal": 6,
+   "slug": "monolith",
+   "display": null,
+   "reference": "refs26/06-monolith.png",
+   "location": "repo",
+   "bytes": 451344,
+   "sha256": "a11baf6cd04c03e9181b56ab07cf6ee8dcd36d14de9dde1149e75bd509392c06"
+  },
+  {
+   "ordinal": 7,
+   "slug": "stack",
+   "display": null,
+   "reference": "refs26/07-stack.png",
+   "location": "repo",
+   "bytes": 554041,
+   "sha256": "531a309fe004537898847e16fca8277f31899df64946206a5128c43b65571c51"
+  },
+  {
+   "ordinal": 8,
+   "slug": "frame",
+   "display": null,
+   "reference": "refs26/08-frame.png",
+   "location": "repo",
+   "bytes": 484278,
+   "sha256": "1abf3246bf4f8be55793e3c22bd54ea8a5471cbe789c45c7b7b3156bfde310c3"
+  },
+  {
+   "ordinal": 9,
+   "slug": "orbit",
+   "display": null,
+   "reference": "refs26/09-orbit.png",
+   "location": "repo",
+   "bytes": 515162,
+   "sha256": "f2b62dd71592adb8c4ccea185928673b83a3d8c8e551c49e3895f332aa4bb9a4"
+  },
+  {
+   "ordinal": 10,
+   "slug": "column",
+   "display": null,
+   "reference": "refs26/10-column.png",
+   "location": "repo",
+   "bytes": 473265,
+   "sha256": "74dca2da78347d102dac9a442334c2b9d4bec4897a6524f7c30da581b8025a81"
+  },
+  {
+   "ordinal": 11,
+   "slug": "quarry",
+   "display": null,
+   "reference": "refs26/11-quarry.png",
+   "location": "repo",
+   "bytes": 669749,
+   "sha256": "9b9e0a0669173df8bf9a4390e5fcb834fa814d1652acb3e58a312e42e685b9ec"
+  },
+  {
+   "ordinal": 12,
+   "slug": "drift",
+   "display": null,
+   "reference": "refs26/12-drift.png",
+   "location": "repo",
+   "bytes": 550665,
+   "sha256": "d6b2007818247977c2cc7dc990b98d1dc5c76c06a3cebf8bac14ef65698f6948"
+  },
+  {
+   "ordinal": 13,
+   "slug": "poster",
+   "display": null,
+   "reference": "refs26/13-poster.png",
+   "location": "repo",
+   "bytes": 793884,
+   "sha256": "819ae257c186f68bab68956f91a7a27c2f5018f7f6d7cbf92abe1e7d93b21183"
+  },
+  {
+   "ordinal": 14,
+   "slug": "relay",
+   "display": null,
+   "reference": "refs26/14-relay.png",
+   "location": "repo",
+   "bytes": 449250,
+   "sha256": "07bc9c957dfcdd7e12968b83e0f2762d1294c34756a3dd55754d298948f6bfd6"
+  },
+  {
+   "ordinal": 15,
+   "slug": "chorus",
+   "display": null,
+   "reference": "refs26/15-chorus.png",
+   "location": "repo",
+   "bytes": 528706,
+   "sha256": "cdc07cdb36f912cef404ec08a69440047bc1649e8af19cbb6c6a9309a982ea4a"
+  },
+  {
+   "ordinal": 16,
+   "slug": "meridian",
+   "display": null,
+   "reference": "refs26/16-meridian.png",
+   "location": "repo",
+   "bytes": 467661,
+   "sha256": "d7211c2bdca2a8017f65f98724cbe7d71998709569e265ed4c979b84e4a1b070"
+  },
+  {
+   "ordinal": 17,
+   "slug": "loom",
+   "display": null,
+   "reference": "refs26/17-loom.png",
+   "location": "repo",
+   "bytes": 573352,
+   "sha256": "11ee7af8f4997e87f10edaeceed8a8f727df78c6979d76378e018f0b7552d757"
+  },
+  {
+   "ordinal": 18,
+   "slug": "foundry",
+   "display": null,
+   "reference": "refs26/18-foundry.png",
+   "location": "repo",
+   "bytes": 462622,
+   "sha256": "a776d1b472396d8d4523413bbb1e227675d35bc3649b6a9dd99f508f8101292d"
+  },
+  {
+   "ordinal": 19,
+   "slug": "mosaic",
+   "display": null,
+   "reference": "refs26/19-mosaic.png",
+   "location": "repo",
+   "bytes": 494152,
+   "sha256": "6a89477bd2acba5c080f46f295eb4b0286760d3d51c4e0639fa8998a02f0fd24"
+  },
+  {
+   "ordinal": 20,
+   "slug": "signal",
+   "display": null,
+   "reference": "refs26/20-signal.png",
+   "location": "repo",
+   "bytes": 437504,
+   "sha256": "bcecc4a97d08e6dba97766addd41d87b3f936d7712132f727c4285b012c4ec24"
+  },
+  {
+   "ordinal": 21,
+   "slug": "terrace",
+   "display": null,
+   "reference": "refs26/21-terrace.png",
+   "location": "repo",
+   "bytes": 648446,
+   "sha256": "93e56178fbd97190185a4ab17dfafd04e84b4bff59424f6821c7464e0c356bc1"
+  },
+  {
+   "ordinal": 22,
+   "slug": "patch",
+   "display": null,
+   "reference": "refs26/22-patch.png",
+   "location": "repo",
+   "bytes": 636769,
+   "sha256": "fd45397d64978272c6772de6c3d26214fd4be0bcea7883764efee35af90554c1"
+  },
+  {
+   "ordinal": 23,
+   "slug": "pulse",
+   "display": null,
+   "reference": "refs26/23-pulse.png",
+   "location": "repo",
+   "bytes": 475812,
+   "sha256": "77881dcb4b0d9ffd9c7cd32173c649b7dec5ce007113169a3f9a014078251174"
+  },
+  {
+   "ordinal": 24,
+   "slug": "veil",
+   "display": null,
+   "reference": "refs26/24-veil.png",
+   "location": "repo",
+   "bytes": 672682,
+   "sha256": "e1225c07040afb1f3c74fb04ba225911dd8667c7879f30e3e55e07731382b817"
+  },
+  {
+   "ordinal": 25,
+   "slug": "atelier",
+   "display": null,
+   "reference": "refs26/25-atelier.png",
+   "location": "repo",
+   "bytes": 529357,
+   "sha256": "882786f5848b07c3d97386d86524cfc02a65d5baf7b3f25a641e24e0eb0840dc"
+  },
+  {
+   "ordinal": 26,
+   "slug": "cascade",
+   "display": null,
+   "reference": "refs26/26-cascade.png",
+   "location": "repo",
+   "bytes": 497365,
+   "sha256": "f4ce2358ce341f66b4a43b02541373c084a06e791e50bc024aa782213823a489"
+  },
+  {
+   "ordinal": 27,
+   "slug": "plinth",
+   "display": "Plinth",
+   "reference": "027-plinth.jpg",
+   "location": "external",
+   "bytes": 50842,
+   "sha256": "9d2a7fff8a9d5f4978ce3c8d82cb28a141e3ad86da92b794c0b598ca19d602e3"
+  },
+  {
+   "ordinal": 28,
+   "slug": "edge",
+   "display": "Half Off",
+   "reference": "028-half-off.jpg",
+   "location": "external",
+   "bytes": 66520,
+   "sha256": "51e7bec8832f93818585c3cf94af6fc9c21e3dc42ae90cad17f273b1172735b9"
+  },
+  {
+   "ordinal": 29,
+   "slug": "rise",
+   "display": "Surfacing",
+   "reference": "029-surfacing.jpg",
+   "location": "external",
+   "bytes": 51985,
+   "sha256": "3b524a388a8bd66431a11cac6e8bca5ecd094a6b04ef857e8392e9e5e7a31bfd"
+  },
+  {
+   "ordinal": 30,
+   "slug": "corner",
+   "display": "Two Edges",
+   "reference": "030-two-edges.jpg",
+   "location": "external",
+   "bytes": 89597,
+   "sha256": "dc29f7d37e9f95406fa69055eacc744ac602b0c3ae6fc270a68a047a7fe0b011"
+  },
+  {
+   "ordinal": 31,
+   "slug": "table",
+   "display": "Flat Lay",
+   "reference": "031-flat-lay.jpg",
+   "location": "external",
+   "bytes": 70951,
+   "sha256": "82f08d31ef19d7d46e4558c1fc75cbff72906af7a22785d418927c6c654582a6"
+  },
+  {
+   "ordinal": 32,
+   "slug": "frost",
+   "display": "Frost",
+   "reference": "032-frost.jpg",
+   "location": "external",
+   "bytes": 32565,
+   "sha256": "b4fd6081e536967f1029738d57e19f8d4032c04d5e75c76b5ed21f35a2ed43d7"
+  },
+  {
+   "ordinal": 33,
+   "slug": "pool",
+   "display": "Pool",
+   "reference": "033-pool.jpg",
+   "location": "external",
+   "bytes": 66573,
+   "sha256": "581b2db86c9b695103fcddf0c91ff69cf884c05b06c19947c95a476ecb571979"
+  },
+  {
+   "ordinal": 34,
+   "slug": "hang",
+   "display": "Hung",
+   "reference": "034-hung.jpg",
+   "location": "external",
+   "bytes": 62800,
+   "sha256": "b8130a105420d5fe34a7c8fcd3c75732b12b0869fe585d3dfff9b1c7799ff45c"
+  },
+  {
+   "ordinal": 35,
+   "slug": "many",
+   "display": "Nine Up",
+   "reference": "035-nine-up.jpg",
+   "location": "external",
+   "bytes": 70123,
+   "sha256": "e479a3ac32cfeaae0c2d3b32b0f190b3d52f5e00cc3a4a93b37637f967138946"
+  },
+  {
+   "ordinal": 36,
+   "slug": "blowup",
+   "display": "Blowup",
+   "reference": "036-blowup.jpg",
+   "location": "external",
+   "bytes": 47058,
+   "sha256": "04dc3df23e65c4d368de8c114ff55d4fe74cf2303f14cddee4e0907e4094a234"
+  },
+  {
+   "ordinal": 37,
+   "slug": "spine",
+   "display": "Spine",
+   "reference": "037-spine.jpg",
+   "location": "external",
+   "bytes": 53494,
+   "sha256": "5e259eceded5cdb58a1b51b492bd9d9949ee46a5c35a5d6c19ab5b54b1848012"
+  },
+  {
+   "ordinal": 38,
+   "slug": "twin",
+   "display": "Twin",
+   "reference": "038-twin.jpg",
+   "location": "external",
+   "bytes": 39976,
+   "sha256": "90c2d5543085b5e484b40de2e9cb4919c4c03ef9212548f261226afa4fc21f0a"
+  },
+  {
+   "ordinal": 39,
+   "slug": "slant",
+   "display": "Slant",
+   "reference": "039-slant.jpg",
+   "location": "external",
+   "bytes": 69488,
+   "sha256": "451b7d25ebf4e248a5206766ff0b22c4658707440662cc682e2645b5d9b7dca8"
+  },
+  {
+   "ordinal": 40,
+   "slug": "depth",
+   "display": "Near Far",
+   "reference": "040-near-far.jpg",
+   "location": "external",
+   "bytes": 74668,
+   "sha256": "ed2e2f38bc10a43d3d92e0ecbbb966cd20b6bc36bdc21ceb02e8cb23b2030110"
+  },
+  {
+   "ordinal": 41,
+   "slug": "turn",
+   "display": "Turn",
+   "reference": "041-turn.jpg",
+   "location": "external",
+   "bytes": 64085,
+   "sha256": "162df5e07096c32671dab3e3a947bb9bd43d3b2160720eee35f5edc96ad130ab"
+  },
+  {
+   "ordinal": 42,
+   "slug": "fan",
+   "display": "Fan",
+   "reference": "042-fan.jpg",
+   "location": "external",
+   "bytes": 99145,
+   "sha256": "5d3abc672b475f1c6edbfe6b3213bed181cdb4308dc092c7c5c68aaf105c5d6a"
+  },
+  {
+   "ordinal": 43,
+   "slug": "shuffle",
+   "display": "Shuffle",
+   "reference": "043-shuffle.jpg",
+   "location": "external",
+   "bytes": 64908,
+   "sha256": "5c2d5ec107695ba753e86922ebe695fa97cf259ac9f0aafaa7f2c5f75cded8d9"
+  },
+  {
+   "ordinal": 44,
+   "slug": "steps",
+   "display": "Steps",
+   "reference": "044-steps.jpg",
+   "location": "external",
+   "bytes": 63544,
+   "sha256": "9cc856eefaf0f9325c657541b91513f6c159791d65568c011276ddf13bb80d6f"
+  },
+  {
+   "ordinal": 45,
+   "slug": "carousel",
+   "display": "Carousel",
+   "reference": "045-carousel.jpg",
+   "location": "external",
+   "bytes": 75348,
+   "sha256": "b6670e4ac12d81840b4d7135ef9902ee4986916997c5048ed28bf6f1ba2b69fb"
+  },
+  {
+   "ordinal": 46,
+   "slug": "exit",
+   "display": "Departure",
+   "reference": "046-departure.jpg",
+   "location": "external",
+   "bytes": 50574,
+   "sha256": "96da7294f6d4b21b4114a93a3b10832a9bb45b76aa59bbe9f258334ae83b8dc2"
+  },
+  {
+   "ordinal": 47,
+   "slug": "pyramid",
+   "display": "Pyramid",
+   "reference": "047-pyramid.jpg",
+   "location": "external",
+   "bytes": 58338,
+   "sha256": "4a65352344516889b84a486cbbae272063cfc5f2364243da4c887a11f1a61fcc"
+  },
+  {
+   "ordinal": 48,
+   "slug": "shelf",
+   "display": "Shelf",
+   "reference": "048-shelf.jpg",
+   "location": "external",
+   "bytes": 82816,
+   "sha256": "e49ff094c47955f27802a05a2f2790eb466ec645f88cf10d6f4da6a3253c0d18"
+  },
+  {
+   "ordinal": 49,
+   "slug": "diamond",
+   "display": "Diamond",
+   "reference": "049-diamond.jpg",
+   "location": "external",
+   "bytes": 55427,
+   "sha256": "4081ae2850a3ce77b2817c228fe2ae1968669ddd8380dc7ce2036454f7f2f838"
+  },
+  {
+   "ordinal": 50,
+   "slug": "line",
+   "display": "Row",
+   "reference": "050-row.jpg",
+   "location": "external",
+   "bytes": 65453,
+   "sha256": "fb8def5c56db5c6d85962510ae331363ca5e08adbe927d327086810dd2432ee7"
+  },
+  {
+   "ordinal": 51,
+   "slug": "checker",
+   "display": "Checker",
+   "reference": "051-checker.jpg",
+   "location": "external",
+   "bytes": 86062,
+   "sha256": "2c712e4f952eea196b73181ffc0b19c4e84275e51d2b5a8f325833967fe1b643"
+  },
+  {
+   "ordinal": 52,
+   "slug": "fall",
+   "display": "Waterfall",
+   "reference": "052-waterfall.jpg",
+   "location": "external",
+   "bytes": 92631,
+   "sha256": "d6fdf3eb284093f63dfc189451b9dcca2af177cea247dabe55b3950e0f7b4958"
+  },
+  {
+   "ordinal": 53,
+   "slug": "ring",
+   "display": "Ring",
+   "reference": "053-ring.jpg",
+   "location": "external",
+   "bytes": 67080,
+   "sha256": "dc370c218b1ec251acdfb0969ca6183c9d1adfbfd1614f84733018feb393fe73"
+  },
+  {
+   "ordinal": 54,
+   "slug": "spill",
+   "display": "Spill",
+   "reference": "054-spill.jpg",
+   "location": "external",
+   "bytes": 84326,
+   "sha256": "52e5a8cae8cb78d5360aaba613d9a04f4c938ca7a79ebe982ca99fe6ac267c1b"
+  },
+  {
+   "ordinal": 55,
+   "slug": "ladder",
+   "display": "Ladder",
+   "reference": "055-ladder.jpg",
+   "location": "external",
+   "bytes": 44836,
+   "sha256": "13ed07d1b416bbd27fef1b300dc9d5a150d62017b7d4723e71fdf40d97c99706"
+  },
+  {
+   "ordinal": 56,
+   "slug": "bouquet",
+   "display": "Bouquet",
+   "reference": "056-bouquet.jpg",
+   "location": "external",
+   "bytes": 109982,
+   "sha256": "e4a7b7ae6cc23a0092d1820c709dc3a33f0c8305c87df75abe0a7cc1a0cba7fb"
+  },
+  {
+   "ordinal": 57,
+   "slug": "lean",
+   "display": "Lean",
+   "reference": "057-lean.jpg",
+   "location": "external",
+   "bytes": 79084,
+   "sha256": "5361496afeef9c2701914fed7a1df0c2096c71d9c99e5e7887987762f07db7e7"
+  },
+  {
+   "ordinal": 58,
+   "slug": "band",
+   "display": "Sash",
+   "reference": "058-sash.jpg",
+   "location": "external",
+   "bytes": 76570,
+   "sha256": "327236fe2441f7138c4f8c92f5e5b1ffb18ea72925e980c33ecb4c7e305f589f"
+  },
+  {
+   "ordinal": 59,
+   "slug": "rack",
+   "display": "Rack",
+   "reference": "059-rack.jpg",
+   "location": "external",
+   "bytes": 83922,
+   "sha256": "a073a46b89c3a359eee4327d89aec33688e9eaad595781b052a5651578730964"
+  },
+  {
+   "ordinal": 60,
+   "slug": "sweep",
+   "display": "Sweep",
+   "reference": "060-sweep.jpg",
+   "location": "external",
+   "bytes": 74770,
+   "sha256": "6773fc86d98f5350a0c247fc92ba9d6a3bb4f9450deda35d2e3d6e3d5dbcfb92"
+  },
+  {
+   "ordinal": 61,
+   "slug": "contact",
+   "display": "Contact Sheet",
+   "reference": "061-contact-sheet.jpg",
+   "location": "external",
+   "bytes": 43163,
+   "sha256": "00190d62d3e07fda6a09a92fc8ccc643deba2bfe7707b41b389dd36cf49fc162"
+  },
+  {
+   "ordinal": 62,
+   "slug": "quilt",
+   "display": "Quilt",
+   "reference": "062-quilt.jpg",
+   "location": "external",
+   "bytes": 121857,
+   "sha256": "8970f2cf3791c9b79e0271721aa38c7c3467d23669fee74347f5987601e94fcc"
+  },
+  {
+   "ordinal": 63,
+   "slug": "vacancy",
+   "display": "Vacancy",
+   "reference": "063-vacancy.jpg",
+   "location": "external",
+   "bytes": 73751,
+   "sha256": "2b5ca68509e162c67a9ec80844c2e3dc5f5df6eb4ea35bfd33fa1a448e7f81f5"
+  },
+  {
+   "ordinal": 64,
+   "slug": "cut-field",
+   "display": "Cut Field",
+   "reference": "064-cut-field.jpg",
+   "location": "external",
+   "bytes": 22997,
+   "sha256": "5e50256ab57c470930de1976efd9f6032ed60b6ecd79d9ef6c41b8fd0ab18667"
+  },
+  {
+   "ordinal": 65,
+   "slug": "paper-punch",
+   "display": "Paper Punch",
+   "reference": "065-paper-punch.jpg",
+   "location": "external",
+   "bytes": 42362,
+   "sha256": "a96dc663f7a88858e8bb35f6106be089c29ecbfad04027bc18d7e3a633fdd866"
+  },
+  {
+   "ordinal": 66,
+   "slug": "stamp-shape",
+   "display": "Stamp Shape",
+   "reference": "066-stamp-shape.jpg",
+   "location": "external",
+   "bytes": 39064,
+   "sha256": "57a6f69182c0f6882699f9f6cb114d0bd74a455224c833906fb9bf67e88c77ca"
+  },
+  {
+   "ordinal": 67,
+   "slug": "ink-bowl",
+   "display": "Ink Bowl",
+   "reference": "067-ink-bowl.jpg",
+   "location": "external",
+   "bytes": 39994,
+   "sha256": "1f452ac5d82cc1851a9fad5bd2030bfc94b54168f786fecb259ebd9848a76ecf"
+  },
+  {
+   "ordinal": 68,
+   "slug": "arc-press",
+   "display": "Arc Press",
+   "reference": "068-arc-press.jpg",
+   "location": "external",
+   "bytes": 49119,
+   "sha256": "bfc77a0b1841aa27514c5c59e82a1b20ca4aacf51a200c17cbc8ec4fd3238003"
+  },
+  {
+   "ordinal": 69,
+   "slug": "arc-plate",
+   "display": "Arc Plate",
+   "reference": "069-arc-plate.jpg",
+   "location": "external",
+   "bytes": 32994,
+   "sha256": "0119724fdf28ebfa79b4b2c59155efbd1d8ee977eab83b4fcaafaa844a8a1cef"
+  },
+  {
+   "ordinal": 70,
+   "slug": "split-duotone",
+   "display": "Split Duotone",
+   "reference": "070-split-duotone.jpg",
+   "location": "external",
+   "bytes": 84843,
+   "sha256": "38a49106eee134259995a1ad32e78a07838b704e1e685a72dc15e7a369e8f91c"
+  },
+  {
+   "ordinal": 71,
+   "slug": "split-stone",
+   "display": "Split Stone",
+   "reference": "071-split-stone.jpg",
+   "location": "external",
+   "bytes": 59122,
+   "sha256": "8c804b4ad14801e4016a7abfc8db628b7a896f827b0145cb874ae835fc622cd7"
+  },
+  {
+   "ordinal": 72,
+   "slug": "dot-chorus",
+   "display": "Dot Chorus",
+   "reference": "072-dot-chorus.jpg",
+   "location": "external",
+   "bytes": 74775,
+   "sha256": "384f54e7440396c5120da9c5fe0b2b90366cfe894e9cc8e1df2254ae47bd4fed"
+  },
+  {
+   "ordinal": 73,
+   "slug": "microtype-sheet",
+   "display": "Microtype Sheet",
+   "reference": "073-microtype-sheet.jpg",
+   "location": "external",
+   "bytes": 61329,
+   "sha256": "a5fec9aa4fd580e85b1a5a169d690a2a7fa30d9cce82ce3959437b64da9e2f0a"
+  },
+  {
+   "ordinal": 74,
+   "slug": "sideways-press",
+   "display": "Sideways Press",
+   "reference": "074-sideways-press.jpg",
+   "location": "external",
+   "bytes": 36063,
+   "sha256": "0ff31cb3760fa3435773fc197681c9eec0f497510ecbddcfc3ef85711bb88458"
+  },
+  {
+   "ordinal": 75,
+   "slug": "canvas-outline",
+   "display": "Canvas Outline",
+   "reference": "075-canvas-outline.jpg",
+   "location": "external",
+   "bytes": 70265,
+   "sha256": "55b133ba43859343219ee166ec6ee1b3536d72e29f267604e717ec1e6ada4073"
+  },
+  {
+   "ordinal": 76,
+   "slug": "cast-relief",
+   "display": "Cast Relief",
+   "reference": "076-cast-relief.jpg",
+   "location": "external",
+   "bytes": 61456,
+   "sha256": "db1dbb3a8e3ec5bc1ffeb59fb70a82aecc3eb17dfcfc3933908a9891be27e136"
+  },
+  {
+   "ordinal": 77,
+   "slug": "behind-the-print",
+   "display": "Behind the Print",
+   "reference": "077-behind-the-print.jpg",
+   "location": "external",
+   "bytes": 79992,
+   "sha256": "5572877c43d8c545c86a6eabfe43de20fa6736764ee5fe7c43bb5288eb2e3e9f"
+  },
+  {
+   "ordinal": 78,
+   "slug": "through-line",
+   "display": "Through Line",
+   "reference": "078-through-line.jpg",
+   "location": "external",
+   "bytes": 29346,
+   "sha256": "e7bcd52e02423fdbcc6b2b6d0edb3393348d800140e096ea783dc355d589f64e"
+  },
+  {
+   "ordinal": 79,
+   "slug": "colour-stack",
+   "display": "Colour Stack",
+   "reference": "079-colour-stack.jpg",
+   "location": "external",
+   "bytes": 57715,
+   "sha256": "a04c24f3f52bca2f0c96ecf408bcaf5f57883cc432fa6c699d2c3061476c3983"
+  },
+  {
+   "ordinal": 80,
+   "slug": "press-sheet",
+   "display": "Press Sheet",
+   "reference": "080-press-sheet.jpg",
+   "location": "external",
+   "bytes": 42468,
+   "sha256": "8ccb6f1b6f77d6924cd69b0eaa9ded656333694722dfde5b561862e4c4a4ee2f"
+  },
+  {
+   "ordinal": 81,
+   "slug": "margin-spec",
+   "display": "Margin Spec",
+   "reference": "081-margin-spec.jpg",
+   "location": "external",
+   "bytes": 50606,
+   "sha256": "4c7a2ef4b3cd8f40e9123647161f4664b229639fa752f940751f7f8c3b290205"
+  },
+  {
+   "ordinal": 82,
+   "slug": "plate-transparency",
+   "display": "Plate Transparency",
+   "reference": "082-plate-transparency.jpg",
+   "location": "external",
+   "bytes": 33124,
+   "sha256": "1ed85a0a9f31f538f4f075ed59d1a6390b6071721b0f2ae4a9d89a12932ceb9e"
+  },
+  {
+   "ordinal": 83,
+   "slug": "edge-to-edge",
+   "display": "Edge to Edge",
+   "reference": "083-edge-to-edge.jpg",
+   "location": "external",
+   "bytes": 109733,
+   "sha256": "148b0cdb422f3e68a9da7356867a861055fc3fa15d6bea7d1269172679120e3b"
+  },
+  {
+   "ordinal": 84,
+   "slug": "dense-field",
+   "display": "Dense Field",
+   "reference": "084-dense-field.jpg",
+   "location": "external",
+   "bytes": 59394,
+   "sha256": "21f39b5dbc10514cbe0ebc4be987261eebc38c4dfcef55148eb82b6eb9935578"
+  },
+  {
+   "ordinal": 85,
+   "slug": "painted-wall",
+   "display": "Painted Wall",
+   "reference": "085-painted-wall.jpg",
+   "location": "external",
+   "bytes": 59730,
+   "sha256": "e0afe3fdf2ecb51553e64e87dc9cdc784979eae93f49112cfe69f1601c2d2af3"
+  },
+  {
+   "ordinal": 86,
+   "slug": "paper-rings",
+   "display": "Paper Rings",
+   "reference": "086-paper-rings.jpg",
+   "location": "external",
+   "bytes": 43571,
+   "sha256": "cf3edc16c9c7b9f77ab7bf501e540edcec6c470997bfeb5e9864442ebb533cfd"
+  },
+  {
+   "ordinal": 87,
+   "slug": "ink-shape",
+   "display": "Ink Shape",
+   "reference": "087-ink-shape.jpg",
+   "location": "external",
+   "bytes": 60687,
+   "sha256": "43c4e970c2b0daf071856a3325a721609f711cba3d68eca84d5beb9a9c724fd4"
+  },
+  {
+   "ordinal": 88,
+   "slug": "diagonal-plate",
+   "display": "Diagonal Plate",
+   "reference": "088-diagonal-plate.jpg",
+   "location": "external",
+   "bytes": 30771,
+   "sha256": "58a4affebcbbc1c0a02620147e0776ce5847adf9e4338f70005fb383d3bc07cc"
+  },
+  {
+   "ordinal": 89,
+   "slug": "giant-cut",
+   "display": "Giant Cut",
+   "reference": "089-giant-cut.jpg",
+   "location": "external",
+   "bytes": 39971,
+   "sha256": "3542430aa1c1da86cb100d1bf4a78d564f1394a4681e32bbb6d6dd0a53cfedec"
+  },
+  {
+   "ordinal": 90,
+   "slug": "tiled-spec",
+   "display": "Tiled Spec",
+   "reference": "090-tiled-spec.jpg",
+   "location": "external",
+   "bytes": 63081,
+   "sha256": "7816fb8d9d3421e3526a60312a7ece527d282df099b37dc9234af36233faec2f"
+  },
+  {
+   "ordinal": 91,
+   "slug": "over-the-photo",
+   "display": "Over the Photo",
+   "reference": "091-over-the-photo.jpg",
+   "location": "external",
+   "bytes": 86705,
+   "sha256": "ff15b030201ba7128ffdb62b40ad79112892e7ce6910e7e10d64407712e20940"
+  },
+  {
+   "ordinal": 92,
+   "slug": "side-label",
+   "display": "Side Label",
+   "reference": "092-side-label.jpg",
+   "location": "external",
+   "bytes": 59750,
+   "sha256": "4a33146c5eff8021102eeaf12dace39a7d29b7af171a30c9c3976aa917f6f378"
+  },
+  {
+   "ordinal": 93,
+   "slug": "clear-outline",
+   "display": "Clear Outline",
+   "reference": "093-clear-outline.jpg",
+   "location": "external",
+   "bytes": 43014,
+   "sha256": "fef60d3ff463923fa871e122aa90f68afe7fa1280aeacaf77543ce94e62b8a88"
+  },
+  {
+   "ordinal": 94,
+   "slug": "between-words",
+   "display": "Between Words",
+   "reference": "094-between-words.jpg",
+   "location": "external",
+   "bytes": 54248,
+   "sha256": "c0eab31e164120bf00f7058d008c85ece92a5481d87b46282efec36600403118"
+  },
+  {
+   "ordinal": 95,
+   "slug": "cast-depth",
+   "display": "Cast Depth",
+   "reference": "095-cast-depth.jpg",
+   "location": "external",
+   "bytes": 39119,
+   "sha256": "f84ab2aaf9809fed2fbe6b724facfcba8d85f851e3aef632c3ea193b959721c8"
+  },
+  {
+   "ordinal": 96,
+   "slug": "turned-spec",
+   "display": "Turned Spec",
+   "reference": "096-turned-spec.jpg",
+   "location": "external",
+   "bytes": 57089,
+   "sha256": "88f7a9a42b581dbcf9aaffbc3e3fc3b8ca8fbea46a983f13ea70e571048ca2a8"
+  },
+  {
+   "ordinal": 97,
+   "slug": "block-shape",
+   "display": "Block Shape",
+   "reference": "097-block-shape.jpg",
+   "location": "external",
+   "bytes": 43711,
+   "sha256": "8ffe01bd2e18b0f159d41cd150a47ffa3cfa382beeabbf6aec62659f13881bc9"
+  },
+  {
+   "ordinal": 98,
+   "slug": "sheet-on-wall",
+   "display": "Sheet on Wall",
+   "reference": "098-sheet-on-wall.jpg",
+   "location": "external",
+   "bytes": 56491,
+   "sha256": "1fe1af2291bdb373f351e687abc161e86b04d6b44490a368d81bd2c1960073b8"
+  },
+  {
+   "ordinal": 99,
+   "slug": "copy-block",
+   "display": "Copy Block",
+   "reference": "099-copy-block.jpg",
+   "location": "external",
+   "bytes": 59043,
+   "sha256": "f06fe42ea92015bba1464fa8143bbe5c3ad1a7fcff1cd12df432df6085ae6422"
+  },
+  {
+   "ordinal": 100,
+   "slug": "crop-word",
+   "display": "Crop Word",
+   "reference": "100-crop-word.jpg",
+   "location": "external",
+   "bytes": 36161,
+   "sha256": "79566957fcc953aeeddc2a429e7a5b99ccc7690df7e3ac3e869cf065571848f1"
+  }
+ ]
+}
