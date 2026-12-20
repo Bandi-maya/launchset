@@ -1,0 +1,84 @@
+{
+ "card": "blowup-1",
+ "template": "blowup",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Higher together",
+   "rawText": "Higher\ntogether",
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 460
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 230,
+   "lineHeight": 230,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "96.5%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 26,
+    "x1": 847,
+    "y1": 457,
+    "count": 134464,
+    "probeW": 1254,
+    "probeH": 575,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -99,
+    "y": 0,
+    "w": 1320,
+    "h": 2868
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 660,
+    "oy": 1434
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 525234,
+    "overlap": {
+     "x": 79.2,
+     "y": 172.1,
+     "w": 1141.8,
+     "h": 460
+    }
+   },
+   "box": {
+    "x": 79.1875,
+    "y": 172.078125,
+    "w": 1161.59375,
+    "h": 460
+   }
+  }
+ ]
+}

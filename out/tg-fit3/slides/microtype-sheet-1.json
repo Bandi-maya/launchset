@@ -1,0 +1,62 @@
+{
+ "card": "microtype-sheet-1",
+ "template": "microtype-sheet",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Read less",
+   "rawText": "Read\nless",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 212.515625,
+    "h": 180
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 90,
+   "lineHeight": 90,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "95.75%",
+   "color": "rgb(32, 30, 27)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 9,
+    "x1": 202,
+    "y1": 167,
+    "count": 14703,
+    "probeW": 293,
+    "probeH": 286,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 395.3,
+    "y": 536.3,
+    "w": 1156.3,
+    "h": 2503.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 578.156,
+    "oy": 1251.88
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

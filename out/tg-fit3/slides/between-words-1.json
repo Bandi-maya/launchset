@@ -1,0 +1,108 @@
+{
+ "card": "between-words-1",
+ "template": "between-words",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pay less every month",
+   "rawText": "Pay less\nevery month",
+   "box": {
+    "x": 85.796875,
+    "y": 312.609375,
+    "w": 553.078125,
+    "h": 624
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 156,
+   "lineHeight": 156,
+   "family": "\"Roboto Serif\"",
+   "weight": "700",
+   "stretch": "150%",
+   "color": "rgb(30, 28, 26)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 20,
+    "x1": 635,
+    "y1": 601,
+    "count": 87994,
+    "probeW": 716,
+    "probeH": 717,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 508.9,
+    "y": 519.1,
+    "w": 978.1,
+    "h": 2119.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 489.055,
+    "oy": 1059.72
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 81.92
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 553.1,
+    "boxH": 624,
+    "inkW": 632,
+    "inkH": 581,
+    "text": "Pay less every month"
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 312.609375,
+    "w": 553.078125,
+    "h": 624
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 54266,
+    "overlap": {
+     "x": 508.9,
+     "y": 519.1,
+     "w": 130,
+     "h": 417.5
+    }
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 312.609375,
+    "w": 553.078125,
+    "h": 624
+   }
+  }
+ ]
+}

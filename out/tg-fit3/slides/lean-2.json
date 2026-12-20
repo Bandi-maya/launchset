@@ -1,0 +1,118 @@
+{
+ "card": "lean-2",
+ "template": "lean",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "A calmer mind, less noise",
+   "rawText": "A calmer mind, less noise",
+   "box": {
+    "x": 73.90625,
+    "y": 955.03125,
+    "w": 1065.234375,
+    "h": 220
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 110,
+   "lineHeight": 110,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "91.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": 13,
+    "x1": 923,
+    "y1": 205,
+    "count": 40595,
+    "probeW": 1145,
+    "probeH": 312,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 65.5,
+    "y": 1313.5,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 289.9,
+    "y": 1313.5,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 514.3,
+    "y": 1330.8,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 738.7,
+    "y": 1345.1,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 963.1,
+    "y": 1365.2,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

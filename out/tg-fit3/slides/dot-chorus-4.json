@@ -1,0 +1,87 @@
+{
+ "card": "dot-chorus-4",
+ "template": "dot-chorus",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Play it again",
+   "rawText": "Play it\nagain",
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 842.15625,
+    "h": 526
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 263,
+   "lineHeight": 263,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "92.5%",
+   "color": "rgb(26, 24, 30)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": 28,
+    "x1": 795,
+    "y1": 538,
+    "count": 162030,
+    "probeW": 948,
+    "probeH": 643,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 12
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 439.5,
+    "y": 636.7,
+    "w": 1110.1,
+    "h": 2403.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 555.055,
+    "oy": 1201.69
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 29251,
+    "overlap": {
+     "x": 439.5,
+     "y": 636.7,
+     "w": 476.6,
+     "h": 61.4
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 842.15625,
+    "h": 526
+   }
+  }
+ ]
+}

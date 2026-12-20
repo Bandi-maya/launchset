@@ -1,0 +1,108 @@
+{
+ "card": "paper-punch-3",
+ "template": "paper-punch",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Lesson four of twelve",
+   "rawText": "Lesson four\nof twelve",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 521.390625,
+    "h": 1084
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 271,
+   "lineHeight": 271,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "67.25%",
+   "color": "rgb(30, 27, 23)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": 39,
+    "x1": 727,
+    "y1": 1043,
+    "count": 220785,
+    "probeW": 846,
+    "probeH": 1206,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 424.4,
+    "y": 616.6,
+    "w": 1119.4,
+    "h": 2423.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 559.68,
+    "oy": 1211.73
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 205.61
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 521.4,
+    "boxH": 1084,
+    "inkW": 725,
+    "inkH": 1004,
+    "text": "Lesson four of twelve"
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 521.390625,
+    "h": 1084
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 116889,
+    "overlap": {
+     "x": 424.4,
+     "y": 616.6,
+     "w": 182.8,
+     "h": 639.5
+    }
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 521.390625,
+    "h": 1084
+   }
+  }
+ ]
+}

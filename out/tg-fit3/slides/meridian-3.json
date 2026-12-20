@@ -1,0 +1,50 @@
+{
+ "card": "meridian-3",
+ "template": "meridian",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Top up, send, and see where it went",
+   "rawText": "Top up, send, and see where it went",
+   "box": {
+    "x": 52.796875,
+    "y": 917.75,
+    "w": 1214.390625,
+    "h": 122.625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 73,
+   "lineHeight": 61.32,
+   "family": "Anybody",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(246, 241, 230)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": -8,
+    "x1": 1037,
+    "y1": 111,
+    "count": 29736,
+    "probeW": 1294,
+    "probeH": 209,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "top": 8
+   }
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": []
+}

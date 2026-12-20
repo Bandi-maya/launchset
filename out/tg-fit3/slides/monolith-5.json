@@ -1,0 +1,158 @@
+{
+ "card": "monolith-5",
+ "template": "monolith",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your next session.",
+   "rawText": "Your next session.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 148
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 148,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 246,
+    "y0": 16,
+    "x1": 878,
+    "y1": 132,
+    "count": 44062,
+    "probeW": 1202,
+    "probeH": 242,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Rep",
+   "rawText": "Rep",
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 222
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 222,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 498,
+    "y0": 53,
+    "x1": 630,
+    "y1": 196,
+    "count": 12140,
+    "probeW": 1202,
+    "probeH": 302,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Stronger every week.",
+   "rawText": "Stronger every week.",
+   "box": {
+    "x": 99,
+    "y": 1829.984375,
+    "w": 1122,
+    "h": 199.796875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 199.8,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 138,
+    "y0": 41,
+    "x1": 981,
+    "y1": 186,
+    "count": 55565,
+    "probeW": 1202,
+    "probeH": 280,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 1724.4,
+      "w": 1122,
+      "h": 222
+     },
+     {
+      "x": 99,
+      "y": 1830,
+      "w": 1122,
+      "h": 199.8
+     }
+    ],
+    "overlapPx2": 130608,
+    "overlap": {
+     "x": 99,
+     "y": 1830,
+     "w": 1122,
+     "h": 116.4
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 222
+   }
+  }
+ ]
+}

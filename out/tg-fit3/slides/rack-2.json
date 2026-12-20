@@ -1,0 +1,132 @@
+{
+ "card": "rack-2",
+ "template": "rack",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Six numbers that matter",
+   "rawText": "Six numbers that matter",
+   "box": {
+    "x": 73.90625,
+    "y": 476.078125,
+    "w": 819.71875,
+    "h": 248
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 124,
+   "lineHeight": 124,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "72.5%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 13,
+    "x1": 614,
+    "y1": 228,
+    "count": 58638,
+    "probeW": 900,
+    "probeH": 333,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 25.6,
+    "y": 734.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 461.2,
+    "y": 734.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 896.8,
+    "y": 734.2,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 25.6,
+    "y": 1680.6,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 461.2,
+    "y": 1680.6,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  },
+  {
+   "i": 5,
+   "box": {
+    "x": 896.8,
+    "y": 1680.6,
+    "w": 397.6,
+    "h": 860.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198.789,
+    "oy": 430.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,123 @@
+{
+ "card": "bloom-4",
+ "template": "bloom",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Cook once, eat well twice",
+   "rawText": "Cook once,\neat well twice",
+   "box": {
+    "x": 99,
+    "y": 573.59375,
+    "w": 924,
+    "h": 311.03125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 144,
+   "lineHeight": 155.52,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(244, 237, 223)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 17,
+    "x1": 771,
+    "y1": 298,
+    "count": 58462,
+    "probeW": 1004,
+    "probeH": 409,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Recipes worth keeping.",
+   "rawText": "Recipes worth keeping.",
+   "box": {
+    "x": 99,
+    "y": 937.25,
+    "w": 924,
+    "h": 388.78125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 144,
+   "lineHeight": 194.4,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(244, 237, 223)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -8,
+    "y0": 37,
+    "x1": 865,
+    "y1": 382,
+    "count": 61288,
+    "probeW": 1004,
+    "probeH": 469,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 818.4,
+    "y": 1606.1,
+    "w": 396,
+    "h": 859.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 198,
+    "oy": 429.656
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "caption",
+   "index": 1,
+   "numbers": {
+    "overflowPx": {
+     "left": 8
+    },
+    "edges": [
+     "left"
+    ],
+    "boxW": 924,
+    "boxH": 388.8,
+    "inkW": 873,
+    "inkH": 345,
+    "text": "Recipes worth keeping."
+   },
+   "box": {
+    "x": 99,
+    "y": 937.25,
+    "w": 924,
+    "h": 388.78125
+   }
+  }
+ ]
+}

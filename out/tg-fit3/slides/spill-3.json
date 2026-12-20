@@ -1,0 +1,107 @@
+{
+ "card": "spill-3",
+ "template": "spill",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Last one standing wins",
+   "rawText": "Last one standing wins",
+   "box": {
+    "x": 310.1875,
+    "y": 129.046875,
+    "w": 699.59375,
+    "h": 196
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 98,
+   "lineHeight": 98,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "91%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 13,
+    "x1": 591,
+    "y1": 203,
+    "count": 30472,
+    "probeW": 780,
+    "probeH": 287,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 7
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 65.2,
+    "y": 1046.8,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 333.2,
+    "y": 1058.3,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 602.4,
+    "y": 1081.2,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 870.4,
+    "y": 1132.9,
+    "w": 384.4,
+    "h": 831.7
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 192.188,
+    "oy": 415.859
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

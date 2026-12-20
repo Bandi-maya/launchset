@@ -1,0 +1,161 @@
+{
+ "card": "chorus-5",
+ "template": "chorus",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Green, not guesswork.",
+   "rawText": "Green, not guesswork.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 292.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 133,
+   "lineHeight": 146.3,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 256,
+    "y0": 30,
+    "x1": 855,
+    "y1": 302,
+    "count": 45063,
+    "probeW": 1202,
+    "probeH": 387,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 9.41
+   }
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Fern",
+   "rawText": "Fern",
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 199.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 133,
+   "lineHeight": 199.5,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 428,
+    "y0": 59,
+    "x1": 685,
+    "y1": 159,
+    "count": 10321,
+    "probeW": 1202,
+    "probeH": 280,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Your plants, in good hands.",
+   "rawText": "Your plants, in good hands.",
+   "box": {
+    "x": 99,
+    "y": 1829.984375,
+    "w": 1122,
+    "h": 359.09375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 133,
+   "lineHeight": 179.55,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 140,
+    "y0": 35,
+    "x1": 987,
+    "y1": 353,
+    "count": 59634,
+    "probeW": 1202,
+    "probeH": 439,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 1724.4,
+      "w": 1122,
+      "h": 199.5
+     },
+     {
+      "x": 99,
+      "y": 1830,
+      "w": 1122,
+      "h": 359.1
+     }
+    ],
+    "overlapPx2": 105363,
+    "overlap": {
+     "x": 99,
+     "y": 1830,
+     "w": 1122,
+     "h": 93.9
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 199.5
+   }
+  }
+ ]
+}

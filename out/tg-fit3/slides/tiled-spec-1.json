@@ -1,0 +1,89 @@
+{
+ "card": "tiled-spec-1",
+ "template": "tiled-spec",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One spec",
+   "rawText": "One\nspec",
+   "box": {
+    "x": 106.90625,
+    "y": 172.078125,
+    "w": 797.265625,
+    "h": 788
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 394,
+   "lineHeight": 394,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "120.25%",
+   "color": "rgb(232, 238, 246)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 11,
+    "y0": 59,
+    "x1": 913,
+    "y1": 807,
+    "count": 283545,
+    "probeW": 1086,
+    "probeH": 1059,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 206.6,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 115.73,
+     "bottom": 19
+    },
+    "edges": [
+     "right",
+     "bottom"
+    ],
+    "boxW": 797.3,
+    "boxH": 788,
+    "inkW": 902,
+    "inkH": 748,
+    "text": "One spec"
+   },
+   "box": {
+    "x": 106.90625,
+    "y": 172.078125,
+    "w": 797.265625,
+    "h": 788
+   }
+  }
+ ]
+}

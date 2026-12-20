@@ -1,0 +1,65 @@
+{
+ "card": "giant-cut-5",
+ "template": "giant-cut",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Keep what you earn",
+   "rawText": "Keep what\nyou earn",
+   "box": {
+    "x": 73.90625,
+    "y": 172.078125,
+    "w": 1149.71875,
+    "h": 552
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 184,
+   "lineHeight": 184,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "106.25%",
+   "color": "rgb(74, 70, 62)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 19,
+    "x1": 1017,
+    "y1": 555,
+    "count": 164320,
+    "probeW": 1230,
+    "probeH": 635,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 3
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 610.5,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

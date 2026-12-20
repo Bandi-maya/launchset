@@ -1,0 +1,65 @@
+{
+ "card": "behind-the-print-3",
+ "template": "behind-the-print",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Six days, four stops",
+   "rawText": "Six days,\nfour stops",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 637.546875,
+    "h": 836
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 209,
+   "lineHeight": 209,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "88.75%",
+   "color": "rgb(28, 34, 42)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": -3,
+    "x1": 636,
+    "y1": 836,
+    "count": 187531,
+    "probeW": 725,
+    "probeH": 923,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "top": 3
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -153.1,
+    "y": 1201.7,
+    "w": 848.8,
+    "h": 1838.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 424.375,
+    "oy": 919.188
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

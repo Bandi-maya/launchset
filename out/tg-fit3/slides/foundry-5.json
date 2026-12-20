@@ -1,0 +1,158 @@
+{
+ "card": "foundry-5",
+ "template": "foundry",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Start week one.",
+   "rawText": "Start week one.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 140.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 140.6,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 47,
+    "y0": 15,
+    "x1": 1073,
+    "y1": 125,
+    "count": 42849,
+    "probeW": 1202,
+    "probeH": 240,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Iron",
+   "rawText": "Iron",
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 222
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 222,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 439,
+    "y0": 57,
+    "x1": 686,
+    "y1": 165,
+    "count": 11135,
+    "probeW": 1202,
+    "probeH": 302,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Built for the long haul.",
+   "rawText": "Built for the long haul.",
+   "box": {
+    "x": 99,
+    "y": 1829.984375,
+    "w": 1122,
+    "h": 399.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 148,
+   "lineHeight": 199.8,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 156,
+    "y0": 44,
+    "x1": 970,
+    "y1": 385,
+    "count": 62795,
+    "probeW": 1202,
+    "probeH": 480,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 1724.4,
+      "w": 1122,
+      "h": 222
+     },
+     {
+      "x": 99,
+      "y": 1830,
+      "w": 1122,
+      "h": 399.6
+     }
+    ],
+    "overlapPx2": 130608,
+    "overlap": {
+     "x": 99,
+     "y": 1830,
+     "w": 1122,
+     "h": 116.4
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 222
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "card": "tandem-5",
+ "template": "tandem",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Nobody buys milk twice.",
+   "rawText": "Nobody buys milk twice.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 207.75
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 106,
+   "lineHeight": 103.88,
+   "family": "Archivo",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(35, 35, 35)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 135,
+    "y0": 10,
+    "x1": 998,
+    "y1": 193,
+    "count": 45522,
+    "probeW": 1202,
+    "probeH": 293,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Twogether",
+   "rawText": "Twogether",
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 159
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 106,
+   "lineHeight": 159,
+   "family": "Archivo",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(35, 35, 35)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 285,
+    "y0": 38,
+    "x1": 841,
+    "y1": 136,
+    "count": 21483,
+    "probeW": 1202,
+    "probeH": 239,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Plan it together.",
+   "rawText": "Plan it together.",
+   "box": {
+    "x": 99,
+    "y": 1829.984375,
+    "w": 1122,
+    "h": 143.09375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 106,
+   "lineHeight": 143.1,
+   "family": "Archivo",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(35, 35, 35)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 146,
+    "y0": 30,
+    "x1": 975,
+    "y1": 128,
+    "count": 30238,
+    "probeW": 1202,
+    "probeH": 223,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 1724.4,
+      "w": 1122,
+      "h": 159
+     },
+     {
+      "x": 99,
+      "y": 1830,
+      "w": 1122,
+      "h": 143.1
+     }
+    ],
+    "overlapPx2": 59922,
+    "overlap": {
+     "x": 99,
+     "y": 1830,
+     "w": 1122,
+     "h": 53.4
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 159
+   }
+  }
+ ]
+}

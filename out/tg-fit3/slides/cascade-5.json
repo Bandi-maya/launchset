@@ -1,0 +1,158 @@
+{
+ "card": "cascade-5",
+ "template": "cascade",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Ship the campaign.",
+   "rawText": "Ship the campaign.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 230.375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 96,
+   "lineHeight": 115.2,
+   "family": "\"JetBrains Mono\", ui-monospace, monospace",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 231, 216)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 274,
+    "y0": 12,
+    "x1": 827,
+    "y1": 225,
+    "count": 28320,
+    "probeW": 1202,
+    "probeH": 310,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Crest",
+   "rawText": "Crest",
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 144
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 96,
+   "lineHeight": 144,
+   "family": "\"JetBrains Mono\", ui-monospace, monospace",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 231, 216)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 428,
+    "y0": 33,
+    "x1": 695,
+    "y1": 106,
+    "count": 7668,
+    "probeW": 1202,
+    "probeH": 224,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Your brand, everywhere.",
+   "rawText": "Your brand, everywhere.",
+   "box": {
+    "x": 99,
+    "y": 1829.984375,
+    "w": 1122,
+    "h": 259.1875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 96,
+   "lineHeight": 129.6,
+   "family": "\"JetBrains Mono\", ui-monospace, monospace",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 231, 216)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 238,
+    "y0": 24,
+    "x1": 863,
+    "y1": 247,
+    "count": 32681,
+    "probeW": 1202,
+    "probeH": 339,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 99,
+      "y": 1724.4,
+      "w": 1122,
+      "h": 144
+     },
+     {
+      "x": 99,
+      "y": 1830,
+      "w": 1122,
+      "h": 259.2
+     }
+    ],
+    "overlapPx2": 43092,
+    "overlap": {
+     "x": 99,
+     "y": 1830,
+     "w": 1122,
+     "h": 38.4
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 1724.390625,
+    "w": 1122,
+    "h": 144
+   }
+  }
+ ]
+}

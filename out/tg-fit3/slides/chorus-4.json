@@ -1,0 +1,65 @@
+{
+ "card": "chorus-4",
+ "template": "chorus",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Deadlines you can see coming",
+   "rawText": "Deadlines you can see coming",
+   "box": {
+    "x": 99,
+    "y": 286.796875,
+    "w": 1122,
+    "h": 215.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 98,
+   "lineHeight": 107.8,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 123,
+    "y0": 13,
+    "x1": 997,
+    "y1": 223,
+    "count": 35456,
+    "probeW": 1202,
+    "probeH": 307,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 7.41
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 300,
+    "y": 1205,
+    "w": 720,
+    "h": 1563
+   },
+   "rot": {
+    "angle": 2.500001277003086,
+    "ox": 360,
+    "oy": 781.492
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

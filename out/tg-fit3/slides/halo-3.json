@@ -1,0 +1,101 @@
+{
+ "card": "halo-3",
+ "template": "halo",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Show up daily",
+   "rawText": "Show up daily",
+   "box": {
+    "x": 765.59375,
+    "y": 860.390625,
+    "w": 448.796875,
+    "h": 170.09375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 81,
+   "lineHeight": 85.05,
+   "family": "Saira",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 10,
+    "x1": 311,
+    "y1": 172,
+    "count": 17014,
+    "probeW": 529,
+    "probeH": 271,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 1.91
+   }
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Five quiet minutes.",
+   "rawText": "Five quiet minutes.",
+   "box": {
+    "x": 765.59375,
+    "y": 1136.265625,
+    "w": 448.796875,
+    "h": 218.6875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 81,
+   "lineHeight": 109.35,
+   "family": "Saira",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 22,
+    "x1": 386,
+    "y1": 192,
+    "count": 21035,
+    "probeW": 529,
+    "probeH": 307,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 26,
+    "y": 574,
+    "w": 569,
+    "h": 1235
+   },
+   "rot": {
+    "angle": -4.799996851136637,
+    "ox": 284.5,
+    "oy": 617.5
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

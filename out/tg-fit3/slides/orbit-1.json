@@ -1,0 +1,117 @@
+{
+ "card": "orbit-1",
+ "template": "orbit",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "A calmer mind, a kinder day",
+   "rawText": "A calmer mind, a kinder day",
+   "box": {
+    "x": 132,
+    "y": 143.390625,
+    "w": 1056,
+    "h": 55
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55,
+   "lineHeight": 55,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": -6,
+    "y0": 5,
+    "x1": 668,
+    "y1": 61,
+    "count": 11215,
+    "probeW": 1136,
+    "probeH": 144,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 45.3,
+    "y": 774.4,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 428.1,
+    "y": 645.3,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 810.9,
+    "y": 774.4,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 6,
+     "bottom": 6
+    },
+    "edges": [
+     "left",
+     "bottom"
+    ],
+    "boxW": 1056,
+    "boxH": 55,
+    "inkW": 674,
+    "inkH": 56,
+    "text": "A calmer mind, a kinder day"
+   },
+   "box": {
+    "x": 132,
+    "y": 143.390625,
+    "w": 1056,
+    "h": 55
+   }
+  }
+ ]
+}
