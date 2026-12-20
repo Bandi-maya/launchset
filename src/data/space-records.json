@@ -6496,7 +6496,7 @@
     "letterSpacing": 0,
     "align": "left",
     "transform": "none",
-    "italic": false,
+    "italic": true,
     "family": "Instrument Serif",
     "stretch": 100,
     "decoration": null,
