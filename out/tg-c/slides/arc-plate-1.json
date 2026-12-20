@@ -1,0 +1,65 @@
+{
+ "card": "arc-plate-1",
+ "template": "arc-plate",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Grow steady",
+   "rawText": "Grow\nsteady",
+   "box": {
+    "x": 266.625,
+    "y": 398.640625,
+    "w": 776.15625,
+    "h": 224.46875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 112.24,
+   "lineHeight": 112.24,
+   "family": "Archivo",
+   "weight": "900",
+   "stretch": "105.5%",
+   "color": "rgb(52, 52, 50)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 14,
+    "x1": 431,
+    "y1": 229,
+    "count": 33247,
+    "probeW": 856,
+    "probeH": 309,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 4.53
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 208.5,
+    "y": 843.2,
+    "w": 881.8,
+    "h": 1910.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 440.875,
+    "oy": 955.039
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

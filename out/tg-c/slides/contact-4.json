@@ -1,0 +1,252 @@
+{
+ "card": "contact-4",
+ "template": "contact",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Eight minute pace",
+   "rawText": "Eight minute pace",
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 206.672,
+   "lineHeight": 206.672,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "81.25%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 24,
+    "x1": 911,
+    "y1": 406,
+    "count": 107721,
+    "probeW": 1244,
+    "probeH": 518,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -284.2,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": -7,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 270.2,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 547.4,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 824.6,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 5,
+   "box": {
+    "x": 1101.8,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  },
+  {
+   "i": 6,
+   "box": {
+    "x": 1379,
+    "y": 2108,
+    "w": 225.3,
+    "h": 487.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 112.656,
+    "oy": 243.773
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 4603,
+    "overlap": {
+     "x": 73.9,
+     "y": 2108,
+     "w": 144.4,
+     "h": 31.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 2,
+    "overlapPx2": 7181,
+    "overlap": {
+     "x": 270.2,
+     "y": 2108,
+     "w": 225.3,
+     "h": 31.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 3,
+    "overlapPx2": 7181,
+    "overlap": {
+     "x": 547.4,
+     "y": 2108,
+     "w": 225.3,
+     "h": 31.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 4,
+    "overlapPx2": 7181,
+    "overlap": {
+     "x": 824.6,
+     "y": 2108,
+     "w": 225.3,
+     "h": 31.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 5,
+    "overlapPx2": 4219,
+    "overlap": {
+     "x": 1101.8,
+     "y": 2108,
+     "w": 132.4,
+     "h": 31.9
+    }
+   },
+   "box": {
+    "x": 73.90625,
+    "y": 1726.53125,
+    "w": 1160.265625,
+    "h": 413.34375
+   }
+  }
+ ]
+}

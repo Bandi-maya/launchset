@@ -1,0 +1,62 @@
+{
+ "card": "rise-4",
+ "template": "rise",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Watch the interest add up",
+   "rawText": "Watch the interest add up",
+   "box": {
+    "x": 117.46875,
+    "y": 172.078125,
+    "w": 1016.390625,
+    "h": 530.015625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 176.669,
+   "lineHeight": 176.669,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "94%",
+   "color": "rgb(242, 235, 221)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 23,
+    "x1": 888,
+    "y1": 524,
+    "count": 121978,
+    "probeW": 1096,
+    "probeH": 627,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 142.5,
+    "y": 739.9,
+    "w": 1061.3,
+    "h": 2300.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 530.633,
+    "oy": 1150.06
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

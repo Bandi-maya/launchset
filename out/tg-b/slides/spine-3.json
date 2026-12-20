@@ -1,0 +1,79 @@
+{
+ "card": "spine-3",
+ "template": "spine",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Pick up where you left off",
+   "rawText": "Pick up where you left off",
+   "box": {
+    "x": 319.4375,
+    "y": 823.109375,
+    "w": 744.46875,
+    "h": 232.21875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 116.107,
+   "lineHeight": 116.107,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "81.25%",
+   "color": "rgb(20, 17, 14)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 15,
+    "x1": 631,
+    "y1": 240,
+    "count": 44121,
+    "probeW": 824,
+    "probeH": 325,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 7.78
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 117.6,
+    "y": 1089.8,
+    "w": 609.6,
+    "h": 1319.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 304.781,
+    "oy": 659.633
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 592.8,
+    "y": 1089.8,
+    "w": 609.6,
+    "h": 1319.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 304.781,
+    "oy": 659.633
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

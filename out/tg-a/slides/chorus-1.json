@@ -1,0 +1,136 @@
+{
+ "card": "chorus-1",
+ "template": "chorus",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Work, sorted Plans today. Progress tomorrow.",
+   "rawText": "Work, sorted\nPlans today. Progress tomorrow.",
+   "box": {
+    "x": 158.390625,
+    "y": 685.4375,
+    "w": 1003.1875,
+    "h": 278.765625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 92.9148,
+   "lineHeight": 92.9148,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(36, 38, 43)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": -5,
+    "y0": 7,
+    "x1": 837,
+    "y1": 274,
+    "count": 48344,
+    "probeW": 1083,
+    "probeH": 374,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 45.3,
+    "y": 1064,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 428.1,
+    "y": 943.6,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 810.9,
+    "y": 1064,
+    "w": 463.8,
+    "h": 1003.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 231.922,
+    "oy": 501.898
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 5
+    },
+    "edges": [
+     "left"
+    ],
+    "boxW": 1003.2,
+    "boxH": 278.8,
+    "inkW": 842,
+    "inkH": 267,
+    "text": "Work, sorted Plans today. Progress tomorrow."
+   },
+   "box": {
+    "x": 158.390625,
+    "y": 685.4375,
+    "w": 1003.1875,
+    "h": 278.765625
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 9556,
+    "overlap": {
+     "x": 428.1,
+     "y": 943.6,
+     "w": 463.8,
+     "h": 20.6
+    }
+   },
+   "box": {
+    "x": 158.390625,
+    "y": 685.4375,
+    "w": 1003.1875,
+    "h": 278.765625
+   }
+  }
+ ]
+}

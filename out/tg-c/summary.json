@@ -1,0 +1,407 @@
+{
+ "generatedAt": "2026-12-20T13:41:42.151Z",
+ "cards": 125,
+ "elements": 125,
+ "unresolvedElements": 0,
+ "refusedCards": 0,
+ "noTextCards": 0,
+ "byAssertion": {
+  "text-over-device": 110,
+  "clipping": 30,
+  "safe-margin": 5
+ },
+ "failingCards": [
+  {
+   "card": "checker-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "checker-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "fall-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "ring-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ring-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "bouquet-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-4",
+   "assertions": [
+    "clipping",
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "bouquet-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "lean-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "lean-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "band-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "sweep-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "sweep-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "contact-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "contact-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "contact-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "contact-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "contact-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "quilt-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "vacancy-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cut-field-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "stamp-shape-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "stamp-shape-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "ink-bowl-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "ink-bowl-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "arc-plate-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "split-duotone-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "split-duotone-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "dot-chorus-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "dot-chorus-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "microtype-sheet-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "microtype-sheet-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-3",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-4",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "sideways-press-5",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "canvas-outline-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "canvas-outline-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "canvas-outline-4",
+   "assertions": [
+    "clipping"
+   ]
+  }
+ ],
+ "unresolvedCards": [],
+ "slices": {
+  "from": 51,
+  "to": 75
+ },
+ "failingCardCount": 62
+}

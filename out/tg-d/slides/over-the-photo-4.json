@@ -1,0 +1,108 @@
+{
+ "card": "over-the-photo-4",
+ "template": "over-the-photo",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Four stops, no queue",
+   "rawText": "Four stops,\nno queue",
+   "box": {
+    "x": 92.390625,
+    "y": 401.5,
+    "w": 950.390625,
+    "h": 1303.6875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 325.921,
+   "lineHeight": 325.921,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "96%",
+   "color": "rgb(24, 24, 26)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 7,
+    "y0": 33,
+    "x1": 1164,
+    "y1": 1304,
+    "count": 481642,
+    "probeW": 1321,
+    "probeH": 1441,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 369.6,
+    "y": 688.3,
+    "w": 580.8,
+    "h": 1260.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 290.398,
+    "oy": 630.164
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 213.61
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 950.4,
+    "boxH": 1303.7,
+    "inkW": 1157,
+    "inkH": 1271,
+    "text": "Four stops, no queue"
+   },
+   "box": {
+    "x": 92.390625,
+    "y": 401.5,
+    "w": 950.390625,
+    "h": 1303.6875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 590608,
+    "overlap": {
+     "x": 369.6,
+     "y": 688.3,
+     "w": 580.8,
+     "h": 1016.9
+    }
+   },
+   "box": {
+    "x": 92.390625,
+    "y": 401.5,
+    "w": 950.390625,
+    "h": 1303.6875
+   }
+  }
+ ]
+}

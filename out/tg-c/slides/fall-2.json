@@ -1,0 +1,104 @@
+{
+ "card": "fall-2",
+ "template": "fall",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your finances in focus",
+   "rawText": "Your finances\nin focus",
+   "box": {
+    "x": 702.234375,
+    "y": 189.28125,
+    "w": 564.953125,
+    "h": 459.984375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 153.331,
+   "lineHeight": 153.331,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "87.5%",
+   "color": "rgb(244, 233, 212)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 25,
+    "x1": 516,
+    "y1": 436,
+    "count": 72749,
+    "probeW": 645,
+    "probeH": 555,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 78.7,
+    "y": -143.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 359.8,
+    "y": 631,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 652.9,
+    "y": 1405.3,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 923.5,
+    "y": 2179.7,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

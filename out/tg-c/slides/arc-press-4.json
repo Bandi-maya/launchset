@@ -1,0 +1,62 @@
+{
+ "card": "arc-press-4",
+ "template": "arc-press",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "One album, all of it",
+   "rawText": "One album,\nall of it",
+   "box": {
+    "x": 212.515625,
+    "y": 172.078125,
+    "w": 894.953125,
+    "h": 226.125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 113.058,
+   "lineHeight": 113.058,
+   "family": "\"Instrument Sans\"",
+   "weight": "700",
+   "stretch": "100%",
+   "color": "rgb(33, 62, 140)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 14,
+    "x1": 611,
+    "y1": 211,
+    "count": 34714,
+    "probeW": 975,
+    "probeH": 318,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 113.5,
+    "y": 717,
+    "w": 1071.8,
+    "h": 2323.1
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 535.914,
+    "oy": 1161.54
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

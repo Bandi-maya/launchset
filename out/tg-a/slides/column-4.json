@@ -1,0 +1,98 @@
+{
+ "card": "column-4",
+ "template": "column",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Grateful, written down",
+   "rawText": "Grateful,\nwritten down",
+   "box": {
+    "x": 99,
+    "y": 860,
+    "w": 449,
+    "h": 311.484375
+   },
+   "rot": {
+    "angle": -90,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 112.86,
+   "lineHeight": 103.831,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": -1,
+    "y0": 6,
+    "x1": 419,
+    "y1": 301,
+    "count": 34389,
+    "probeW": 529,
+    "probeH": 409,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Read more this year.",
+   "rawText": "Read more this year.",
+   "box": {
+    "x": 99,
+    "y": 1161.359375,
+    "w": 422.390625,
+    "h": 149.65625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "Fraunces",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(59, 63, 158)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 15,
+    "x1": 410,
+    "y1": 145,
+    "count": 9732,
+    "probeW": 502,
+    "probeH": 230,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 660,
+    "y": 573.6,
+    "w": 592.4,
+    "h": 1285.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 296.203,
+    "oy": 642.766
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

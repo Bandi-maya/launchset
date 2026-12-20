@@ -1,0 +1,62 @@
+{
+ "card": "sideways-press-2",
+ "template": "sideways-press",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Day nine",
+   "rawText": "Day\nnine",
+   "box": {
+    "x": 128.03125,
+    "y": 172.078125,
+    "w": 446.15625,
+    "h": 264
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 132,
+   "lineHeight": 132,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "112.25%",
+   "color": "rgb(24, 24, 24)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 5,
+    "y0": 12,
+    "x1": 362,
+    "y1": 235,
+    "count": 39275,
+    "probeW": 526,
+    "probeH": 346,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 482.5,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

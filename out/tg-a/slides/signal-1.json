@@ -1,0 +1,111 @@
+{
+ "card": "signal-1",
+ "template": "signal",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Good food, faster",
+   "rawText": "Good food, faster",
+   "box": {
+    "x": 26.390625,
+    "y": 1431.125,
+    "w": 1267.1875,
+    "h": 187.671875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 187.678,
+   "lineHeight": 187.678,
+   "family": "\"Launchset Compressed\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(255, 255, 255)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 2,
+    "y0": 14,
+    "x1": 654,
+    "y1": 195,
+    "count": 66264,
+    "probeW": 1347,
+    "probeH": 297,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 7.33
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 90.4,
+    "y": 200.8,
+    "w": 1139.2,
+    "h": 2466.5
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 569.578,
+    "oy": 1233.23
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 19.8
+     },
+     {
+      "edge": "right",
+      "byPx": 19.8
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 26.390625,
+    "y": 1431.125,
+    "w": 1267.1875,
+    "h": 187.671875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 213796,
+    "overlap": {
+     "x": 90.4,
+     "y": 1431.1,
+     "w": 1139.2,
+     "h": 187.7
+    }
+   },
+   "box": {
+    "x": 26.390625,
+    "y": 1431.125,
+    "w": 1267.1875,
+    "h": 187.671875
+   }
+  }
+ ]
+}

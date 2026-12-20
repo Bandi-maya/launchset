@@ -1,0 +1,125 @@
+{
+ "card": "monolith-2",
+ "template": "monolith",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Press play, go quiet",
+   "rawText": "Press play,\ngo quiet",
+   "box": {
+    "x": 633.59375,
+    "y": 860.390625,
+    "w": 633.59375,
+    "h": 356.40625
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 178.2,
+   "lineHeight": 178.2,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": -2,
+    "y0": 20,
+    "x1": 457,
+    "y1": 370,
+    "count": 73766,
+    "probeW": 714,
+    "probeH": 453,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Stronger every week.",
+   "rawText": "Stronger every week.",
+   "box": {
+    "x": 633.59375,
+    "y": 1950.234375,
+    "w": 580.796875,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(244, 245, 247)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 15,
+    "x1": 316,
+    "y1": 68,
+    "count": 8400,
+    "probeW": 661,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -158,
+    "y": 688,
+    "w": 616,
+    "h": 1336
+   },
+   "rot": {
+    "angle": -7.999994819856548,
+    "ox": 308,
+    "oy": 668
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 2,
+     "bottom": 13.59
+    },
+    "edges": [
+     "left",
+     "bottom"
+    ],
+    "boxW": 633.6,
+    "boxH": 356.4,
+    "inkW": 459,
+    "inkH": 350,
+    "text": "Press play, go quiet"
+   },
+   "box": {
+    "x": 633.59375,
+    "y": 860.390625,
+    "w": 633.59375,
+    "h": 356.40625
+   }
+  }
+ ]
+}

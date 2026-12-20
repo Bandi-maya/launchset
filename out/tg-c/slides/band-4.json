@@ -1,0 +1,118 @@
+{
+ "card": "band-4",
+ "template": "band",
+ "slide": 4,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Eight minute pace",
+   "rawText": "Eight minute pace",
+   "box": {
+    "x": 244.1875,
+    "y": 1520.03125,
+    "w": 905.515625,
+    "h": 293.34375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 146.665,
+   "lineHeight": 146.665,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "90.75%",
+   "color": "rgb(242, 235, 221)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 4,
+    "y0": 17,
+    "x1": 731,
+    "y1": 289,
+    "count": 58549,
+    "probeW": 986,
+    "probeH": 388,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 65.5,
+    "y": 1815.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 289.9,
+    "y": 1815.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 2,
+   "box": {
+    "x": 514.3,
+    "y": 1815.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 3,
+   "box": {
+    "x": 738.7,
+    "y": 1815.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  },
+  {
+   "i": 4,
+   "box": {
+    "x": 963.1,
+    "y": 1815.4,
+    "w": 291.6,
+    "h": 631
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 145.789,
+    "oy": 315.477
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

@@ -1,0 +1,221 @@
+{
+ "card": "poster-5",
+ "template": "poster",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Bring home a story.",
+   "rawText": "Bring home a story.",
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 134.421875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 146.124,
+   "lineHeight": 134.434,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 246,
+    "y0": 10,
+    "x1": 883,
+    "y1": 152,
+    "count": 47871,
+    "probeW": 1202,
+    "probeH": 234,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 17.58
+   }
+  },
+  {
+   "i": 1,
+   "role": "headline",
+   "text": "Reef",
+   "rawText": "Reef",
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 79.2,
+   "lineHeight": 118.8,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 618,
+    "y0": 28,
+    "x1": 707,
+    "y1": 90,
+    "count": 4105,
+    "probeW": 1400,
+    "probeH": 199,
+    "touchesEdge": false
+   },
+   "measured": true
+  },
+  {
+   "i": 2,
+   "role": "caption",
+   "text": "Log every dive.",
+   "rawText": "Log every dive.",
+   "box": {
+    "x": 198,
+    "y": 1829.984375,
+    "w": 924,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"League Gothic\"",
+   "weight": "800",
+   "stretch": "100%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 351,
+    "y0": 15,
+    "x1": 574,
+    "y1": 68,
+    "count": 5750,
+    "probeW": 1004,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 456.7,
+    "y": 229.4,
+    "w": 406.5,
+    "h": 882.2
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 203.273,
+    "oy": 441.117
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 54642,
+    "overlap": {
+     "x": 456.7,
+     "y": 946.4,
+     "w": 406.5,
+     "h": 134.4
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 946.4375,
+    "w": 1122,
+    "h": 134.421875
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 1,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 46.2
+     },
+     {
+      "edge": "right",
+      "byPx": 46.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  },
+  {
+   "assertion": "duplication",
+   "element": "headline#1 / caption#2",
+   "index": 1,
+   "numbers": {
+    "pair": [
+     "headline",
+     "caption"
+    ],
+    "boxes": [
+     {
+      "x": 0,
+      "y": 1724.4,
+      "w": 1320,
+      "h": 118.8
+     },
+     {
+      "x": 198,
+      "y": 1830,
+      "w": 924,
+      "h": 74.8
+     }
+    ],
+    "overlapPx2": 12200,
+    "overlap": {
+     "x": 198,
+     "y": 1830,
+     "w": 924,
+     "h": 13.2
+    }
+   },
+   "box": {
+    "x": 0,
+    "y": 1724.390625,
+    "w": 1320,
+    "h": 118.796875
+   }
+  }
+ ]
+}

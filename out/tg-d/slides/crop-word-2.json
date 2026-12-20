@@ -1,0 +1,132 @@
+{
+ "card": "crop-word-2",
+ "template": "crop-word",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Restocked this week",
+   "rawText": "Restocked\nthis week",
+   "box": {
+    "x": -26.390625,
+    "y": 172.0625,
+    "w": 1346.390625,
+    "h": 1602
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 534.006,
+   "lineHeight": 534.006,
+   "family": "Saira",
+   "weight": "900",
+   "stretch": "96.75%",
+   "color": "rgb(26, 26, 28)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 5,
+    "y0": 56,
+    "x1": 2510,
+    "y1": 1526,
+    "count": 1073128,
+    "probeW": 2747,
+    "probeH": 1969,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 594,
+    "y": 1049.7,
+    "w": 918.7,
+    "h": 1990.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 459.359,
+    "oy": 995.195
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 1163.61
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 1346.4,
+    "boxH": 1602,
+    "inkW": 2505,
+    "inkH": 1470,
+    "text": "Restocked this week"
+   },
+   "box": {
+    "x": -26.390625,
+    "y": 172.0625,
+    "w": 1346.390625,
+    "h": 1602
+   }
+  },
+  {
+   "assertion": "safe-margin",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "edges": [
+     {
+      "edge": "left",
+      "byPx": 72.6
+     },
+     {
+      "edge": "right",
+      "byPx": 46.2
+     }
+    ],
+    "marginPx": 46.2
+   },
+   "box": {
+    "x": -26.390625,
+    "y": 172.0625,
+    "w": 1346.390625,
+    "h": 1602
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 525887,
+    "overlap": {
+     "x": 594,
+     "y": 1049.7,
+     "w": 726,
+     "h": 724.4
+    }
+   },
+   "box": {
+    "x": -26.390625,
+    "y": 172.0625,
+    "w": 1346.390625,
+    "h": 1602
+   }
+  }
+ ]
+}

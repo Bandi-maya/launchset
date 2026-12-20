@@ -1,0 +1,108 @@
+{
+ "card": "between-words-5",
+ "template": "between-words",
+ "slide": 5,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Space to breathe",
+   "rawText": "Space to\nbreathe",
+   "box": {
+    "x": 85.796875,
+    "y": 312.625,
+    "w": 553.078125,
+    "h": 427.59375
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 142.534,
+   "lineHeight": 142.534,
+   "family": "\"Roboto Serif\"",
+   "weight": "700",
+   "stretch": "150%",
+   "color": "rgb(30, 28, 26)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 15,
+    "x1": 674,
+    "y1": 406,
+    "count": 61647,
+    "probeW": 758,
+    "probeH": 519,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 508.9,
+    "y": 519.1,
+    "w": 978.1,
+    "h": 2119.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 489.055,
+    "oy": 1059.72
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 120.92
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 553.1,
+    "boxH": 427.6,
+    "inkW": 674,
+    "inkH": 391,
+    "text": "Space to breathe"
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 312.625,
+    "w": 553.078125,
+    "h": 427.59375
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 28740,
+    "overlap": {
+     "x": 508.9,
+     "y": 519.1,
+     "w": 130,
+     "h": 221.1
+    }
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 312.625,
+    "w": 553.078125,
+    "h": 427.59375
+   }
+  }
+ ]
+}

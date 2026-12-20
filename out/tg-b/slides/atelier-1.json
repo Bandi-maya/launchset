@@ -1,0 +1,143 @@
+{
+ "card": "atelier-1",
+ "template": "atelier",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "A kinder way to see more",
+   "rawText": "A kinder way to see more",
+   "box": {
+    "x": 66,
+    "y": 1003.796875,
+    "w": 792,
+    "h": 1093.046875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 218.605,
+   "lineHeight": 218.605,
+   "family": "\"Playfair Display\", Georgia, serif",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(27, 26, 24)",
+   "lines": 5,
+   "visible": true,
+   "ink": {
+    "x0": -3,
+    "y0": 44,
+    "x1": 664,
+    "y1": 1077,
+    "count": 116579,
+    "probeW": 880,
+    "probeH": 1217,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 117.6,
+    "y": 114.7,
+    "w": 609.6,
+    "h": 1319.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 304.781,
+    "oy": 659.633
+   }
+  },
+  {
+   "i": 1,
+   "box": {
+    "x": 592.8,
+    "y": 1477,
+    "w": 609.6,
+    "h": 1319.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 304.781,
+    "oy": 659.633
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "left": 3
+    },
+    "edges": [
+     "left"
+    ],
+    "boxW": 792,
+    "boxH": 1093,
+    "inkW": 667,
+    "inkH": 1033,
+    "text": "A kinder way to see more"
+   },
+   "box": {
+    "x": 66,
+    "y": 1003.796875,
+    "w": 792,
+    "h": 1093.046875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 262252,
+    "overlap": {
+     "x": 117.6,
+     "y": 1003.8,
+     "w": 609.6,
+     "h": 430.2
+    }
+   },
+   "box": {
+    "x": 66,
+    "y": 1003.796875,
+    "w": 792,
+    "h": 1093.046875
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 1,
+    "overlapPx2": 164383,
+    "overlap": {
+     "x": 592.8,
+     "y": 1477,
+     "w": 265.2,
+     "h": 619.8
+    }
+   },
+   "box": {
+    "x": 66,
+    "y": 1003.796875,
+    "w": 792,
+    "h": 1093.046875
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "card": "frame-3",
+ "template": "frame",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Eight essays, no feeds",
+   "rawText": "Eight essays, no feeds",
+   "box": {
+    "x": 99,
+    "y": 229.4375,
+    "w": 1122,
+    "h": 318.25
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 169.29,
+   "lineHeight": 159.133,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(107, 43, 43)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 10,
+    "y0": 16,
+    "x1": 1057,
+    "y1": 301,
+    "count": 83392,
+    "probeW": 1202,
+    "probeH": 421,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 264,
+    "y": -57.4,
+    "w": 792,
+    "h": 1718.6
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 396,
+    "oy": 859.312
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 252054,
+    "overlap": {
+     "x": 264,
+     "y": 229.4,
+     "w": 792,
+     "h": 318.3
+    }
+   },
+   "box": {
+    "x": 99,
+    "y": 229.4375,
+    "w": 1122,
+    "h": 318.25
+   }
+  }
+ ]
+}

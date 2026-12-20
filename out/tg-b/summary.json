@@ -1,0 +1,576 @@
+{
+ "generatedAt": "2026-12-20T13:41:03.310Z",
+ "cards": 150,
+ "elements": 165,
+ "unresolvedElements": 0,
+ "refusedCards": 0,
+ "noTextCards": 0,
+ "byAssertion": {
+  "clipping": 13,
+  "safe-margin": 34,
+  "text-over-device": 97,
+  "duplication": 5
+ },
+ "failingCards": [
+  {
+   "card": "terrace-1",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "terrace-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "patch-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "patch-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pulse-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "pulse-2",
+   "assertions": [
+    "duplication"
+   ]
+  },
+  {
+   "card": "pulse-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pulse-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "veil-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "veil-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "atelier-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "atelier-2",
+   "assertions": [
+    "clipping"
+   ]
+  },
+  {
+   "card": "atelier-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "atelier-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "cascade-2",
+   "assertions": [
+    "clipping",
+    "duplication"
+   ]
+  },
+  {
+   "card": "cascade-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cascade-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "cascade-5",
+   "assertions": [
+    "text-over-device",
+    "safe-margin",
+    "duplication"
+   ]
+  },
+  {
+   "card": "edge-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "edge-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "rise-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "corner-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "corner-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "corner-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "table-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "table-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "pool-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "many-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "many-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "many-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "many-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "many-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "blowup-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "spine-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-1",
+   "assertions": [
+    "clipping",
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "slant-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "depth-1",
+   "assertions": [
+    "clipping",
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "depth-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-1",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-2",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-3",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-4",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "turn-5",
+   "assertions": [
+    "safe-margin"
+   ]
+  },
+  {
+   "card": "fan-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "shuffle-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "steps-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "carousel-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-1",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-2",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-3",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-4",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "exit-5",
+   "assertions": [
+    "clipping",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-1",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-2",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-3",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-4",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "diamond-5",
+   "assertions": [
+    "safe-margin",
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-1",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-2",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-3",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-4",
+   "assertions": [
+    "text-over-device"
+   ]
+  },
+  {
+   "card": "line-5",
+   "assertions": [
+    "text-over-device"
+   ]
+  }
+ ],
+ "unresolvedCards": [],
+ "slices": {
+  "from": 21,
+  "to": 50
+ },
+ "failingCardCount": 87
+}

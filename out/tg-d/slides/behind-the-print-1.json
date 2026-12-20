@@ -1,0 +1,87 @@
+{
+ "card": "behind-the-print-1",
+ "template": "behind-the-print",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "See the view",
+   "rawText": "See the\nview",
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 637.546875,
+    "h": 938.671875
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 312.893,
+   "lineHeight": 312.893,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "88.75%",
+   "color": "rgb(28, 34, 42)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 29,
+    "x1": 782,
+    "y1": 871,
+    "count": 267764,
+    "probeW": 914,
+    "probeH": 1070,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -153.1,
+    "y": 1201.7,
+    "w": 848.8,
+    "h": 1838.4
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 424.375,
+    "oy": 919.188
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 144.45
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 637.5,
+    "boxH": 938.7,
+    "inkW": 781,
+    "inkH": 842,
+    "text": "See the view"
+   },
+   "box": {
+    "x": 85.796875,
+    "y": 172.078125,
+    "w": 637.546875,
+    "h": 938.671875
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "card": "foundry-2",
+ "template": "foundry",
+ "slide": 2,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Your watchlist, your rules",
+   "rawText": "Your watchlist,\nyour rules",
+   "box": {
+    "x": 633.59375,
+    "y": 860.390625,
+    "w": 633.59375,
+    "h": 403.03125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 141.429,
+   "lineHeight": 134.357,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 3,
+   "visible": true,
+   "ink": {
+    "x0": 0,
+    "y0": 15,
+    "x1": 626,
+    "y1": 416,
+    "count": 61686,
+    "probeW": 714,
+    "probeH": 502,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "bottom": 12.97
+   }
+  },
+  {
+   "i": 1,
+   "role": "caption",
+   "text": "Built for the long haul.",
+   "rawText": "Built for the long haul.",
+   "box": {
+    "x": 633.59375,
+    "y": 1950.234375,
+    "w": 580.796875,
+    "h": 74.828125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 55.44,
+   "lineHeight": 74.844,
+   "family": "\"Instrument Sans\"",
+   "weight": "600",
+   "stretch": "100%",
+   "color": "rgb(241, 235, 221)",
+   "lines": 1,
+   "visible": true,
+   "ink": {
+    "x0": 3,
+    "y0": 16,
+    "x1": 576,
+    "y1": 69,
+    "count": 9310,
+    "probeW": 661,
+    "probeH": 155,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": -158.4,
+    "y": 688.3,
+    "w": 615.6,
+    "h": 1336
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 307.82,
+    "oy": 667.977
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}

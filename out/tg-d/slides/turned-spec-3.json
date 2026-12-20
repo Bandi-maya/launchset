@@ -1,0 +1,108 @@
+{
+ "card": "turned-spec-3",
+ "template": "turned-spec",
+ "slide": 3,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Right the first time",
+   "rawText": "Right the\nfirst time",
+   "box": {
+    "x": 138.59375,
+    "y": 172.0625,
+    "w": 277.1875,
+    "h": 960
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 240.002,
+   "lineHeight": 240.002,
+   "family": "\"Bricolage Grotesque\"",
+   "weight": "800",
+   "stretch": "98.5%",
+   "color": "rgb(232, 238, 246)",
+   "lines": 4,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": 27,
+    "x1": 545,
+    "y1": 922,
+    "count": 170255,
+    "probeW": 648,
+    "probeH": 1082,
+    "touchesEdge": false
+   },
+   "measured": true
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 190.1,
+    "y": 1003.8,
+    "w": 939.8,
+    "h": 2036.3
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 469.914,
+    "oy": 1018.13
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": [
+  {
+   "assertion": "clipping",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "overflowPx": {
+     "right": 267.81
+    },
+    "edges": [
+     "right"
+    ],
+    "boxW": 277.2,
+    "boxH": 960,
+    "inkW": 544,
+    "inkH": 895,
+    "text": "Right the first time"
+   },
+   "box": {
+    "x": 138.59375,
+    "y": 172.0625,
+    "w": 277.1875,
+    "h": 960
+   }
+  },
+  {
+   "assertion": "text-over-device",
+   "element": "headline",
+   "index": 0,
+   "numbers": {
+    "device": 0,
+    "overlapPx2": 28946,
+    "overlap": {
+     "x": 190.1,
+     "y": 1003.8,
+     "w": 225.7,
+     "h": 128.3
+    }
+   },
+   "box": {
+    "x": 138.59375,
+    "y": 172.0625,
+    "w": 277.1875,
+    "h": 960
+   }
+  }
+ ]
+}

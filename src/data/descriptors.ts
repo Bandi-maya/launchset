@@ -70,6 +70,21 @@ for (const [id, rec] of Object.entries(SPACE_BATCH1 as unknown as Record<string,
     arcStretch: (rec as { arcStretch?: number | null }).arcStretch ?? null,
     zOrder: (rec as { zOrder?: string | null }).zOrder ?? null,
   }
+  // The scrim is legibility, so it belongs on every slide that sets type over a
+  // body, not only on the cover: writing it to geometry[0] left slides 2-5 of a
+  // scrim-declaring card drawing type straight over a device with nothing behind
+  // it. Each slide's own headline box carries the scrim; a slide with no
+  // headline of its own inherits the cover's box.
+  if (scrim) {
+    const alpha = scrim.alpha ?? 0.45
+    const color = scrim.color ?? '#000000'
+    for (const g of geometry) {
+      const texts = (g.texts ?? []) as Array<{ role?: string; x: number; y: number; w: number; h: number | null }>
+      const own = texts.find((t) => t.role === 'headline') ?? head
+      if (!own) continue
+      ;(g as Record<string, unknown>).scrim = { x: own.x, y: own.y, w: own.w, h: own.h ?? 0.2, color, alpha }
+    }
+  }
   d.geometry = geometry
 }
 

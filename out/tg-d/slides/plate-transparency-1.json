@@ -1,0 +1,65 @@
+{
+ "card": "plate-transparency-1",
+ "template": "plate-transparency",
+ "slide": 1,
+ "rendered": true,
+ "elements": [
+  {
+   "i": 0,
+   "role": "headline",
+   "text": "Clear as day",
+   "rawText": "Clear as\nday",
+   "box": {
+    "x": 201.953125,
+    "y": 172.078125,
+    "w": 702.234375,
+    "h": 192.3125
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 0,
+    "oy": 0
+   },
+   "fontSize": 96.1488,
+   "lineHeight": 96.1488,
+   "family": "Anybody",
+   "weight": "900",
+   "stretch": "97.25%",
+   "color": "rgb(17, 17, 17)",
+   "lines": 2,
+   "visible": true,
+   "ink": {
+    "x0": 1,
+    "y0": -2,
+    "x1": 459,
+    "y1": 193,
+    "count": 27289,
+    "probeW": 782,
+    "probeH": 273,
+    "touchesEdge": false
+   },
+   "measured": true,
+   "verticalInkOverflow": {
+    "top": 2
+   }
+  }
+ ],
+ "devices": [
+  {
+   "i": 0,
+   "box": {
+    "x": 186.1,
+    "y": 777.2,
+    "w": 1044.1,
+    "h": 2262.8
+   },
+   "rot": {
+    "angle": 0,
+    "ox": 522.055,
+    "oy": 1131.42
+   }
+  }
+ ],
+ "unresolved": [],
+ "fails": []
+}
