@@ -76,6 +76,14 @@ Dev pages are wired in `src/main.tsx` by hash: `#/__check`, `#/__diff`, `#/__sim
 2. **The type box field.** Measure the type block's box off all twenty-six references and place type in its box and devices in theirs. Mark any reference whose type is too thin or low-contrast to bound reliably, and use the card minus the device region for that one rather than inventing a number.
 3. **Re-render and re-run `check:fit`.** If the type box clears seven of the nine, the placement model is sound and the rest is data. If it clears two, the model is wrong at a deeper level and that is worth knowing before any more templates are converted.
 
+## Vendored files with local changes
+
+`src/lib/sample-screens.js` is vendored and is **not** to be edited casually, with one exception that is already in place:
+
+- Line 8 is the library's CSS reset. It shipped as `*,*::before,*::after{...}`, unscoped, and the library injects it into the main document the first time any card draws. Being unlayered it beat every Tailwind spacing utility, so in the built app `px-4` computed to zero, cards lost their padding and the Use button was clipped. It is scoped here to `.scr,.scr *,.scr *::before,.scr *::after`.
+
+**A re-vendor must reapply that scope**, or the layout break returns silently and looks exactly as it did. Do not move the scope into a wrapper stylesheet: a wrapper would need `!important` to beat a rule the library injects at mount, and that arms race is worse than one documented edit.
+
 ## Mistakes that cost the most, so you do not repeat them
 
 **The instrument was wrong seven times, the design never.** In order: devices paired by their text; a selector that omitted icons and photos; an extractor that took the first headline element so split covers lost half their type; a rotated block's bounding rect recorded as its box; a measurement baseline that contained only the slots that drew under the sample copy; a capture page that stacked five slides on top of each other so every "slide match" compared a card with itself; and a union-of-text-boxes measure that reported a dropped caption as movement.
