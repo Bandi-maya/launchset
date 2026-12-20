@@ -9692,7 +9692,8 @@
   "surface": {
    "kind": "ground",
    "from": "#EFE7D8",
-   "photo": "27.jpg"
+   "photo": "27.jpg",
+   "gradeFilter": "sepia(0.22) saturate(1.12) brightness(1.05)"
   },
   "roles": {
    "base": "#EFE7D8",
@@ -12028,9 +12029,8 @@
    }
   ],
   "surface": {
-   "kind": "ground",
-   "from": "#9A9A98",
-   "photo": "35.jpg"
+   "kind": "flat",
+   "from": "#9A9A98"
   },
   "roles": {
    "base": "#9A9A98",
@@ -14626,7 +14626,8 @@
   "surface": {
    "kind": "ground",
    "from": "#F4E9D4",
-   "photo": "42.jpg"
+   "photo": "42.jpg",
+   "gradeFilter": "saturate(0.22) hue-rotate(228deg) brightness(0.96) contrast(1.06)"
   },
   "roles": {
    "base": "#F4E9D4",
@@ -25697,7 +25698,8 @@
   "surface": {
    "kind": "ground",
    "from": "#F6EEDE",
-   "photo": "68.jpg"
+   "photo": "68.jpg",
+   "gradeFilter": "sepia(0.28) saturate(1.14) brightness(1.05)"
   },
   "roles": {
    "base": "#F6EEDE",
@@ -26284,7 +26286,9 @@
   "surface": {
    "kind": "ground",
    "from": "#F3E0C6",
-   "photo": "70.jpg"
+   "photo": "70.jpg",
+   "gradeFilter": "contrast(1.28) saturate(0.45) sepia(0.18)",
+   "gradeOverlay": "linear-gradient(168deg, rgba(226,214,186,0.55) 0%, rgba(226,214,186,0.15) 46%, rgba(96,104,72,0.5) 54%, rgba(96,104,72,0.62) 100%)"
   },
   "roles": {
    "base": "#F3E0C6",
@@ -26847,9 +26851,8 @@
    }
   ],
   "surface": {
-   "kind": "ground",
-   "from": "#F1EADB",
-   "photo": "72.jpg"
+   "kind": "flat",
+   "from": "#F1EADB"
   },
   "roles": {
    "base": "#F1EADB",
@@ -27698,7 +27701,8 @@
   "surface": {
    "kind": "ground",
    "from": "#D0C8B8",
-   "photo": "75.jpg"
+   "photo": "75.jpg",
+   "gradeFilter": "saturate(0.32) brightness(1.1) contrast(0.98)"
   },
   "roles": {
    "base": "#D0C8B8",
@@ -28247,7 +28251,8 @@
   "surface": {
    "kind": "ground",
    "from": "#EEE4D2",
-   "photo": "77.jpg"
+   "photo": "77.jpg",
+   "gradeFilter": "grayscale(1) sepia(0.34) contrast(1.18) brightness(1.06)"
   },
   "roles": {
    "base": "#EEE4D2",
@@ -28824,10 +28829,9 @@
    }
   ],
   "surface": {
-   "kind": "ground",
+   "kind": "panel",
    "from": "#ECE6D8",
-   "to": "#B04222",
-   "photo": "79.jpg"
+   "to": "#B04222"
   },
   "roles": {
    "base": "#ECE6D8",
@@ -29674,7 +29678,8 @@
   "surface": {
    "kind": "ground",
    "from": "#CECECA",
-   "photo": "82.jpg"
+   "photo": "82.jpg",
+   "gradeFilter": "saturate(0.28) hue-rotate(196deg) brightness(1.03) contrast(1.12)"
   },
   "roles": {
    "base": "#CECECA",
@@ -29962,9 +29967,8 @@
    }
   ],
   "surface": {
-   "kind": "ground",
-   "from": "#F0EADE",
-   "photo": "83.jpg"
+   "kind": "flat",
+   "from": "#F0EADE"
   },
   "roles": {
    "base": "#F0EADE",
@@ -31376,7 +31380,8 @@
   "surface": {
    "kind": "ground",
    "from": "#F0ECE2",
-   "photo": "88.jpg"
+   "photo": "88.jpg",
+   "gradeFilter": "saturate(0.42) brightness(1.09)"
   },
   "roles": {
    "base": "#F0ECE2",
@@ -31657,10 +31662,9 @@
    }
   ],
   "surface": {
-   "kind": "ground",
+   "kind": "panel",
    "from": "#E8E2D2",
-   "to": "#FAF6EC",
-   "photo": "89.jpg"
+   "to": "#FAF6EC"
   },
   "roles": {
    "base": "#E8E2D2",
@@ -32508,7 +32512,8 @@
   "surface": {
    "kind": "ground",
    "from": "#D0C8B8",
-   "photo": "92.jpg"
+   "photo": "92.jpg",
+   "gradeFilter": "saturate(0.24) brightness(1.14)"
   },
   "roles": {
    "base": "#D0C8B8",

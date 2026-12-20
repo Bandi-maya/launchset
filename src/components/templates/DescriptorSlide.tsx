@@ -86,6 +86,9 @@ export interface Descriptor {
     /** Reference luminance in the type zone and the device zone, 0-255. */
     typeZone?: number
     deviceZone?: number
+    /** The grade a photographic ground needs, as a CSS filter and an optional overlay. */
+    gradeFilter?: string
+    gradeOverlay?: string
   }
   roles: { base: string; type: string; accent: string; frame: string; base2?: string }
   headline: string
@@ -410,9 +413,12 @@ export function DescriptorSlide({
               backgroundImage: `url(${d.surface.photo})`,
               backgroundSize: 'cover',
               backgroundPosition: 'center',
-              filter: 'saturate(0.96) contrast(1.04)',
+              filter: d.surface.gradeFilter ?? 'saturate(0.96) contrast(1.04)',
             }}
           />
+          {d.surface.gradeOverlay ? (
+            <div style={{ position: 'absolute', inset: 0, background: d.surface.gradeOverlay, mixBlendMode: 'multiply' }} />
+          ) : null}
           {/* The photographs carry no light of their own, so the card supplies the
               direction: a soft top-left lift and a lower-right fall-off. */}
           <div

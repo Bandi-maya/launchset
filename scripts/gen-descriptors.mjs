@@ -15,6 +15,7 @@ const records = JSON.parse(readFileSync('src/data/descriptor-records.json', 'utf
 const geometry = JSON.parse(readFileSync('src/data/geometry.json', 'utf8'))
 const covers = JSON.parse(readFileSync('src/data/cover-measurements.json', 'utf8'))
 const groundSource = readFileSync('src/data/grounds.ts', 'utf8')
+const gradeSource = groundSource.split('GROUND_GRADE')[1]?.split('GROUND_REVERTED')[0] ?? ''
 const photoFor = (n) => {
   const block = (groundSource.split('GROUND_PHOTO')[1] ?? '').split('GROUND_REVERTED')[0]
   return new RegExp(`'${n}':\\s*'`).test(block)
@@ -86,10 +87,14 @@ for (const [id, cover] of Object.entries(measured)) {
     : []
   const bodies = (cover.devices ?? []).map((d) => ({ x: d.x, y: d.y, w: d.w, h: d.h ?? null, rotate: d.rotate ?? 0 }))
   const photo = cover.n && photoFor(String(cover.n))
+  const gradeKey = cover.n ? `'${cover.n}': {` : ''
+  const gradeBlock = gradeKey ? (gradeSource.split(gradeKey)[1] ?? '').split('},')[0] : ''
+  const filter = /filter: '([^']+)'/.exec(gradeBlock)?.[1]
+  const overlay = /overlay:\s*\n?\s*'([^']+)'/.exec(gradeBlock)?.[1]
   out[id] = {
     ...base,
     name: cover.name ?? base.name,
-    ...(photo ? { surface: { ...base.surface, kind: 'ground', photo: `${cover.n}.jpg` } } : {}),
+    ...(photo ? { surface: { ...base.surface, kind: 'ground', photo: `${cover.n}.jpg`, gradeFilter: filter, gradeOverlay: overlay } } : {}),
     measured: true,
     slides: 'derived',
     cover,
