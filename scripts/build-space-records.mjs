@@ -14,7 +14,7 @@ const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.jso
 const KEYS = Object.keys(generated)
 const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
 
-const batches = ['content/batch1-v2.json', 'content/batch2.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+const batches = ['content/batch1-v3.json', 'content/batch2-v2.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
 
 const records = {}
 const declared = {}
@@ -65,7 +65,12 @@ for (const batch of batches) {
       stretch: assigned ? row.wdth : null,
       decoration: null,
       ruleBox: null,
-      color: treatment && treatment.type === 'knockout' ? treatment.colour : null,
+      color:
+        treatment && treatment.type === 'knockout'
+          ? treatment.colour
+          : treatment && treatment.type === 'band'
+            ? '#FFFFFF'
+            : null,
     }
 
     records[slug] = {
@@ -75,6 +80,10 @@ for (const batch of batches) {
       bodies,
       texts: [text],
       scrim: treatment && treatment.type === 'scrim' ? { color: treatment.colour, alpha: treatment.alpha ?? 0.45 } : null,
+      band:
+        treatment && treatment.type === 'band'
+          ? { color: treatment.colour, y: tb.y, h: tb.h }
+          : null,
       capPx: cap ?? null,
       faceSource: assigned ? 'face table' : 'none',
       lineBudget: t.lineBudget9x19p5 ?? null,

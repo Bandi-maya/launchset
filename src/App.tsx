@@ -6,6 +6,7 @@ import { Hub } from './components/hub/Hub'
 import { Studio } from './components/studio/Studio'
 import { NotFound } from './components/hub/NotFound'
 import { ContentPage } from './components/content/ContentPage'
+import { Checker } from './components/content/Checker'
 import { Footer } from './components/content/Footer'
 import { PAGE_BY_ROUTE } from './data/content-pages'
 import { Skeleton } from './components/ui/ui'
@@ -16,6 +17,7 @@ type Route =
   | { kind: 'editor'; id: string }
   | { kind: 'studio'; id: string }
   | { kind: 'content'; path: string }
+  | { kind: 'checker' }
   | { kind: 'missing'; path: string }
 
 function parse(hash: string): Route {
@@ -23,6 +25,7 @@ function parse(hash: string): Route {
   const clean = raw.split('?')[0]
   if (clean === '' || clean === '/' || clean === '/projects') return { kind: 'hub' }
   if (clean.startsWith('/new')) return { kind: 'new' }
+  if (clean === '/checker') return { kind: 'checker' }
   if (PAGE_BY_ROUTE[clean.replace(/^\//, '')]) return { kind: 'content', path: clean }
   const studio = clean.match(/^\/p\/([^/]+)\/studio$/)
   if (studio) return { kind: 'studio', id: studio[1] }
@@ -100,6 +103,10 @@ export function App() {
         onExit={() => go('#/')}
       />
     )
+  }
+
+  if (route.kind === 'checker') {
+    return <Checker onHome={() => go('#/')} />
   }
 
   if (route.kind === 'content') {

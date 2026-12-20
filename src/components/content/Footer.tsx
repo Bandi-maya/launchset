@@ -4,6 +4,7 @@
  * the page it links to says how it was checked.
  */
 const LINKS: Array<{ href: string; label: string }> = [
+  { href: '#/checker', label: 'Check a file' },
   { href: '#/guides', label: 'Guides' },
   { href: '#/faq', label: 'Questions' },
   { href: '#/guides/transparency-and-alpha', label: 'Transparency' },

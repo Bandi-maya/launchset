@@ -1,0 +1,1972 @@
+{
+  "schema": "launchset.store-rules/1",
+  "generated": "2026-12-20",
+  "purpose": "Store screenshot rules as data, for the editor's checker and for the guidance pages. Sizes, counts, formats, alpha rules, aspect limits and rejection reasons per slot.",
+  "how_to_use": [
+    "Apple: match a file by exact width and height inside one slot. A near miss is not a match.",
+    "Google Play: validate a file against a section the user has chosen. Pixels alone cannot tell a phone screenshot from a tablet one, so the section is an input, not an inference.",
+    "Every slot carries its own count range, format list and alpha rule, because they differ inside the same store.",
+    "rejections[] is written for display: stage says whether the failure happens at upload, at review, or after the listing is live."
+  ],
+  "sources": [
+    {
+      "store": "apple-app-store",
+      "title": "Screenshot specifications",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications/",
+      "checked": "2026-12-20"
+    },
+    {
+      "store": "apple-app-store",
+      "title": "App preview specifications",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-preview-specifications/",
+      "checked": "2026-12-20"
+    },
+    {
+      "store": "apple-app-store",
+      "title": "App Review Guidelines (2.3.1 to 2.3.7)",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "checked": "2026-12-20"
+    },
+    {
+      "store": "google-play",
+      "title": "Add preview assets to showcase your app",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9866151",
+      "checked": "2026-12-20"
+    }
+  ],
+  "stores": [
+    {
+      "id": "apple-app-store",
+      "name": "Apple App Store",
+      "console": "App Store Connect",
+      "console_url": "https://appstoreconnect.apple.com",
+      "file_rules": {
+        "formats": [
+          "png",
+          "jpg",
+          "jpeg"
+        ],
+        "alpha": false,
+        "colour": "RGB, 8 bit per channel",
+        "max_bytes": null,
+        "max_bytes_note": "Apple does not publish a screenshot file size limit on its specification page.",
+        "exact_sizes_only": true
+      },
+      "count": {
+        "min": 1,
+        "max": 10,
+        "scope": "per device size, per localization"
+      },
+      "aspect_rule": "No tolerance. Only the listed pixel sizes are accepted, in portrait or landscape orientation.",
+      "overlays": {
+        "text_allowed": true,
+        "device_frames_allowed": true,
+        "rule": "Guideline 2.3.3: screenshots may include text and image overlays, and must show the app in use, not merely title art, a login page or a splash screen."
+      },
+      "required_slots": [
+        "iphone-dynamic-island-medium",
+        "ipad-13"
+      ],
+      "required_note": "At least one iPhone screenshot, and at least one iPad 13 inch screenshot if the app runs on iPad. Other device sizes scale down from the highest resolution supplied.",
+      "content_rules": [
+        "No alpha channel and no transparency.",
+        "No prices, rankings or promotional terms in the image (Guideline 2.3.7).",
+        "Screenshots must show the app in use (Guideline 2.3.3).",
+        "Metadata, screenshots included, must accurately reflect the app's core experience and stay current (Guideline 2.3).",
+        "Do not promote content or services the app does not offer (Guideline 2.3.1(a)).",
+        "If the app sells items or subscriptions, screenshots must make clear that featured items need an extra purchase (Guideline 2.3.2)."
+      ],
+      "rejections": [
+        {
+          "stage": "upload",
+          "reason": "File size does not match an accepted size for the slot.",
+          "fix": "Export at the exact pixel size for that slot."
+        },
+        {
+          "stage": "upload",
+          "reason": "File carries an alpha channel.",
+          "fix": "Flatten onto an opaque background and export PNG without transparency."
+        },
+        {
+          "stage": "review",
+          "reason": "Screenshot shows only title art, a login page or a splash screen (2.3.3).",
+          "fix": "Replace it with a screen that shows the app in use."
+        },
+        {
+          "stage": "review",
+          "reason": "Screenshot promotes a feature the app does not actually offer (2.3.1(a)).",
+          "fix": "Screenshot the build you are submitting."
+        },
+        {
+          "stage": "review",
+          "reason": "Screenshot contains a price or promotional term (2.3.7).",
+          "fix": "Remove the price and keep copy specific to the app."
+        },
+        {
+          "stage": "review",
+          "reason": "Screenshot does not accurately reflect the app or is out of date (2.3).",
+          "fix": "Replace with a current capture of the shipped build."
+        },
+        {
+          "stage": "review",
+          "reason": "Screenshot shows paid items without saying they need an extra purchase (2.3.2).",
+          "fix": "Say in the image or the description that the item is an in-app purchase."
+        }
+      ],
+      "slots": [
+        {
+          "id": "iphone-duo",
+          "label": "iPhone Duo",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": "2027-04-01",
+          "required_note": "Optional today. Required from April 2027 for apps built with the iOS 27.1 SDK or later.",
+          "screens": {
+            "outer display": {
+              "portrait": [
+                1398,
+                2034
+              ],
+              "landscape": [
+                2034,
+                1398
+              ]
+            },
+            "inner display": {
+              "portrait": [
+                2007,
+                2853
+              ],
+              "landscape": [
+                2853,
+                2007
+              ]
+            }
+          },
+          "notes": [
+            "Two screens, each its own slot inside this device size.",
+            "Supplying the set shows a 'made for iPhone Duo' badge on the product page.",
+            "Resizing a phone export to these sizes changes the aspect ratio and is visible."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-dynamic-island-large",
+          "label": "iPhone with Dynamic Island (large display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Not required if a smaller iPhone size is supplied. Apple scales this size down to the smaller slots.",
+          "sizes": [
+            {
+              "portrait": [
+                1260,
+                2736
+              ],
+              "landscape": [
+                2736,
+                1260
+              ]
+            },
+            {
+              "portrait": [
+                1290,
+                2796
+              ],
+              "landscape": [
+                2796,
+                1290
+              ]
+            },
+            {
+              "portrait": [
+                1320,
+                2868
+              ],
+              "landscape": [
+                2868,
+                1320
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone Air",
+            "iPhone 18 Pro Max",
+            "iPhone 17 Pro Max",
+            "iPhone 16 Pro Max",
+            "iPhone 16 Plus",
+            "iPhone 15 Pro Max",
+            "iPhone 15 Plus",
+            "iPhone 14 Pro Max"
+          ],
+          "notes": [
+            "Highest current iPhone resolution. Provide it and Apple fills smaller iPhone slots by scaling down."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-face-id-large",
+          "label": "iPhone with Face ID (large display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required only if no Dynamic Island (large display) screenshot is supplied.",
+          "sizes": [
+            {
+              "portrait": [
+                1284,
+                2778
+              ],
+              "landscape": [
+                2778,
+                1284
+              ]
+            },
+            {
+              "portrait": [
+                1242,
+                2688
+              ],
+              "landscape": [
+                2688,
+                1242
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone 14 Plus",
+            "iPhone 13 Pro Max",
+            "iPhone 12 Pro Max",
+            "iPhone 11 Pro Max",
+            "iPhone 11",
+            "iPhone XS Max",
+            "iPhone XR"
+          ],
+          "notes": [
+            "Falls back to scaled Dynamic Island (large display) screenshots when not supplied."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-dynamic-island-medium",
+          "label": "iPhone with Dynamic Island (medium display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": true,
+          "required_from": null,
+          "required_note": "This is the required iPhone slot. At least one iPhone screenshot is mandatory.",
+          "sizes": [
+            {
+              "portrait": [
+                1179,
+                2556
+              ],
+              "landscape": [
+                2556,
+                1179
+              ]
+            },
+            {
+              "portrait": [
+                1206,
+                2622
+              ],
+              "landscape": [
+                2622,
+                1206
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone 18 Pro",
+            "iPhone 17 Pro",
+            "iPhone 17",
+            "iPhone 16 Pro",
+            "iPhone 16",
+            "iPhone 15 Pro",
+            "iPhone 15",
+            "iPhone 14 Pro"
+          ],
+          "notes": [
+            "Falls back to scaled Face ID (large display) screenshots when not supplied."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-face-id-medium",
+          "label": "iPhone with Face ID (medium display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": null,
+          "sizes": [
+            {
+              "portrait": [
+                1170,
+                2532
+              ],
+              "landscape": [
+                2532,
+                1170
+              ]
+            },
+            {
+              "portrait": [
+                1125,
+                2436
+              ],
+              "landscape": [
+                2436,
+                1125
+              ]
+            },
+            {
+              "portrait": [
+                1080,
+                2340
+              ],
+              "landscape": [
+                2340,
+                1080
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone 17e",
+            "iPhone 16e",
+            "iPhone 14",
+            "iPhone 13 Pro",
+            "iPhone 13",
+            "iPhone 13 mini",
+            "iPhone 12 Pro",
+            "iPhone 12",
+            "iPhone 12 mini",
+            "iPhone 11 Pro",
+            "iPhone XS",
+            "iPhone X"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-home-button-large",
+          "label": "iPhone with Home Button (large display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": null,
+          "sizes": [
+            {
+              "portrait": [
+                1242,
+                2208
+              ],
+              "landscape": [
+                2208,
+                1242
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone 8 Plus",
+            "iPhone 7 Plus",
+            "iPhone 6s Plus",
+            "iPhone 6 Plus"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-home-button-medium",
+          "label": "iPhone with Home Button (medium display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": null,
+          "sizes": [
+            {
+              "portrait": [
+                750,
+                1334
+              ],
+              "landscape": [
+                1334,
+                750
+              ]
+            }
+          ],
+          "devices": [
+            "iPhone SE (3rd and 2nd generation)",
+            "iPhone 8",
+            "iPhone 7",
+            "iPhone 6s",
+            "iPhone 6"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-home-button-4in",
+          "label": "iPhone with Home Button (4 inch display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": null,
+          "sizes": [
+            {
+              "portrait": [
+                640,
+                1096
+              ],
+              "landscape": [
+                1136,
+                600
+              ],
+              "variant": "without status bar"
+            },
+            {
+              "portrait": [
+                640,
+                1136
+              ],
+              "landscape": [
+                1136,
+                640
+              ],
+              "variant": "with status bar"
+            }
+          ],
+          "devices": [
+            "iPhone SE (1st generation)",
+            "iPhone 5s",
+            "iPhone 5c",
+            "iPhone 5"
+          ],
+          "notes": [
+            "Two portrait sizes differ only by the status bar. Keep the status bar and use 640 x 1136."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "iphone-home-button-35in",
+          "label": "iPhone with Home Button (3.5 inch display)",
+          "device_class": "phone",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": null,
+          "sizes": [
+            {
+              "portrait": [
+                640,
+                920
+              ],
+              "landscape": [
+                960,
+                600
+              ],
+              "variant": "without status bar"
+            },
+            {
+              "portrait": [
+                640,
+                960
+              ],
+              "landscape": [
+                960,
+                640
+              ],
+              "variant": "with status bar"
+            }
+          ],
+          "devices": [
+            "iPhone 4s",
+            "iPhone 4"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "ipad-13",
+          "label": "iPad 13 inch display",
+          "device_class": "tablet",
+          "orientation": "portrait and landscape",
+          "required": true,
+          "required_from": null,
+          "required_note": "Required if the app runs on iPad.",
+          "sizes": [
+            {
+              "portrait": [
+                2064,
+                2752
+              ],
+              "landscape": [
+                2752,
+                2064
+              ]
+            },
+            {
+              "portrait": [
+                2048,
+                2732
+              ],
+              "landscape": [
+                2732,
+                2048
+              ]
+            }
+          ],
+          "devices": [
+            "iPad Pro (M5, M4)",
+            "iPad Pro (6th to 1st generation)",
+            "iPad Air (M4, M3, M2)"
+          ],
+          "notes": [
+            "2048 x 2732 is also the 12.9 inch size. Both are accepted in this slot.",
+            "Pick one of the two and stay with it across the set."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "ipad-12-9",
+          "label": "iPad 12.9 inch display",
+          "device_class": "tablet",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Falls back to scaled 13 inch screenshots.",
+          "sizes": [
+            {
+              "portrait": [
+                2048,
+                2732
+              ],
+              "landscape": [
+                2732,
+                2048
+              ]
+            }
+          ],
+          "devices": [
+            "iPad Pro (2nd generation)"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "ipad-11",
+          "label": "iPad 11 inch display",
+          "device_class": "tablet",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Falls back to scaled 13 inch screenshots.",
+          "sizes": [
+            {
+              "portrait": [
+                1488,
+                2266
+              ],
+              "landscape": [
+                2266,
+                1488
+              ]
+            },
+            {
+              "portrait": [
+                1512,
+                2316
+              ],
+              "landscape": [
+                2316,
+                1512
+              ]
+            },
+            {
+              "portrait": [
+                1668,
+                2420
+              ],
+              "landscape": [
+                2420,
+                1668
+              ]
+            },
+            {
+              "portrait": [
+                1668,
+                2388
+              ],
+              "landscape": [
+                2388,
+                1668
+              ]
+            },
+            {
+              "portrait": [
+                1640,
+                2360
+              ],
+              "landscape": [
+                2360,
+                1640
+              ]
+            }
+          ],
+          "devices": [
+            "iPad Pro (M5, M4)",
+            "iPad Air",
+            "iPad (A16)",
+            "iPad (10th generation)",
+            "iPad mini (A20 Pro, A17 Pro, 6th generation)"
+          ],
+          "notes": [
+            "1668 x 2388 and 1668 x 2420 share a width and differ by 32 pixels. Check both numbers."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "ipad-10-5",
+          "label": "iPad 10.5 inch display",
+          "device_class": "tablet",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Falls back to scaled 12.9 inch screenshots.",
+          "sizes": [
+            {
+              "portrait": [
+                1668,
+                2224
+              ],
+              "landscape": [
+                2224,
+                1668
+              ]
+            }
+          ],
+          "devices": [
+            "iPad Pro",
+            "iPad Air (3rd generation)",
+            "iPad (9th, 8th, 7th generation)"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "ipad-9-7",
+          "label": "iPad 9.7 inch display",
+          "device_class": "tablet",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Falls back to scaled 10.5 inch screenshots.",
+          "sizes": [
+            {
+              "portrait": [
+                1536,
+                2008
+              ],
+              "landscape": [
+                2048,
+                1496
+              ],
+              "variant": "without status bar"
+            },
+            {
+              "portrait": [
+                1536,
+                2048
+              ],
+              "landscape": [
+                2048,
+                1536
+              ],
+              "variant": "with status bar"
+            },
+            {
+              "portrait": [
+                768,
+                1004
+              ],
+              "landscape": [
+                1024,
+                748
+              ],
+              "variant": "without status bar, half scale"
+            },
+            {
+              "portrait": [
+                768,
+                1024
+              ],
+              "landscape": [
+                1024,
+                768
+              ],
+              "variant": "with status bar, half scale"
+            }
+          ],
+          "devices": [
+            "older iPad, iPad Air, iPad mini 5th generation and older"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "mac",
+          "label": "Mac",
+          "device_class": "desktop",
+          "orientation": "landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required for Mac apps.",
+          "sizes": [
+            {
+              "portrait": null,
+              "landscape": [
+                1280,
+                800
+              ]
+            },
+            {
+              "portrait": null,
+              "landscape": [
+                1440,
+                900
+              ]
+            },
+            {
+              "portrait": null,
+              "landscape": [
+                2560,
+                1600
+              ]
+            },
+            {
+              "portrait": null,
+              "landscape": [
+                2880,
+                1800
+              ]
+            }
+          ],
+          "aspect_rule": "16:10",
+          "devices": [
+            "Mac"
+          ],
+          "notes": [
+            "One of the listed sizes, 16:10 aspect ratio."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "apple-tv",
+          "label": "Apple TV",
+          "device_class": "tv",
+          "orientation": "landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required for Apple TV apps.",
+          "sizes": [
+            {
+              "portrait": null,
+              "landscape": [
+                1920,
+                1080
+              ]
+            },
+            {
+              "portrait": null,
+              "landscape": [
+                3840,
+                2160
+              ]
+            }
+          ],
+          "devices": [
+            "Apple TV"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "vision-pro",
+          "label": "Apple Vision Pro",
+          "device_class": "headset",
+          "orientation": "landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required for Vision Pro apps.",
+          "sizes": [
+            {
+              "portrait": null,
+              "landscape": [
+                3840,
+                2160
+              ]
+            }
+          ],
+          "devices": [
+            "Apple Vision Pro"
+          ],
+          "notes": [],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        },
+        {
+          "id": "apple-watch",
+          "label": "Apple Watch",
+          "device_class": "watch",
+          "orientation": "portrait",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required for Apple Watch apps.",
+          "sizes": [
+            {
+              "portrait": [
+                422,
+                514
+              ],
+              "landscape": null,
+              "variant": "Ultra 4, Ultra 3"
+            },
+            {
+              "portrait": [
+                410,
+                502
+              ],
+              "landscape": null,
+              "variant": "Ultra 2, Ultra"
+            },
+            {
+              "portrait": [
+                416,
+                496
+              ],
+              "landscape": null,
+              "variant": "Series 12, 11, 10"
+            },
+            {
+              "portrait": [
+                396,
+                484
+              ],
+              "landscape": null,
+              "variant": "Series 9, 8, 7"
+            },
+            {
+              "portrait": [
+                368,
+                448
+              ],
+              "landscape": null,
+              "variant": "Series 6, 5, 4, SE 3, SE 2, SE"
+            },
+            {
+              "portrait": [
+                312,
+                390
+              ],
+              "landscape": null,
+              "variant": "Series 3, 2, 1"
+            }
+          ],
+          "devices": [
+            "Apple Watch"
+          ],
+          "notes": [
+            "The same size must be used for every localization."
+          ],
+          "count": {
+            "min": 1,
+            "max": 10,
+            "scope": "per device size, per localization"
+          },
+          "size_rule": {
+            "type": "exact"
+          },
+          "alpha_allowed": false,
+          "formats": [
+            "png",
+            "jpg",
+            "jpeg"
+          ],
+          "max_bytes": null,
+          "store": "apple-app-store"
+        }
+      ]
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play",
+      "console": "Play Console",
+      "console_url": "https://play.google.com/console",
+      "file_rules": {
+        "formats": [
+          "jpeg",
+          "png"
+        ],
+        "alpha": false,
+        "png_bit_depth": 24,
+        "max_bytes": 8388608,
+        "min_side": 320,
+        "max_side": 3840,
+        "exact_sizes_only": false
+      },
+      "count": {
+        "min": 2,
+        "max": 8,
+        "scope": "across device types to publish; each device type has its own range"
+      },
+      "aspect_rule": "Standard phone and tablet screenshots: the longest side cannot be more than 2.3 times the shortest. Large screens are asked for 16:9 landscape or 9:16 portrait.",
+      "overlays": {
+        "text_allowed": true,
+        "device_frames_allowed": true,
+        "rule": "Taglines are allowed up to 20 per cent of the image. No awards, rankings, testimonials, prices or calls to action. Wear OS and watch faces: interface only, no frames, no added text."
+      },
+      "required_slots": [
+        "play-phone",
+        "play-feature-graphic",
+        "play-icon"
+      ],
+      "required_note": "At least two screenshots across device types to publish, a feature graphic, and an app icon.",
+      "content_rules": [
+        "Screenshots must show the actual in-app experience.",
+        "Taglines should not take more than 20 per cent of the image.",
+        "No awards, rankings, testimonials, prices, discounts, 'Best', '#1', 'Top', 'New', 'Sale' or 'Million Downloads'.",
+        "No calls to action such as 'Download now', 'Install now' or 'Try now'.",
+        "No people touching the device unless the app is used off device.",
+        "Keep the interface in the first three screenshots."
+      ],
+      "rejections": [
+        {
+          "stage": "upload",
+          "reason": "PNG with an alpha channel, or a non-24-bit PNG.",
+          "fix": "Export JPEG or 24 bit PNG with no alpha."
+        },
+        {
+          "stage": "upload",
+          "reason": "Fewer than two screenshots across device types.",
+          "fix": "Add screenshots until the listing has at least two, and four for tablets."
+        },
+        {
+          "stage": "listing",
+          "reason": "Aspect ratio longer than 2.3 to 1 on a standard phone or tablet screenshot.",
+          "fix": "Re-export at 9:16 or 16:9."
+        },
+        {
+          "stage": "listing",
+          "reason": "Awards, rankings, prices or a call to action in the image.",
+          "fix": "Remove the claim and keep the screenshot to the app."
+        },
+        {
+          "stage": "listing",
+          "reason": "Tagline taking more than 20 per cent of the image.",
+          "fix": "Shorten the tagline."
+        },
+        {
+          "stage": "listing",
+          "reason": "Screenshot does not represent the app.",
+          "fix": "Replace with a current capture of the shipped build."
+        }
+      ],
+      "slots": [
+        {
+          "id": "play-phone",
+          "label": "Phone",
+          "device_class": "phone",
+          "section": "Phones",
+          "orientation": "portrait and landscape",
+          "required": true,
+          "required_from": null,
+          "required_note": "Two to eight screenshots.",
+          "count": {
+            "min": 2,
+            "max": 8
+          },
+          "size_rule": {
+            "type": "range",
+            "min_side": 320,
+            "max_side": 3840,
+            "max_ratio": 2.3
+          },
+          "aspect_note": "9:16 portrait, 16:9 landscape, or both.",
+          "notes": [
+            "1080 x 1920 is the conventional size and the one this tool exports.",
+            "The first two are what people see without scrolling."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-tablet-chromebook",
+          "label": "Tablet and Chromebook",
+          "device_class": "tablet",
+          "section": "Large screens",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "A minimum of four screenshots for tablets and Chromebooks.",
+          "count": {
+            "min": 4,
+            "max": 8
+          },
+          "size_rule": {
+            "type": "range",
+            "min_side": 1080,
+            "max_side": 7680,
+            "max_ratio": 2.3
+          },
+          "aspect_note": "16:9 landscape or 9:16 portrait.",
+          "notes": [
+            "Leave out text that is not part of the app: it gets cut off on Play home pages at some sizes.",
+            "This tool's 7 inch and 10 inch formats are 5:8, which is inside the range but not Play's asked-for 9:16. Export 1080 x 1920 or 1440 x 2560 for this section."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-foldable",
+          "label": "Foldable",
+          "device_class": "phone",
+          "section": "Foldable Screenshots",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Three to eight foldable screenshots, if the app supports foldables.",
+          "count": {
+            "min": 3,
+            "max": 8
+          },
+          "size_rule": {
+            "type": "range",
+            "min_side": 960,
+            "max_side": 3840,
+            "max_ratio": 2.3
+          },
+          "aspect_note": "At least one 1:1 inner screen, plus for apps one 4:3 landscape wide inner screen and one 10:16 portrait folded outer screen. Up to five optional extra screenshots at 4:3, 3:4, 16:10, 10:16, 1:1, 16:9 or 9:16.",
+          "notes": [
+            "Capture with the Foldable (1:1 inner display) and Foldable (4:3 inner display) emulator profiles."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-wear",
+          "label": "Wear OS",
+          "device_class": "watch",
+          "section": "Wear OS",
+          "orientation": "square",
+          "required": false,
+          "required_from": null,
+          "required_note": "At least one screenshot if the app ships on Wear OS.",
+          "count": {
+            "min": 1,
+            "max": null
+          },
+          "size_rule": {
+            "type": "fixed_ratio",
+            "ratio": 1.0,
+            "min_side": 384
+          },
+          "aspect_note": "1:1, minimum 384 x 384.",
+          "notes": [
+            "App interface only. No device frames, no added text, no added graphics, no added backgrounds, no transparency or masking."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-tv",
+          "label": "Android TV",
+          "device_class": "tv",
+          "section": "Android TV",
+          "orientation": "landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "At least one TV screenshot before the app can publish for TV. A TV banner is also required.",
+          "count": {
+            "min": 1,
+            "max": null
+          },
+          "size_rule": {
+            "type": "range",
+            "min_side": 320,
+            "max_side": 3840,
+            "max_ratio": 2.3
+          },
+          "aspect_note": null,
+          "notes": [
+            "TV screenshots only appear on TV devices."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-automotive",
+          "label": "Android Automotive OS",
+          "device_class": "car",
+          "section": "Android Automotive OS",
+          "orientation": "portrait and landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Required unless the app is in a parked category.",
+          "count": {
+            "min": 2,
+            "max": null
+          },
+          "size_rule": {
+            "type": "fixed",
+            "sizes": [
+              [
+                800,
+                1280
+              ],
+              [
+                1024,
+                768
+              ]
+            ]
+          },
+          "aspect_note": "At least two portrait at 800 x 1280 and two landscape at 1024 x 768.",
+          "notes": [
+            "Must show generic system UI, not a specific car maker's interface."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-xr",
+          "label": "Android XR",
+          "device_class": "headset",
+          "section": "Android XR",
+          "orientation": "landscape",
+          "required": false,
+          "required_from": null,
+          "required_note": "Four to eight screenshots if the app ships on XR.",
+          "count": {
+            "min": 4,
+            "max": 8
+          },
+          "size_rule": {
+            "type": "fixed_ratio",
+            "ratio": 1.6,
+            "min_side": 1200,
+            "max_side": 3840
+          },
+          "aspect_note": "8:5. 3840 x 2400 recommended, 1920 x 1200 minimum.",
+          "notes": [],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-feature-graphic",
+          "label": "Feature graphic",
+          "device_class": "banner",
+          "section": "Graphics",
+          "orientation": "landscape",
+          "required": true,
+          "required_from": null,
+          "required_note": "Required to publish a store listing.",
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "size_rule": {
+            "type": "fixed",
+            "sizes": [
+              [
+                1024,
+                500
+              ]
+            ]
+          },
+          "aspect_note": "Exactly 1024 x 500.",
+          "notes": [
+            "JPEG or 24 bit PNG, no alpha.",
+            "Used as the cover for the preview video and in large format Play rows.",
+            "Keep the message in the middle third: crops differ by surface."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        },
+        {
+          "id": "play-icon",
+          "label": "App icon",
+          "device_class": "icon",
+          "section": "Graphics",
+          "orientation": "square",
+          "required": true,
+          "required_from": null,
+          "required_note": "Required to publish a store listing.",
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "size_rule": {
+            "type": "fixed",
+            "sizes": [
+              [
+                512,
+                512
+              ]
+            ]
+          },
+          "aspect_note": "Exactly 512 x 512.",
+          "notes": [
+            "32 bit PNG with alpha, maximum 1024 KB. This is the one Play asset that wants transparency.",
+            "No badges, rankings, prices or category labels."
+          ],
+          "alpha_allowed": false,
+          "formats": [
+            "jpeg",
+            "png"
+          ],
+          "max_bytes": 8388608,
+          "store": "google-play"
+        }
+      ]
+    }
+  ],
+  "editor_formats": [
+    {
+      "id": "ios-69",
+      "label": "iPhone 6.9\"",
+      "short": "iOS 6.9",
+      "w": 1320,
+      "h": 2868,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "App Store default since 2025",
+      "apple_slots": [
+        "iphone-dynamic-island-large"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ios-65",
+      "label": "iPhone 6.5\"",
+      "short": "iOS 6.5",
+      "w": 1242,
+      "h": 2688,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "Still required for older listings",
+      "apple_slots": [
+        "iphone-face-id-large"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ios-63",
+      "label": "iPhone 6.3\"",
+      "short": "iOS 6.3",
+      "w": 1290,
+      "h": 2796,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "iPhone 16 Pro",
+      "apple_slots": [
+        "iphone-dynamic-island-large"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ios-61",
+      "label": "iPhone 6.1\"",
+      "short": "iOS 6.1",
+      "w": 1179,
+      "h": 2556,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "iPhone 15 / 14 Pro",
+      "apple_slots": [
+        "iphone-dynamic-island-medium"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ios-55",
+      "label": "iPhone 5.5\"",
+      "short": "iOS 5.5",
+      "w": 1242,
+      "h": 2208,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "Optional legacy size",
+      "apple_slots": [
+        "iphone-home-button-large"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ipad-13",
+      "label": "iPad 13\"",
+      "short": "iPad 13",
+      "w": 2064,
+      "h": 2752,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "App Store tablet slot",
+      "apple_slots": [
+        "ipad-13"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ipad-129",
+      "label": "iPad 12.9\"",
+      "short": "iPad 12.9",
+      "w": 2048,
+      "h": 2732,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "Older tablet slot",
+      "apple_slots": [
+        "ipad-13",
+        "ipad-12-9"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ipad-11",
+      "label": "iPad 11\"",
+      "short": "iPad 11",
+      "w": 1668,
+      "h": 2388,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "11-inch iPad Pro",
+      "apple_slots": [
+        "ipad-11"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "ipad-105",
+      "label": "iPad 10.5\"",
+      "short": "iPad 10.5",
+      "w": 1668,
+      "h": 2224,
+      "family": "appstore",
+      "platform": "ios",
+      "orientation": "portrait",
+      "note": "10.5-inch iPad",
+      "apple_slots": [
+        "ipad-10-5"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact size accepted by the App Store slot."
+    },
+    {
+      "id": "android-phone",
+      "label": "Android phone",
+      "short": "Play phone",
+      "w": 1080,
+      "h": 1920,
+      "family": "play",
+      "platform": "android",
+      "orientation": "portrait",
+      "note": "Play Store phone screenshots",
+      "play_slots": [
+        "play-phone",
+        "play-tablet-chromebook"
+      ],
+      "matches": true,
+      "valid": true,
+      "ratio": 1.7778,
+      "aspect_note": "9:16 portrait",
+      "why": "Inside the Play phone range and the 2.3 ratio limit."
+    },
+    {
+      "id": "android-7",
+      "label": "Android 7\"",
+      "short": "Play 7\"",
+      "w": 1200,
+      "h": 1920,
+      "family": "play",
+      "platform": "android",
+      "orientation": "portrait",
+      "note": "Play tablet slot",
+      "play_slots": [
+        "play-phone",
+        "play-tablet-chromebook"
+      ],
+      "matches": true,
+      "valid": true,
+      "ratio": 1.6,
+      "aspect_note": "1200:1920",
+      "why": "Inside the Play large screen pixel range. Aspect is 5:8, not the asked-for 9:16.",
+      "warnings": [
+        "Inside Play's large screen pixel range and under the 2.3 ratio, but 5:8 rather than the 9:16 portrait Play asks for on large screens. Export 1080 x 1920 or 1440 x 2560 for the tablet section."
+      ]
+    },
+    {
+      "id": "android-10",
+      "label": "Android 10\"",
+      "short": "Play 10\"",
+      "w": 1600,
+      "h": 2560,
+      "family": "play",
+      "platform": "android",
+      "orientation": "portrait",
+      "note": "Play large tablet slot",
+      "play_slots": [
+        "play-phone",
+        "play-tablet-chromebook"
+      ],
+      "matches": true,
+      "valid": true,
+      "ratio": 1.6,
+      "aspect_note": "1600:2560",
+      "why": "Inside the Play large screen pixel range. Aspect is 5:8, not the asked-for 9:16.",
+      "warnings": [
+        "Inside Play's large screen pixel range and under the 2.3 ratio, but 5:8 rather than the 9:16 portrait Play asks for on large screens. Export 1080 x 1920 or 1440 x 2560 for the tablet section."
+      ]
+    },
+    {
+      "id": "android-feature",
+      "label": "Feature graphic",
+      "short": "Feature graphic",
+      "w": 1024,
+      "h": 500,
+      "family": "play",
+      "platform": "android",
+      "orientation": "landscape",
+      "note": "Play Store header banner",
+      "play_slots": [
+        "play-feature-graphic"
+      ],
+      "matches": true,
+      "valid": true,
+      "why": "Exact Play feature graphic size."
+    },
+    {
+      "id": "og",
+      "label": "Open Graph",
+      "short": "OG 1.91:1",
+      "w": 1200,
+      "h": 630,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Link previews",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "x-post",
+      "label": "X post",
+      "short": "X 16:9",
+      "w": 1200,
+      "h": 675,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Timeline image",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "x-header",
+      "label": "X header",
+      "short": "X header",
+      "w": 1500,
+      "h": 500,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Profile banner",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ig-post",
+      "label": "Instagram post",
+      "short": "IG square",
+      "w": 1080,
+      "h": 1080,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Feed square",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ig-story",
+      "label": "Instagram story",
+      "short": "IG story",
+      "w": 1080,
+      "h": 1920,
+      "family": "social",
+      "platform": "social",
+      "orientation": "portrait",
+      "note": "Story and Reels cover",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn banner",
+      "short": "LinkedIn",
+      "w": 1584,
+      "h": 396,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Company page banner",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "appstore-header",
+      "label": "App Store header",
+      "short": "Store header",
+      "w": 1200,
+      "h": 600,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Product page header",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ad-leaderboard",
+      "label": "Ad leaderboard",
+      "short": "728x90",
+      "w": 728,
+      "h": 90,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Display leaderboard",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ad-mrec",
+      "label": "Ad medium rectangle",
+      "short": "300x250",
+      "w": 300,
+      "h": 250,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "In-page display unit",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ad-mobile-banner",
+      "label": "Ad mobile banner",
+      "short": "320x50",
+      "w": 320,
+      "h": 50,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Mobile leaderboard",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ad-phone-portrait",
+      "label": "Ad phone portrait",
+      "short": "Ad 1080x1920",
+      "w": 1080,
+      "h": 1920,
+      "family": "social",
+      "platform": "social",
+      "orientation": "portrait",
+      "note": "Full-screen interstitial",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    },
+    {
+      "id": "ad-tablet-landscape",
+      "label": "Ad tablet landscape",
+      "short": "Ad 2048x1536",
+      "w": 2048,
+      "h": 1536,
+      "family": "social",
+      "platform": "social",
+      "orientation": "landscape",
+      "note": "Tablet interstitial",
+      "matches": false,
+      "valid": null,
+      "why": "Social or ad size. No store validates it."
+    }
+  ],
+  "editor_gaps": [
+    {
+      "id": "iphone-duo",
+      "missing": "iPhone Duo outer and inner sizes (1398 x 2034, 2007 x 2853).",
+      "impact": "The Duo slot cannot be produced here. Required from April 2027 for iOS 27.1 builds."
+    },
+    {
+      "id": "landscape",
+      "missing": "Landscape versions of the store formats.",
+      "impact": "Every store format in the editor is portrait. App Store and Play both accept landscape, and Play asks for 16:9 landscape on large screens."
+    },
+    {
+      "id": "play-foldable",
+      "missing": "Play foldable sizes (1:1 inner, 4:3 wide inner, 10:16 outer).",
+      "impact": "The foldable section of a Play listing cannot be produced here."
+    },
+    {
+      "id": "play-large-aspect",
+      "missing": "A 9:16 large screen format at 1080 x 1920 or larger.",
+      "impact": "The 7 inch and 10 inch formats are 5:8. Inside Play's pixel range, outside its asked-for aspect."
+    },
+    {
+      "id": "other-platforms",
+      "missing": "Mac, Apple TV, Apple Watch, Apple Vision Pro, Play Wear OS, TV, Automotive and XR sizes.",
+      "impact": "Apps on those platforms need screenshots made elsewhere."
+    },
+    {
+      "id": "icon-in-checker",
+      "missing": "The app icon is produced by the icon studio, not by the format list.",
+      "impact": "A checker reading this dataset can validate the 512 icon rule but will not find it in the editor's export formats."
+    }
+  ]
+}

@@ -595,6 +595,17 @@ export function DescriptorSlide({
           }}
         />
       ))}
+      {(g as unknown as { band?: { color?: string; y: number; h: number } | null })?.band
+        ? (() => {
+            const bd = (g as unknown as { band: { color?: string; y: number; h: number } }).band
+            return (
+              <div
+                data-band="true"
+                style={{ position: 'absolute', left: 0, top: bd.y * H, width: W, height: bd.h * H, background: bd.color ?? '#000000', zIndex: 3 }}
+              />
+            )
+          })()
+        : null}
       {(g as unknown as { scrim?: { x: number; y: number; w: number; h: number; color: string; alpha: number } | null })?.scrim
         ? (() => {
             const sc = (g as unknown as { scrim: { x: number; y: number; w: number; h: number; color: string; alpha: number } }).scrim
