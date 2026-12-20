@@ -873,6 +873,15 @@ export function DescriptorSlide({
       {(g as unknown as { scrim?: { x: number; y: number; w: number; h: number; color: string; alpha: number } | null })?.scrim
         ? (() => {
             const sc = (g as unknown as { scrim: { x: number; y: number; w: number; h: number; color: string; alpha: number } }).scrim
+            // The records name the scrim's colour in prose where a value would
+            // go: "card ground" means the card's own ground, which is a dim of
+            // the ground rather than a black box. Resolve the reading instead of
+            // rewriting the record.
+            const groundTone = (d.surface as unknown as { base?: string; from?: string } | undefined)
+            const scrimColour =
+              sc.color === 'card ground'
+                ? (groundTone?.base ?? groundTone?.from ?? '#000000')
+                : sc.color
             return (
               <div
                 data-scrim="true"
@@ -882,7 +891,7 @@ export function DescriptorSlide({
                   top: sc.y * H,
                   width: sc.w * W,
                   height: sc.h * H,
-                  background: sc.color,
+                  background: scrimColour,
                   opacity: sc.alpha,
                   zIndex: 3,
                 }}
