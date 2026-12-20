@@ -430,12 +430,10 @@
    }
   ],
   "surface": {
-   "kind": "cloth",
+   "kind": "ground",
    "from": "#33452F",
-   "to": "#1C3A2A",
-   "base": "/src/assets/photos/bloom-cloth-crop.webp",
-   "typeZone": 58,
-   "deviceZone": 100
+   "photo": "02.jpg",
+   "gradeFilter": "none"
   },
   "roles": {
    "base": "#1C3A2A",
@@ -6092,9 +6090,10 @@
    }
   ],
   "surface": {
-   "kind": "photo",
+   "kind": "ground",
    "from": "#C9B7A3",
-   "photo": "/src/assets/photos/loom.jpg"
+   "photo": "17.jpg",
+   "gradeFilter": "none"
   },
   "roles": {
    "base": "#C9B7A3",
@@ -7571,9 +7570,10 @@
    }
   ],
   "surface": {
-   "kind": "gradient-v",
+   "kind": "ground",
    "from": "#A44A28",
-   "to": "#5E2A18"
+   "photo": "21.jpg",
+   "gradeFilter": "none"
   },
   "roles": {
    "base": "#A44A28",
@@ -8646,9 +8646,10 @@
    }
   ],
   "surface": {
-   "kind": "photo",
+   "kind": "ground",
    "from": "#26343F",
-   "photo": "/src/assets/photos/veil.jpg"
+   "photo": "24.jpg",
+   "gradeFilter": "none"
   },
   "roles": {
    "base": "#26343F",
