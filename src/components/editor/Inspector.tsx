@@ -293,6 +293,13 @@ export function Inspector({
             </Section>
             {doc.templateId && DESCRIPTORS[doc.templateId] ? (
                 <Section title="Background" hint={doc.background ? 'your choice' : "the template's"}>
+                  {/*
+                    Each preview is the user's own card drawn at full size and scaled
+                    down by CSS, so the row shows the composition rather than a
+                    swatch. Twelve of those is fine. If the preset list grows, render
+                    the previews at thumbnail size instead of scaling full-size cards:
+                    a "just add three more" here multiplies real DOM.
+                  */}
                   <div className="grid grid-cols-4 gap-1.5">
                     <button
                       type="button"
