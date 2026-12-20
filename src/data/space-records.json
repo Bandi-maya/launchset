@@ -2465,5 +2465,3089 @@
    "charsPerLine": 0,
    "note": "characters per line unchanged; max lines loosened up to 30 percent where the block grew"
   }
+ },
+ "tandem": {
+  "name": "Tandem",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.333,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.288,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Smarter\nSpending\nHappier You",
+    "x": 0.06,
+    "y": 0.03,
+    "w": 0.55,
+    "h": 0.113,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.1101,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "stretch": 75,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 99.7,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 3,
+   "charsPerLine": 11
+  }
+ },
+ "ledger": {
+  "name": "Ledger",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0592,
+    "y": 0.09,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5192,
+    "y": 0.09,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0592,
+    "y": 0.55,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5192,
+    "y": 0.55,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "TRACK EXPENSES\nLIVE BETTER",
+    "x": 0.04,
+    "y": 0.03,
+    "w": 0.5,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.03009,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 77.9,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 28.6,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 14
+  }
+ },
+ "stack": {
+  "name": "Stack",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.3,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.357,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.421,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A smarter\nway to plan travel",
+    "x": 0.05,
+    "y": 0.21,
+    "w": 0.62,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07367,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 51.7,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 66.9,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 18
+  }
+ },
+ "orbit": {
+  "name": "Orbit",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.27,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.225,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.27,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A calmer mind\na kinder tomorrow",
+    "x": 0.1,
+    "y": 0.05,
+    "w": 0.8,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.0408,
+    "weight": 400,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Fraunces",
+    "stretch": 100,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 37.7,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 17
+  }
+ },
+ "column": {
+  "name": "Column",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.1695,
+    "y": 0.085,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2495,
+    "y": 0.395,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.1995,
+    "y": 0.705,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Notes for a calmer mind",
+    "x": 0.02,
+    "y": 0.05,
+    "w": 0.1,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.0289,
+    "weight": 400,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Fraunces",
+    "stretch": 100,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 26.7,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 23
+  }
+ },
+ "drift": {
+  "name": "Drift",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0992,
+    "y": 0.55,
+    "w": 0.4016,
+    "h": 0.4,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4992,
+    "y": 0.55,
+    "w": 0.4016,
+    "h": 0.4,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "brighter\ntomorrows",
+    "x": 0.28,
+    "y": 0.46,
+    "w": 0.45,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.09068,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 96.5,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 79,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 9
+  }
+ },
+ "relay": {
+  "name": "Relay",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.0053,
+    "y": 0.465,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2047,
+    "y": 0.465,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4147,
+    "y": 0.465,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6247,
+    "y": 0.465,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8347,
+    "y": 0.465,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "FIVE\nMILES",
+    "x": 0.05,
+    "y": 0.321,
+    "w": 0.55,
+    "h": 0.114,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.15657,
+    "weight": null,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "League Gothic",
+    "stretch": 93.5,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 151.9,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 5
+  }
+ },
+ "chorus": {
+  "name": "Chorus",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.371,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.329,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.371,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Plans today.\nProgress tomorrow.",
+    "x": 0.12,
+    "y": 0.239,
+    "w": 0.76,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07039,
+    "weight": null,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Serif",
+    "stretch": 100,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 66.9,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 18
+  }
+ },
+ "foundry": {
+  "name": "Foundry",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.103,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.438,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "TRADE\nDIFFERENTLY",
+    "x": 0.05,
+    "y": 0.03,
+    "w": 0.9,
+    "h": 0.093,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.13047,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 96.8,
+    "decoration": null,
+    "ruleBox": null,
+    "color": "#FFFFFF"
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 124,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 11
+  }
+ },
+ "terrace": {
+  "name": "Terrace",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0695,
+    "y": 0.1,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.41,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6695,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A more thoughtful way to enjoy wine",
+    "x": 0.05,
+    "y": 0.04,
+    "w": 0.9,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.08045,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Roboto Serif",
+    "stretch": 50,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 75.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 1,
+   "charsPerLine": 35
+  }
+ },
+ "pulse": {
+  "name": "Pulse",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.153,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.197,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.547,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Control\nfurther",
+    "x": 0.04,
+    "y": 0.86,
+    "w": 0.55,
+    "h": 0.111,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.15478,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 78,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 147.1,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 7
+  }
+ },
+ "atelier": {
+  "name": "Atelier",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.04,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.515,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "A Kinder\nWay to\nSee More",
+    "x": 0.05,
+    "y": 0.35,
+    "w": 0.6,
+    "h": 0.178,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.17035,
+    "weight": null,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": null,
+    "stretch": null,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 157.4,
+  "faceSource": "none",
+  "lineBudget": {
+   "maxLines": 3,
+   "charsPerLine": 8
+  }
+ },
+ "cascade": {
+  "name": "Cascade",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.394,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.3,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.176,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Your\nsecrets\nstay yours.",
+    "x": 0.06,
+    "y": 0.1,
+    "w": 0.45,
+    "h": 0.073,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07392,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 88.9,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 64.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 3,
+   "charsPerLine": 11
+  }
+ },
+ "pool": {
+  "name": "Pool",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0794,
+    "y": 0.12,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0794,
+    "y": 0.65,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Music for\na deeper you.",
+    "x": 0.045,
+    "y": 0.04,
+    "w": 0.62,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.08721,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 117.8,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 79.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "many": {
+  "name": "Nine Up",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0795,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0795,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0795,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Convert\nEverything.",
+    "x": 0.121,
+    "y": 0.04,
+    "w": 0.51,
+    "h": 0.077,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10764,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 90.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 102.3,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 11
+  }
+ },
+ "spine": {
+  "name": "Spine",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.38,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.38,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Different days.\nSame connection.",
+    "x": 0.242,
+    "y": 0.287,
+    "w": 0.564,
+    "h": 0.063,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.08796,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 81.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 83.6,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 16
+  }
+ },
+ "twin": {
+  "name": "Twin",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.3534,
+    "y": 0.277,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3544,
+    "y": 0.627,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Less to think.\nMore to do.",
+    "x": 0.097,
+    "y": 0.187,
+    "w": 0.46,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07176,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 98.6,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 68.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 14
+  }
+ },
+ "slant": {
+  "name": "Slant",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.129,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.42,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Better\nFinds\nEveryday",
+    "x": 0.55,
+    "y": 0.06,
+    "w": 0.44,
+    "h": 0.124,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.12148,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "stretch": 74.3,
+    "decoration": null,
+    "ruleBox": null,
+    "color": "#FFFFFF"
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 110,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 3,
+   "charsPerLine": 8
+  }
+ },
+ "depth": {
+  "name": "Near Far",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.234,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.171,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Better\nPhotos.",
+    "x": 0.03,
+    "y": 0.785,
+    "w": 0.37,
+    "h": 0.075,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.11022,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 73.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 100.1,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 7
+  }
+ },
+ "turn": {
+  "name": "Turn",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0891,
+    "y": 0.229,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4491,
+    "y": 0.431,
+    "w": 0.4618,
+    "h": 0.46,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Edit videos.\nYour way.",
+    "x": 0.42,
+    "y": 0.113,
+    "w": 0.56,
+    "h": 0.086,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.12597,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 66.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 114.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 12
+  }
+ },
+ "fan": {
+  "name": "Fan",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.412,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.384,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.412,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Good Food\nBrighter Days",
+    "x": 0.25,
+    "y": 0.287,
+    "w": 0.565,
+    "h": 0.067,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.1,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Anybody",
+    "stretch": 62,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 89.1,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "shuffle": {
+  "name": "Shuffle",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.1335,
+    "y": 0.1,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3565,
+    "y": 0.41,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5875,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "All your\npasswords.",
+    "x": 0.073,
+    "y": 0.04,
+    "w": 0.556,
+    "h": 0.076,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10648,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 98.8,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": {
+   "color": "card ground",
+   "alpha": 0.55
+  },
+  "band": null,
+  "capPx": 101.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 10
+  }
+ },
+ "steps": {
+  "name": "Steps",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.0025,
+    "y": 0.07,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0995,
+    "y": 0.38,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2195,
+    "y": 0.69,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Squad Up.\nPlay Now.",
+    "x": 0.235,
+    "y": 0.045,
+    "w": 0.52,
+    "h": 0.26,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.38194,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 90.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 363,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 9
+  }
+ },
+ "carousel": {
+  "name": "Carousel",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.445,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.421,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.445,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Good Things.\nCloser Now.",
+    "x": 0.21,
+    "y": 0.326,
+    "w": 0.572,
+    "h": 0.065,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.09975,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 91.7,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 86.9,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 12
+  }
+ },
+ "exit": {
+  "name": "Departure",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0094,
+    "y": 0.37,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3494,
+    "y": 0.37,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6894,
+    "y": 0.37,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Music\nfor today.",
+    "x": 0.52,
+    "y": 0.3,
+    "w": 0.36,
+    "h": 0.124,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.17361,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 94.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": "#FFFFFF"
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 165,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 10
+  }
+ },
+ "pyramid": {
+  "name": "Pyramid",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.236,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.598,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.598,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Your money.\nA calmer you.",
+    "x": 0.035,
+    "y": 0.045,
+    "w": 0.62,
+    "h": 0.07,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10606,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 95.9,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 92.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "shelf": {
+  "name": "Shelf",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0343,
+    "y": 0.266,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3243,
+    "y": 0.242,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6143,
+    "y": 0.276,
+    "w": 0.3514,
+    "h": 0.35,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Brighter\nConversations",
+    "x": 0.315,
+    "y": 0.656,
+    "w": 0.5,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.08503,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "stretch": 72.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 77,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "diamond": {
+  "name": "Diamond",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.6426,
+    "y": -0.05,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4926,
+    "y": 0.22,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7966,
+    "y": 0.49,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6476,
+    "y": 0.76,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Your week.\nYour way.",
+    "x": 0.52,
+    "y": 0.05,
+    "w": 0.46,
+    "h": 0.061,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.08963,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 85.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": "#FFFFFF"
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 81.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 10
+  }
+ },
+ "line": {
+  "name": "Row",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0306,
+    "y": -0.05,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2646,
+    "y": 0.22,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5066,
+    "y": 0.49,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7406,
+    "y": 0.76,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Forecast clarity.\nBrighter days ahead.",
+    "x": 0.202,
+    "y": 0.04,
+    "w": 0.669,
+    "h": 0.063,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.09596,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 81.9,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": {
+   "color": "card ground",
+   "alpha": 0.55
+  },
+  "band": null,
+  "capPx": 83.6,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 20
+  }
+ },
+ "checker": {
+  "name": "Checker",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0592,
+    "y": 0.1,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5192,
+    "y": 0.1,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0592,
+    "y": 0.56,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5192,
+    "y": 0.56,
+    "w": 0.4217,
+    "h": 0.42,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "See more.\nShoot better.",
+    "x": 0.048,
+    "y": 0.04,
+    "w": 0.5,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07639,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 90.1,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 72.6,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "fall": {
+  "name": "Waterfall",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0596,
+    "y": -0.05,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2726,
+    "y": 0.22,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4946,
+    "y": 0.49,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6996,
+    "y": 0.76,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Plan less.\nSee more.",
+    "x": 0.532,
+    "y": 0.066,
+    "w": 0.428,
+    "h": 0.076,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.11616,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 87.7,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 101.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 10
+  }
+ },
+ "ring": {
+  "name": "Ring",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0496,
+    "y": 0.501,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2196,
+    "y": 0.476,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3896,
+    "y": 0.464,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5596,
+    "y": 0.473,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7296,
+    "y": 0.496,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "MUSIC\nYOUR WAY",
+    "x": 0.169,
+    "y": 0.335,
+    "w": 0.654,
+    "h": 0.099,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.13889,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 99.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 132,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 8
+  }
+ },
+ "spill": {
+  "name": "Spill",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0494,
+    "y": 0.365,
+    "w": 0.2912,
+    "h": 0.29,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2524,
+    "y": 0.369,
+    "w": 0.2912,
+    "h": 0.29,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4564,
+    "y": 0.377,
+    "w": 0.2912,
+    "h": 0.29,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6594,
+    "y": 0.395,
+    "w": 0.2912,
+    "h": 0.29,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Squad Up.\nPlay Now.",
+    "x": 0.235,
+    "y": 0.045,
+    "w": 0.53,
+    "h": 0.078,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.1088,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 91,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 103.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 9
+  }
+ },
+ "ladder": {
+  "name": "Ladder",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.8076,
+    "y": -0.12,
+    "w": 0.1807,
+    "h": 0.18,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8076,
+    "y": 0.11,
+    "w": 0.1807,
+    "h": 0.18,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8076,
+    "y": 0.34,
+    "w": 0.1807,
+    "h": 0.18,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8076,
+    "y": 0.57,
+    "w": 0.1807,
+    "h": 0.18,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8076,
+    "y": 0.8,
+    "w": 0.1807,
+    "h": 0.18,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Learn\nfor what's next.",
+    "x": 0.056,
+    "y": 0.435,
+    "w": 0.613,
+    "h": 0.065,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.09448,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 89.1,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 85.8,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 16
+  }
+ },
+ "bouquet": {
+  "name": "Bouquet",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0496,
+    "y": 0.442,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2196,
+    "y": 0.47,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3896,
+    "y": 0.47,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5596,
+    "y": 0.487,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7296,
+    "y": 0.487,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Great Food.\nNear You.",
+    "x": 0.605,
+    "y": 0.05,
+    "w": 0.38,
+    "h": 0.081,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.12099,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Anybody",
+    "stretch": 53.2,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 107.8,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 11
+  }
+ },
+ "lean": {
+  "name": "Lean",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0496,
+    "y": 0.458,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2196,
+    "y": 0.458,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3896,
+    "y": 0.464,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5596,
+    "y": 0.469,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7296,
+    "y": 0.476,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Better\nReading Days.",
+    "x": 0.056,
+    "y": 0.333,
+    "w": 0.807,
+    "h": 0.095,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.1331,
+    "weight": 700,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Instrument Sans",
+    "stretch": 91.7,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 126.5,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 13
+  }
+ },
+ "band": {
+  "name": "Sash",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0496,
+    "y": 0.633,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2196,
+    "y": 0.633,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3896,
+    "y": 0.633,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5596,
+    "y": 0.633,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7296,
+    "y": 0.633,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Real People.\nBrighter Days.",
+    "x": 0.185,
+    "y": 0.53,
+    "w": 0.686,
+    "h": 0.073,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.11111,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 90.8,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 96.8,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 14
+  }
+ },
+ "rack": {
+  "name": "Rack",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0194,
+    "y": 0.256,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3494,
+    "y": 0.256,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6794,
+    "y": 0.256,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0194,
+    "y": 0.586,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3494,
+    "y": 0.586,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6794,
+    "y": 0.586,
+    "w": 0.3012,
+    "h": 0.3,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Insights\nfor what's next.",
+    "x": 0.056,
+    "y": 0.166,
+    "w": 0.621,
+    "h": 0.06,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.07289,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Archivo",
+    "stretch": 72.6,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 66,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 16
+  }
+ },
+ "sweep": {
+  "name": "Sweep",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.0053,
+    "y": 0.468,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2047,
+    "y": 0.468,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4147,
+    "y": 0.468,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6247,
+    "y": 0.468,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8347,
+    "y": 0.468,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Stays for\na better you",
+    "x": 0.258,
+    "y": 0.37,
+    "w": 0.548,
+    "h": 0.068,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10123,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Anybody",
+    "stretch": 64.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 90.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 12
+  }
+ },
+ "contact": {
+  "name": "Contact Sheet",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": -0.2153,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": -0.0053,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2047,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.4147,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6247,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.8347,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 1.0447,
+    "y": 0.735,
+    "w": 0.1707,
+    "h": 0.17,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Notes\nfor what's next.",
+    "x": 0.056,
+    "y": 0.602,
+    "w": 0.879,
+    "h": 0.103,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.15657,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 81.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 136.4,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 16
+  }
+ },
+ "quilt": {
+  "name": "Quilt",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0216,
+    "y": 0.338,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2666,
+    "y": 0.338,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5116,
+    "y": 0.338,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7566,
+    "y": 0.338,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0216,
+    "y": 0.583,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.2666,
+    "y": 0.583,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.5116,
+    "y": 0.583,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.7566,
+    "y": 0.583,
+    "w": 0.2209,
+    "h": 0.22,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Good food.\nLess effort.",
+    "x": 0.25,
+    "y": 0.238,
+    "w": 0.508,
+    "h": 0.07,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10296,
+    "weight": 900,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Saira",
+    "stretch": 87,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 93.5,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 12
+  }
+ },
+ "vacancy": {
+  "name": "Vacancy",
+  "archetype": "A4",
+  "space": "1320x2868, 9:19.5",
+  "bodies": [
+   {
+    "x": 0.0795,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.14,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0795,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.43,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.0795,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.3695,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   },
+   {
+    "x": 0.6595,
+    "y": 0.72,
+    "w": 0.261,
+    "h": 0.26,
+    "rotate": 0,
+    "frame": true,
+    "crop": null
+   }
+  ],
+  "texts": [
+   {
+    "role": "headline",
+    "sample": "Bigger\nBrains Daily",
+    "x": 0.09,
+    "y": 0.03,
+    "w": 0.5,
+    "h": 0.068,
+    "rotate": 0,
+    "anchor": "left",
+    "size": 0.10354,
+    "weight": 800,
+    "lineHeight": 1,
+    "letterSpacing": 0,
+    "align": "left",
+    "transform": "none",
+    "italic": false,
+    "family": "Bricolage Grotesque",
+    "stretch": 92.4,
+    "decoration": null,
+    "ruleBox": null,
+    "color": null
+   }
+  ],
+  "scrim": null,
+  "band": null,
+  "capPx": 90.2,
+  "faceSource": "face table",
+  "lineBudget": {
+   "maxLines": 2,
+   "charsPerLine": 12
+  }
  }
 }

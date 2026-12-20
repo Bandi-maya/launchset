@@ -365,13 +365,18 @@ export function DescriptorSlide({
   // generator, so a template added as data needs no second lookup.
   const own = (d as unknown as { cover?: CoverMeasure }).cover
   const cm = index === 0 || slidesMode === 'derived' ? (own ?? (COVER as Record<string, CoverMeasure>)[tid ?? '']) : undefined
-  const extra = d.extraBodies?.[index] ?? []
+  // Extra bodies are pre-authoring data too: a declared record lists every device
+  // it wants, and an extra body appended from the old tables draws a phantom phone.
+  const extra = declaredCard ? [] : (d.extraBodies?.[index] ?? [])
   const bodies = g?.bodies?.length
     ? g.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: b.h, rotate: b.rotate }))
     : generated.bodies.map((b) => ({ x: b.x, y: b.y, w: b.w, h: null as number | null, rotate: b.rotate }))
-  const kept = d.dropBodies?.includes(index) ? [] : bodies
-  // A count from the table wins when the geometry carries fewer devices.
-  const counted = want && kept.length + extra.length < want ? placeArrangement(arrangement, want, params).bodies : []
+  // A declared record owns its devices outright: the old drop list and the device
+  // count table are pre-authoring data and may not shrink, add or remove a body.
+  const kept = declaredCard ? bodies : d.dropBodies?.includes(index) ? [] : bodies
+  // A count from the table wins when the geometry carries fewer devices - but only
+  // for a record that does not declare its own space.
+  const counted = !declaredCard && want && kept.length + extra.length < want ? placeArrangement(arrangement, want, params).bodies : []
   // The measured device box carries its own aspect, read off the reference: a
   // phone drawn at a fixed 2.17 was shorter than the box it was measured into.
   // The record's fractions go straight onto the card. No aspect correction: a

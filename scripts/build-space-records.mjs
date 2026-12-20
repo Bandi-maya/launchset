@@ -14,7 +14,7 @@ const generated = JSON.parse(fs.readFileSync('src/data/descriptors.generated.jso
 const KEYS = Object.keys(generated)
 const faceTable = JSON.parse(fs.readFileSync('src/data/face-table.json', 'utf8'))
 
-const batches = ['content/batch1-v3.json', 'content/batch2-v2.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
+const batches = ['content/batch1-v3.json', 'content/batch2-v2.json', 'content/batch4.json'].map((f) => JSON.parse(fs.readFileSync(f, 'utf8')))
 
 const records = {}
 const declared = {}
@@ -24,6 +24,13 @@ for (const batch of batches) {
     const slug = KEYS[t.id - 1]
     const c = t.card9x19p5
     const bodies = []
+    // A4 carries a list of devices rather than one. Each entry is centre x, top
+    // edge and height; width follows from the phone's own aspect.
+    for (const d of c.devices ?? []) {
+      const h = d.h
+      const w = d.w ?? (h * H * PHONE) / W
+      bodies.push({ x: +(d.cx - w / 2).toFixed(4), y: +(d.top ?? 0.2).toFixed(4), w: +w.toFixed(4), h: +h.toFixed(4), rotate: 0, frame: true, crop: null })
+    }
     if (c.device) {
       const d = c.device
       const h = d.heightFrac

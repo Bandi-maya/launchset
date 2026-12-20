@@ -274,5 +274,257 @@
   "name": "Crop Word",
   "space": "1320x2868, 9:19.5",
   "archetype": "A2"
+ },
+ "tandem": {
+  "id": 3,
+  "name": "Tandem",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "ledger": {
+  "id": 4,
+  "name": "Ledger",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "stack": {
+  "id": 7,
+  "name": "Stack",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "orbit": {
+  "id": 9,
+  "name": "Orbit",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "column": {
+  "id": 10,
+  "name": "Column",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "drift": {
+  "id": 12,
+  "name": "Drift",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "relay": {
+  "id": 14,
+  "name": "Relay",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "chorus": {
+  "id": 15,
+  "name": "Chorus",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "foundry": {
+  "id": 18,
+  "name": "Foundry",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "terrace": {
+  "id": 21,
+  "name": "Terrace",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "pulse": {
+  "id": 23,
+  "name": "Pulse",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "atelier": {
+  "id": 25,
+  "name": "Atelier",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "cascade": {
+  "id": 26,
+  "name": "Cascade",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "pool": {
+  "id": 33,
+  "name": "Pool",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "many": {
+  "id": 35,
+  "name": "Nine Up",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "spine": {
+  "id": 37,
+  "name": "Spine",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "twin": {
+  "id": 38,
+  "name": "Twin",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "slant": {
+  "id": 39,
+  "name": "Slant",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "depth": {
+  "id": 40,
+  "name": "Near Far",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "turn": {
+  "id": 41,
+  "name": "Turn",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "fan": {
+  "id": 42,
+  "name": "Fan",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "shuffle": {
+  "id": 43,
+  "name": "Shuffle",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "steps": {
+  "id": 44,
+  "name": "Steps",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "carousel": {
+  "id": 45,
+  "name": "Carousel",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "exit": {
+  "id": 46,
+  "name": "Departure",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "pyramid": {
+  "id": 47,
+  "name": "Pyramid",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "shelf": {
+  "id": 48,
+  "name": "Shelf",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "diamond": {
+  "id": 49,
+  "name": "Diamond",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "line": {
+  "id": 50,
+  "name": "Row",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "checker": {
+  "id": 51,
+  "name": "Checker",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "fall": {
+  "id": 52,
+  "name": "Waterfall",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "ring": {
+  "id": 53,
+  "name": "Ring",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "spill": {
+  "id": 54,
+  "name": "Spill",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "ladder": {
+  "id": 55,
+  "name": "Ladder",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "bouquet": {
+  "id": 56,
+  "name": "Bouquet",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "lean": {
+  "id": 57,
+  "name": "Lean",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "band": {
+  "id": 58,
+  "name": "Sash",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "rack": {
+  "id": 59,
+  "name": "Rack",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "sweep": {
+  "id": 60,
+  "name": "Sweep",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "contact": {
+  "id": 61,
+  "name": "Contact Sheet",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "quilt": {
+  "id": 62,
+  "name": "Quilt",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
+ },
+ "vacancy": {
+  "id": 63,
+  "name": "Vacancy",
+  "space": "1320x2868, 9:19.5",
+  "archetype": "A4"
  }
 }

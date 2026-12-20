@@ -1,0 +1,4158 @@
+{
+ "schemaVersion": "1.0",
+ "batch": 4,
+ "archetype": "A4",
+ "templates": 42,
+ "bandRule": "a horizontal band of N devices that do not overlap occupies at most 1/N of a 9:19.5 card's height, because width fraction equals height fraction. Every band above three therefore takes a future other than staying horizontal",
+ "futures": "overlap harder, cascade, grid, bleed, reflection, symmetry",
+ "treatmentRule": "Rule C. Every card whose type block crosses a device declares scrim, knockout, band or none with a measured ratio. A band is a scrim at full alpha in a colour that is not the ground",
+ "templates_list": [
+  {
+   "id": 3,
+   "name": "Tandem",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.45,
+      "top": 0.26,
+      "w": 0.622,
+      "h": 0.62
+     },
+     {
+      "cx": 0.74,
+      "top": 0.2,
+      "w": 0.602,
+      "h": 0.6
+     }
+    ],
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.03,
+     "w": 0.55,
+     "h": 0.22
+    },
+    "lineBreaks": [
+     "Smarter",
+     "Spending",
+     "Happier You"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.333,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.288,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.03,
+     "w": 0.55,
+     "h": 0.113
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 99.7,
+     "px600x800": 45.3,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 344.9,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 3,
+    "charsPerLine": 11
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 4,
+   "name": "Ledger",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.09,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.72,
+      "top": 0.07,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.28,
+      "top": 0.57,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.72,
+      "top": 0.57,
+      "w": 0.421,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.03,
+     "w": 0.5,
+     "h": 0.1
+    },
+    "lineBreaks": [
+     "TRACK EXPENSES",
+     "LIVE BETTER"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.27,
+      "top": 0.09,
+      "h": 0.42
+     },
+     {
+      "cx": 0.73,
+      "top": 0.09,
+      "h": 0.42
+     },
+     {
+      "cx": 0.27,
+      "top": 0.55,
+      "h": 0.42
+     },
+     {
+      "cx": 0.73,
+      "top": 0.55,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.03,
+     "w": 0.5,
+     "h": 0.06
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 28.6,
+     "px600x800": 13.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 120.6,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 14
+   },
+   "recordDeviceCount": 1,
+   "countAgreesWithRecord": false,
+   "countResolution": "the record says one device; the reference carries four in a 2x2, so the 2x2 is the reference's own arrangement and the record's count field is stale"
+  },
+  {
+   "id": 7,
+   "name": "Stack",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.33,
+      "top": 0.165,
+      "w": 0.552,
+      "h": 0.55
+     },
+     {
+      "cx": 0.5,
+      "top": 0.255,
+      "w": 0.552,
+      "h": 0.55
+     },
+     {
+      "cx": 0.67,
+      "top": 0.355,
+      "w": 0.552,
+      "h": 0.55
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.04,
+     "w": 0.62,
+     "h": 0.14
+    },
+    "lineBreaks": [
+     "A smarter",
+     "way to plan travel"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.3,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.357,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.421,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.21,
+     "w": 0.62,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 66.9,
+     "px600x800": 30.4,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 324.0,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 18
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 9,
+   "name": "Orbit",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.28,
+      "top": 0.185,
+      "w": 0.552,
+      "h": 0.55
+     },
+     {
+      "cx": 0.5,
+      "top": 0.11,
+      "w": 0.582,
+      "h": 0.58
+     },
+     {
+      "cx": 0.73,
+      "top": 0.185,
+      "w": 0.552,
+      "h": 0.55
+     }
+    ],
+    "typeBlock": {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.12
+    },
+    "lineBreaks": [
+     "A calmer mind",
+     "a kinder tomorrow"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.27,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.225,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.27,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.06
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 37.7,
+     "px600x800": 17.1,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 358.3,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 17
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 10,
+   "name": "Column",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.1,
+      "w": 0.401,
+      "h": 0.4
+     },
+     {
+      "cx": 0.38,
+      "top": 0.32,
+      "w": 0.401,
+      "h": 0.4
+     },
+     {
+      "cx": 0.33,
+      "top": 0.55,
+      "w": 0.401,
+      "h": 0.4
+     }
+    ],
+    "typeBlock": {
+     "x": 0.02,
+     "y": 0.05,
+     "w": 0.1,
+     "h": 0.92
+    },
+    "lineBreaks": [
+     "Notes for a calmer mind"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.085,
+      "h": 0.26
+     },
+     {
+      "cx": 0.38,
+      "top": 0.395,
+      "h": 0.26
+     },
+     {
+      "cx": 0.33,
+      "top": 0.705,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.02,
+     "y": 0.05,
+     "w": 0.1,
+     "h": 0.06
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 26.7,
+     "px600x800": 12.1,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 313.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 23
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 12,
+   "name": "Drift",
+   "archetype": "A4",
+   "bandFamily": "symmetry",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.275,
+      "w": 0.552,
+      "h": 0.55
+     },
+     {
+      "cx": 0.7,
+      "top": 0.275,
+      "w": 0.552,
+      "h": 0.55
+     }
+    ],
+    "typeBlock": {
+     "x": 0.28,
+     "y": 0.06,
+     "w": 0.45,
+     "h": 0.12
+    },
+    "lineBreaks": [
+     "brighter",
+     "tomorrows"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.55,
+      "h": 0.4
+     },
+     {
+      "cx": 0.7,
+      "top": 0.55,
+      "h": 0.4
+     }
+    ],
+    "typeBlock": {
+     "x": 0.28,
+     "y": 0.46,
+     "w": 0.45,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 79.0,
+     "px600x800": 35.9,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 176.4,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 9
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 14,
+   "name": "Relay",
+   "archetype": "A4",
+   "bandFamily": "bleed",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.12,
+      "top": 0.4,
+      "w": 0.301,
+      "h": 0.3
+     },
+     {
+      "cx": 0.31,
+      "top": 0.4,
+      "w": 0.301,
+      "h": 0.3
+     },
+     {
+      "cx": 0.5,
+      "top": 0.4,
+      "w": 0.301,
+      "h": 0.3
+     },
+     {
+      "cx": 0.69,
+      "top": 0.4,
+      "w": 0.301,
+      "h": 0.3
+     },
+     {
+      "cx": 0.88,
+      "top": 0.4,
+      "w": 0.301,
+      "h": 0.3
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.08,
+     "w": 0.55,
+     "h": 0.25
+    },
+    "lineBreaks": [
+     "FIVE",
+     "MILES"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.08,
+      "top": 0.465,
+      "h": 0.17
+     },
+     {
+      "cx": 0.29,
+      "top": 0.465,
+      "h": 0.17
+     },
+     {
+      "cx": 0.5,
+      "top": 0.465,
+      "h": 0.17
+     },
+     {
+      "cx": 0.71,
+      "top": 0.465,
+      "h": 0.17
+     },
+     {
+      "cx": 0.92,
+      "top": 0.465,
+      "h": 0.17
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.321,
+     "w": 0.55,
+     "h": 0.114
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 151.9,
+     "px600x800": 69.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 191.6,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 5
+   },
+   "recordDeviceCount": 5,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 15,
+   "name": "Chorus",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.33,
+      "top": 0.34,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.5,
+      "top": 0.29,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.68,
+      "top": 0.34,
+      "w": 0.421,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.12,
+     "y": 0.05,
+     "w": 0.76,
+     "h": 0.14
+    },
+    "lineBreaks": [
+     "Plans today.",
+     "Progress tomorrow."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.371,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.329,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.371,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.12,
+     "y": 0.239,
+     "w": 0.76,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 66.9,
+     "px600x800": 30.4,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 198.6,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 18
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 18,
+   "name": "Foundry",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.5,
+      "top": 0.025,
+      "w": 0.552,
+      "h": 0.55
+     },
+     {
+      "cx": 0.5,
+      "top": 0.425,
+      "w": 0.552,
+      "h": 0.55
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.03,
+     "w": 0.9,
+     "h": 0.14
+    },
+    "lineBreaks": [
+     "TRADE",
+     "DIFFERENTLY"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.103,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.438,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.03,
+     "w": 0.9,
+     "h": 0.093
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "measuredRatioNone": 1.06,
+     "ratioWithTreatment": 19.49,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
+    },
+    "cap": {
+     "px1320x2868": 124.0,
+     "px600x800": 56.4,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 705.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 11
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 21,
+   "name": "Terrace",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.2,
+      "top": 0.37,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.5,
+      "top": 0.34,
+      "w": 0.421,
+      "h": 0.42
+     },
+     {
+      "cx": 0.8,
+      "top": 0.41,
+      "w": 0.421,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.06,
+     "w": 0.9,
+     "h": 0.1
+    },
+    "lineBreaks": [
+     "A more thoughtful way to enjoy wine"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.2,
+      "top": 0.1,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.41,
+      "h": 0.26
+     },
+     {
+      "cx": 0.8,
+      "top": 0.72,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.04,
+     "w": 0.9,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 75.4,
+     "px600x800": 34.3,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 705.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 1,
+    "charsPerLine": 35
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 23,
+   "name": "Pulse",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.3,
+      "top": 0.1,
+      "w": 0.401,
+      "h": 0.4
+     },
+     {
+      "cx": 0.58,
+      "top": 0.15,
+      "w": 0.401,
+      "h": 0.4
+     },
+     {
+      "cx": 0.45,
+      "top": 0.55,
+      "w": 0.401,
+      "h": 0.4
+     }
+    ],
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.86,
+     "w": 0.55,
+     "h": 0.1
+    },
+    "lineBreaks": [
+     "Control",
+     "further"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.153,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.197,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.547,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.04,
+     "y": 0.86,
+     "w": 0.55,
+     "h": 0.111
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 147.1,
+     "px600x800": 66.9,
+     "confidence": "low: the measured cap needs more height than the block it was measured in, so it is probably picking up something that is not the headline. Re-measure before use",
+     "fitCheck": {
+      "fitCap": 1724.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 7
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": false,
+   "countResolution": "the record says four devices; the reference carries three, so the three-device rule applies"
+  },
+  {
+   "id": 25,
+   "name": "Atelier",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.7,
+      "top": 0.055,
+      "w": 0.451,
+      "h": 0.45
+     },
+     {
+      "cx": 0.7,
+      "top": 0.52,
+      "w": 0.401,
+      "h": 0.4
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.35,
+     "w": 0.6,
+     "h": 0.55
+    },
+    "lineBreaks": [
+     "A Kinder",
+     "Way to",
+     "See More"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.04,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.515,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.05,
+     "y": 0.35,
+     "w": 0.6,
+     "h": 0.178
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "none",
+     "measuredRatio": 17.9,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design and the measured contrast clears the threshold as it stands"
+    },
+    "cap": {
+     "px1320x2868": 157.4,
+     "px600x800": 71.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 78.4,
+      "fits": false,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 3,
+    "charsPerLine": 8
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 26,
+   "name": "Cascade",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.28,
+      "top": 0.375,
+      "w": 0.451,
+      "h": 0.45
+     },
+     {
+      "cx": 0.5,
+      "top": 0.255,
+      "w": 0.451,
+      "h": 0.45
+     },
+     {
+      "cx": 0.74,
+      "top": 0.095,
+      "w": 0.451,
+      "h": 0.45
+     }
+    ],
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.1,
+     "w": 0.45,
+     "h": 0.25
+    },
+    "lineBreaks": [
+     "Your",
+     "secrets",
+     "stay yours."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.394,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.3,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.176,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.06,
+     "y": 0.1,
+     "w": 0.45,
+     "h": 0.073
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 64.4,
+     "px600x800": 29.3,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 156.8,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 3,
+    "charsPerLine": 11
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 33,
+   "name": "Pool",
+   "archetype": "A4",
+   "bandFamily": "reflection",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.23,
+      "top": 0.365,
+      "w": 0.29,
+      "h": 0.48
+     },
+     {
+      "cx": 0.657,
+      "top": 0.245,
+      "w": 0.595,
+      "h": 0.575
+     }
+    ],
+    "typeBlock": {
+     "x": 0.045,
+     "y": 0.06,
+     "w": 0.62,
+     "h": 0.17
+    },
+    "lineBreaks": [
+     "Music for",
+     "a deeper you."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.23,
+      "top": 0.12,
+      "h": 0.3
+     },
+     {
+      "cx": 0.23,
+      "top": 0.65,
+      "h": 0.3
+     }
+    ],
+    "typeBlock": {
+     "x": 0.045,
+     "y": 0.04,
+     "w": 0.62,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 79.2,
+     "px600x800": 36.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 324.0,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 1,
+   "countAgreesWithRecord": false,
+   "countResolution": "the record says two devices; the reference has one plus its reflection, which is what the rulebook means by keeping the reflection, so the second device is the mirror and not a band member"
+  },
+  {
+   "id": 35,
+   "name": "Nine Up",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 9,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.229,
+      "top": 0.169,
+      "w": 0.189,
+      "h": 0.26
+     },
+     {
+      "cx": 0.505,
+      "top": 0.169,
+      "w": 0.189,
+      "h": 0.26
+     },
+     {
+      "cx": 0.784,
+      "top": 0.169,
+      "w": 0.189,
+      "h": 0.26
+     },
+     {
+      "cx": 0.229,
+      "top": 0.447,
+      "w": 0.189,
+      "h": 0.254
+     },
+     {
+      "cx": 0.505,
+      "top": 0.447,
+      "w": 0.189,
+      "h": 0.254
+     },
+     {
+      "cx": 0.784,
+      "top": 0.447,
+      "w": 0.189,
+      "h": 0.254
+     },
+     {
+      "cx": 0.229,
+      "top": 0.726,
+      "w": 0.189,
+      "h": 0.253
+     },
+     {
+      "cx": 0.505,
+      "top": 0.726,
+      "w": 0.189,
+      "h": 0.253
+     },
+     {
+      "cx": 0.784,
+      "top": 0.726,
+      "w": 0.189,
+      "h": 0.253
+     }
+    ],
+    "typeBlock": {
+     "x": 0.121,
+     "y": -0.012,
+     "w": 0.51,
+     "h": 0.169
+    },
+    "lineBreaks": [
+     "Convert",
+     "Everything."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.21,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.21,
+      "top": 0.72,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.72,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.72,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.121,
+     "y": 0.04,
+     "w": 0.51,
+     "h": 0.077
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 102.3,
+     "px600x800": 46.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 228.4,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 11
+   },
+   "recordDeviceCount": 9,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 37,
+   "name": "Spine",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.353,
+      "top": 0.276,
+      "w": 0.294,
+      "h": 0.667
+     },
+     {
+      "cx": 0.649,
+      "top": 0.276,
+      "w": 0.298,
+      "h": 0.667
+     }
+    ],
+    "typeBlock": {
+     "x": 0.242,
+     "y": 0.066,
+     "w": 0.564,
+     "h": 0.133
+    },
+    "lineBreaks": [
+     "Different days.",
+     "Same connection."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.38,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.38,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.242,
+     "y": 0.287,
+     "w": 0.564,
+     "h": 0.063
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 83.6,
+     "px600x800": 38.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 176.8,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 16
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 38,
+   "name": "Twin",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.504,
+      "top": 0.148,
+      "w": 0.298,
+      "h": 0.445
+     },
+     {
+      "cx": 0.505,
+      "top": 0.611,
+      "w": 0.295,
+      "h": 0.445
+     }
+    ],
+    "typeBlock": {
+     "x": 0.097,
+     "y": 0.024,
+     "w": 0.46,
+     "h": 0.103
+    },
+    "lineBreaks": [
+     "Less to think.",
+     "More to do."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.504,
+      "top": 0.277,
+      "h": 0.3
+     },
+     {
+      "cx": 0.505,
+      "top": 0.627,
+      "h": 0.3
+     }
+    ],
+    "typeBlock": {
+     "x": 0.097,
+     "y": 0.187,
+     "w": 0.46,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 68.2,
+     "px600x800": 31.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 288.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 14
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 39,
+   "name": "Slant",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.307,
+      "top": 0.02,
+      "w": 0.585,
+      "h": 0.6
+     },
+     {
+      "cx": 0.685,
+      "top": 0.4,
+      "w": 0.53,
+      "h": 0.59
+     }
+    ],
+    "typeBlock": {
+     "x": 0.55,
+     "y": 0.06,
+     "w": 0.44,
+     "h": 0.28
+    },
+    "lineBreaks": [
+     "Better",
+     "Finds",
+     "Everyday"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.129,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.42,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.55,
+     "y": 0.06,
+     "w": 0.44,
+     "h": 0.124
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "measuredRatioNone": 1.16,
+     "ratioWithTreatment": 10.28,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
+    },
+    "cap": {
+     "px1320x2868": 110.0,
+     "px600x800": 50.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 344.9,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 3,
+    "charsPerLine": 8
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 40,
+   "name": "Near Far",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.115,
+      "top": 0.13,
+      "w": 0.37,
+      "h": 0.5
+     },
+     {
+      "cx": 0.385,
+      "top": 0.015,
+      "w": 0.43,
+      "h": 0.835
+     }
+    ],
+    "typeBlock": {
+     "x": 0.03,
+     "y": 0.785,
+     "w": 0.37,
+     "h": 0.18
+    },
+    "lineBreaks": [
+     "Better",
+     "Photos."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.234,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.171,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.03,
+     "y": 0.785,
+     "w": 0.37,
+     "h": 0.075
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 100.1,
+     "px600x800": 45.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 290.0,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 7
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 41,
+   "name": "Turn",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 2,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.215,
+      "top": 0.275,
+      "w": 0.32,
+      "h": 0.57
+     },
+     {
+      "cx": 0.713,
+      "top": 0.525,
+      "w": 0.635,
+      "h": 0.305
+     }
+    ],
+    "typeBlock": {
+     "x": 0.42,
+     "y": 0.065,
+     "w": 0.56,
+     "h": 0.17
+    },
+    "lineBreaks": [
+     "Edit videos.",
+     "Your way."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.32,
+      "top": 0.229,
+      "h": 0.46
+     },
+     {
+      "cx": 0.68,
+      "top": 0.431,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.42,
+     "y": 0.113,
+     "w": 0.56,
+     "h": 0.086
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 114.4,
+     "px600x800": 52.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 351.2,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 12
+   },
+   "recordDeviceCount": 2,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 42,
+   "name": "Fan",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.174,
+      "top": 0.327,
+      "w": 0.29,
+      "h": 0.52
+     },
+     {
+      "cx": 0.49,
+      "top": 0.281,
+      "w": 0.342,
+      "h": 0.584
+     },
+     {
+      "cx": 0.819,
+      "top": 0.327,
+      "w": 0.315,
+      "h": 0.538
+     }
+    ],
+    "typeBlock": {
+     "x": 0.25,
+     "y": 0.066,
+     "w": 0.565,
+     "h": 0.133
+    },
+    "lineBreaks": [
+     "Good Food",
+     "Brighter Days"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.412,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.384,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.412,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.25,
+     "y": 0.287,
+     "w": 0.565,
+     "h": 0.067
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 89.1,
+     "px600x800": 40.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 354.3,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 43,
+   "name": "Shuffle",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.264,
+      "top": 0.212,
+      "w": 0.382,
+      "h": 0.625
+     },
+     {
+      "cx": 0.487,
+      "top": 0.248,
+      "w": 0.363,
+      "h": 0.647
+     },
+     {
+      "cx": 0.718,
+      "top": 0.284,
+      "w": 0.403,
+      "h": 0.659
+     }
+    ],
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.042,
+     "w": 0.556,
+     "h": 0.151
+    },
+    "lineBreaks": [
+     "All your",
+     "passwords."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.264,
+      "top": 0.1,
+      "h": 0.26
+     },
+     {
+      "cx": 0.487,
+      "top": 0.41,
+      "h": 0.26
+     },
+     {
+      "cx": 0.718,
+      "top": 0.72,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.073,
+     "y": 0.04,
+     "w": 0.556,
+     "h": 0.076
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "scrim",
+     "colour": "card ground",
+     "alpha": 0.55,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design and the pixels could not be sampled, so a wash is declared rather than assumed"
+    },
+    "cap": {
+     "px1320x2868": 101.2,
+     "px600x800": 46.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 435.8,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 10
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 44,
+   "name": "Steps",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.128,
+      "top": 0.1,
+      "w": 0.265,
+      "h": 0.73
+     },
+     {
+      "cx": 0.23,
+      "top": 0.13,
+      "w": 0.26,
+      "h": 0.74
+     },
+     {
+      "cx": 0.35,
+      "top": 0.2,
+      "w": 0.26,
+      "h": 0.72
+     }
+    ],
+    "typeBlock": {
+     "x": 0.235,
+     "y": 0.045,
+     "w": 0.52,
+     "h": 0.19
+    },
+    "lineBreaks": [
+     "Squad Up.",
+     "Play Now."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.128,
+      "top": 0.07,
+      "h": 0.26
+     },
+     {
+      "cx": 0.23,
+      "top": 0.38,
+      "h": 0.26
+     },
+     {
+      "cx": 0.35,
+      "top": 0.69,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.235,
+     "y": 0.045,
+     "w": 0.52,
+     "h": 0.26
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "none",
+     "measuredRatio": 14.15,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design and the measured contrast clears the threshold as it stands"
+    },
+    "cap": {
+     "px1320x2868": 363.0,
+     "px600x800": 165.0,
+     "confidence": "low: the measured cap needs more height than the block it was measured in, so it is probably picking up something that is not the headline. Re-measure before use",
+     "fitCheck": {
+      "fitCap": 543.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 9
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 45,
+   "name": "Carousel",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.165,
+      "top": 0.312,
+      "w": 0.25,
+      "h": 0.565
+     },
+     {
+      "cx": 0.494,
+      "top": 0.266,
+      "w": 0.382,
+      "h": 0.683
+     },
+     {
+      "cx": 0.827,
+      "top": 0.312,
+      "w": 0.25,
+      "h": 0.571
+     }
+    ],
+    "typeBlock": {
+     "x": 0.21,
+     "y": 0.066,
+     "w": 0.572,
+     "h": 0.127
+    },
+    "lineBreaks": [
+     "Good Things.",
+     "Closer Now."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.445,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.421,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.445,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.21,
+     "y": 0.326,
+     "w": 0.572,
+     "h": 0.065
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 86.9,
+     "px600x800": 39.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 224.2,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 12
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 46,
+   "name": "Departure",
+   "archetype": "A4",
+   "bandFamily": "bleed",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.94,
+      "top": -0.06,
+      "w": 0.3,
+      "h": 0.42
+     },
+     {
+      "cx": 0.98,
+      "top": 0.24,
+      "w": 0.3,
+      "h": 0.5
+     },
+     {
+      "cx": 0.9,
+      "top": 0.66,
+      "w": 0.32,
+      "h": 0.44
+     }
+    ],
+    "typeBlock": {
+     "x": 0.52,
+     "y": 0.3,
+     "w": 0.36,
+     "h": 0.19
+    },
+    "lineBreaks": [
+     "Music",
+     "for today."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.16,
+      "top": 0.37,
+      "h": 0.3
+     },
+     {
+      "cx": 0.5,
+      "top": 0.37,
+      "h": 0.3
+     },
+     {
+      "cx": 0.84,
+      "top": 0.37,
+      "h": 0.3
+     }
+    ],
+    "typeBlock": {
+     "x": 0.52,
+     "y": 0.3,
+     "w": 0.36,
+     "h": 0.124
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "measuredRatioNone": 1.13,
+     "ratioWithTreatment": 18.58,
+     "requiredRatio": 3.0,
+     "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
+    },
+    "cap": {
+     "px1320x2868": 165.0,
+     "px600x800": 75.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 564.4,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 10
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 47,
+   "name": "Pyramid",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.49,
+      "top": 0.165,
+      "w": 0.31,
+      "h": 0.4
+     },
+     {
+      "cx": 0.325,
+      "top": 0.6,
+      "w": 0.32,
+      "h": 0.42
+     },
+     {
+      "cx": 0.665,
+      "top": 0.6,
+      "w": 0.33,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.035,
+     "y": 0.045,
+     "w": 0.62,
+     "h": 0.155
+    },
+    "lineBreaks": [
+     "Your money.",
+     "A calmer you."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.236,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.598,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.598,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.035,
+     "y": 0.045,
+     "w": 0.62,
+     "h": 0.07
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 92.4,
+     "px600x800": 42.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 216.0,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 48,
+   "name": "Shelf",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 3,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.155,
+      "top": 0.139,
+      "w": 0.285,
+      "h": 0.635
+     },
+     {
+      "cx": 0.516,
+      "top": 0.094,
+      "w": 0.403,
+      "h": 0.646
+     },
+     {
+      "cx": 0.853,
+      "top": 0.157,
+      "w": 0.287,
+      "h": 0.599
+     }
+    ],
+    "typeBlock": {
+     "x": 0.315,
+     "y": 0.762,
+     "w": 0.5,
+     "h": 0.121
+    },
+    "lineBreaks": [
+     "Brighter",
+     "Conversations"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.266,
+      "h": 0.35
+     },
+     {
+      "cx": 0.5,
+      "top": 0.242,
+      "h": 0.35
+     },
+     {
+      "cx": 0.79,
+      "top": 0.276,
+      "h": 0.35
+     }
+    ],
+    "typeBlock": {
+     "x": 0.315,
+     "y": 0.656,
+     "w": 0.5,
+     "h": 0.06
+    },
+    "typeRelationToBand": "below",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 77.0,
+     "px600x800": 35.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 313.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 3,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 49,
+   "name": "Diamond",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.753,
+      "top": 0.16,
+      "w": 0.155,
+      "h": 0.39
+     },
+     {
+      "cx": 0.603,
+      "top": 0.35,
+      "w": 0.155,
+      "h": 0.4
+     },
+     {
+      "cx": 0.907,
+      "top": 0.34,
+      "w": 0.155,
+      "h": 0.4
+     },
+     {
+      "cx": 0.758,
+      "top": 0.55,
+      "w": 0.155,
+      "h": 0.415
+     }
+    ],
+    "typeBlock": {
+     "x": 0.52,
+     "y": 0.05,
+     "w": 0.46,
+     "h": 0.15
+    },
+    "lineBreaks": [
+     "Your week.",
+     "Your way."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.753,
+      "top": -0.05,
+      "h": 0.22
+     },
+     {
+      "cx": 0.603,
+      "top": 0.22,
+      "h": 0.22
+     },
+     {
+      "cx": 0.907,
+      "top": 0.49,
+      "h": 0.22
+     },
+     {
+      "cx": 0.758,
+      "top": 0.76,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.52,
+     "y": 0.05,
+     "w": 0.46,
+     "h": 0.061
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "knockout",
+     "colour": "#FFFFFF",
+     "measuredRatioNone": 1.0,
+     "ratioWithTreatment": 18.73,
+     "requiredRatio": 4.5,
+     "why": "the type crosses a device by design; as inked it is below the threshold, reversed out in white it clears it"
+    },
+    "cap": {
+     "px1320x2868": 81.4,
+     "px600x800": 37.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 721.1,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 10
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 50,
+   "name": "Row",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.141,
+      "top": 0.369,
+      "w": 0.218,
+      "h": 0.381
+     },
+     {
+      "cx": 0.375,
+      "top": 0.369,
+      "w": 0.218,
+      "h": 0.381
+     },
+     {
+      "cx": 0.617,
+      "top": 0.369,
+      "w": 0.218,
+      "h": 0.381
+     },
+     {
+      "cx": 0.851,
+      "top": 0.369,
+      "w": 0.218,
+      "h": 0.381
+     }
+    ],
+    "typeBlock": {
+     "x": 0.202,
+     "y": 0.139,
+     "w": 0.669,
+     "h": 0.121
+    },
+    "lineBreaks": [
+     "Forecast clarity.",
+     "Brighter days ahead."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.141,
+      "top": -0.05,
+      "h": 0.22
+     },
+     {
+      "cx": 0.375,
+      "top": 0.22,
+      "h": 0.22
+     },
+     {
+      "cx": 0.617,
+      "top": 0.49,
+      "h": 0.22
+     },
+     {
+      "cx": 0.851,
+      "top": 0.76,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.202,
+     "y": 0.04,
+     "w": 0.669,
+     "h": 0.063
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": true,
+    "treatment": {
+     "type": "scrim",
+     "colour": "card ground",
+     "alpha": 0.55,
+     "requiredRatio": 4.5,
+     "why": "the type crosses a device by design and the pixels could not be sampled, so a wash is declared rather than assumed"
+    },
+    "cap": {
+     "px1320x2868": 83.6,
+     "px600x800": 38.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 233.1,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 20
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 51,
+   "name": "Checker",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.298,
+      "top": 0.115,
+      "w": 0.355,
+      "h": 0.453
+     },
+     {
+      "cx": 0.738,
+      "top": 0.121,
+      "w": 0.363,
+      "h": 0.411
+     },
+     {
+      "cx": 0.302,
+      "top": 0.568,
+      "w": 0.363,
+      "h": 0.405
+     },
+     {
+      "cx": 0.71,
+      "top": 0.58,
+      "w": 0.387,
+      "h": 0.393
+     }
+    ],
+    "typeBlock": {
+     "x": 0.048,
+     "y": 0.02,
+     "w": 0.5,
+     "h": 0.107
+    },
+    "lineBreaks": [
+     "See more.",
+     "Shoot better."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.27,
+      "top": 0.1,
+      "h": 0.42
+     },
+     {
+      "cx": 0.73,
+      "top": 0.1,
+      "h": 0.42
+     },
+     {
+      "cx": 0.27,
+      "top": 0.56,
+      "h": 0.42
+     },
+     {
+      "cx": 0.73,
+      "top": 0.56,
+      "h": 0.42
+     }
+    ],
+    "typeBlock": {
+     "x": 0.048,
+     "y": 0.04,
+     "w": 0.5,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 72.6,
+     "px600x800": 33.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 391.9,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 52,
+   "name": "Waterfall",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.17,
+      "top": 0.024,
+      "w": 0.323,
+      "h": 0.496
+     },
+     {
+      "cx": 0.383,
+      "top": 0.193,
+      "w": 0.33,
+      "h": 0.466
+     },
+     {
+      "cx": 0.605,
+      "top": 0.345,
+      "w": 0.355,
+      "h": 0.501
+     },
+     {
+      "cx": 0.81,
+      "top": 0.484,
+      "w": 0.331,
+      "h": 0.516
+     }
+    ],
+    "typeBlock": {
+     "x": 0.532,
+     "y": 0.066,
+     "w": 0.428,
+     "h": 0.127
+    },
+    "lineBreaks": [
+     "Plan less.",
+     "See more."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.17,
+      "top": -0.05,
+      "h": 0.22
+     },
+     {
+      "cx": 0.383,
+      "top": 0.22,
+      "h": 0.22
+     },
+     {
+      "cx": 0.605,
+      "top": 0.49,
+      "h": 0.22
+     },
+     {
+      "cx": 0.81,
+      "top": 0.76,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.532,
+     "y": 0.066,
+     "w": 0.428,
+     "h": 0.076
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 101.2,
+     "px600x800": 46.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 191.7,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 10
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 53,
+   "name": "Ring",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.091,
+      "top": 0.399,
+      "w": 0.156,
+      "h": 0.448
+     },
+     {
+      "cx": 0.202,
+      "top": 0.333,
+      "w": 0.258,
+      "h": 0.532
+     },
+     {
+      "cx": 0.455,
+      "top": 0.302,
+      "w": 0.347,
+      "h": 0.581
+     },
+     {
+      "cx": 0.742,
+      "top": 0.327,
+      "w": 0.194,
+      "h": 0.538
+     },
+     {
+      "cx": 0.899,
+      "top": 0.387,
+      "w": 0.137,
+      "h": 0.46
+     }
+    ],
+    "typeBlock": {
+     "x": 0.169,
+     "y": 0.073,
+     "w": 0.654,
+     "h": 0.163
+    },
+    "lineBreaks": [
+     "MUSIC",
+     "YOUR WAY"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.16,
+      "top": 0.501,
+      "h": 0.22
+     },
+     {
+      "cx": 0.33,
+      "top": 0.476,
+      "h": 0.22
+     },
+     {
+      "cx": 0.5,
+      "top": 0.464,
+      "h": 0.22
+     },
+     {
+      "cx": 0.67,
+      "top": 0.473,
+      "h": 0.22
+     },
+     {
+      "cx": 0.84,
+      "top": 0.496,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.169,
+     "y": 0.335,
+     "w": 0.654,
+     "h": 0.099
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 132.0,
+     "px600x800": 60.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 292.9,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 8
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": false,
+   "countResolution": "the record says four devices; the reference carries five, so the five-device rule applies"
+  },
+  {
+   "id": 54,
+   "name": "Spill",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 4,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.06,
+      "top": 0.12,
+      "w": 0.16,
+      "h": 0.71
+     },
+     {
+      "cx": 0.13,
+      "top": 0.13,
+      "w": 0.14,
+      "h": 0.73
+     },
+     {
+      "cx": 0.215,
+      "top": 0.15,
+      "w": 0.15,
+      "h": 0.73
+     },
+     {
+      "cx": 0.338,
+      "top": 0.195,
+      "w": 0.225,
+      "h": 0.735
+     }
+    ],
+    "typeBlock": {
+     "x": 0.235,
+     "y": 0.045,
+     "w": 0.53,
+     "h": 0.19
+    },
+    "lineBreaks": [
+     "Squad Up.",
+     "Play Now."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.195,
+      "top": 0.365,
+      "h": 0.29
+     },
+     {
+      "cx": 0.398,
+      "top": 0.369,
+      "h": 0.29
+     },
+     {
+      "cx": 0.602,
+      "top": 0.377,
+      "h": 0.29
+     },
+     {
+      "cx": 0.805,
+      "top": 0.395,
+      "h": 0.29
+     }
+    ],
+    "typeBlock": {
+     "x": 0.235,
+     "y": 0.045,
+     "w": 0.53,
+     "h": 0.078
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 103.4,
+     "px600x800": 47.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 553.9,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 9
+   },
+   "recordDeviceCount": 4,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 55,
+   "name": "Ladder",
+   "archetype": "A4",
+   "bandFamily": "cascade",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.898,
+      "top": 0.01,
+      "w": 0.36,
+      "h": 0.19
+     },
+     {
+      "cx": 0.898,
+      "top": 0.212,
+      "w": 0.36,
+      "h": 0.187
+     },
+     {
+      "cx": 0.898,
+      "top": 0.417,
+      "w": 0.36,
+      "h": 0.182
+     },
+     {
+      "cx": 0.898,
+      "top": 0.611,
+      "w": 0.36,
+      "h": 0.187
+     },
+     {
+      "cx": 0.898,
+      "top": 0.81,
+      "w": 0.36,
+      "h": 0.19
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.435,
+     "w": 0.613,
+     "h": 0.133
+    },
+    "lineBreaks": [
+     "Learn",
+     "for what's next."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.898,
+      "top": -0.12,
+      "h": 0.18
+     },
+     {
+      "cx": 0.898,
+      "top": 0.11,
+      "h": 0.18
+     },
+     {
+      "cx": 0.898,
+      "top": 0.34,
+      "h": 0.18
+     },
+     {
+      "cx": 0.898,
+      "top": 0.57,
+      "h": 0.18
+     },
+     {
+      "cx": 0.898,
+      "top": 0.8,
+      "h": 0.18
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.435,
+     "w": 0.613,
+     "h": 0.065
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 85.8,
+     "px600x800": 39.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 480.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 16
+   },
+   "recordDeviceCount": 5,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 56,
+   "name": "Bouquet",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.748,
+      "top": 0.2,
+      "w": 0.165,
+      "h": 0.63
+     },
+     {
+      "cx": 0.647,
+      "top": 0.28,
+      "w": 0.155,
+      "h": 0.62
+     },
+     {
+      "cx": 0.878,
+      "top": 0.28,
+      "w": 0.155,
+      "h": 0.62
+     },
+     {
+      "cx": 0.575,
+      "top": 0.33,
+      "w": 0.15,
+      "h": 0.62
+     },
+     {
+      "cx": 0.945,
+      "top": 0.33,
+      "w": 0.15,
+      "h": 0.62
+     }
+    ],
+    "typeBlock": {
+     "x": 0.605,
+     "y": 0.05,
+     "w": 0.38,
+     "h": 0.19
+    },
+    "lineBreaks": [
+     "Great Food.",
+     "Near You."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.16,
+      "top": 0.442,
+      "h": 0.22
+     },
+     {
+      "cx": 0.33,
+      "top": 0.47,
+      "h": 0.22
+     },
+     {
+      "cx": 0.5,
+      "top": 0.47,
+      "h": 0.22
+     },
+     {
+      "cx": 0.67,
+      "top": 0.487,
+      "h": 0.22
+     },
+     {
+      "cx": 0.84,
+      "top": 0.487,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.605,
+     "y": 0.05,
+     "w": 0.38,
+     "h": 0.081
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 107.8,
+     "px600x800": 49.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 397.1,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 11
+   },
+   "recordDeviceCount": 5,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 57,
+   "name": "Lean",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.161,
+      "top": 0.32,
+      "w": 0.274,
+      "h": 0.514
+     },
+     {
+      "cx": 0.375,
+      "top": 0.32,
+      "w": 0.218,
+      "h": 0.514
+     },
+     {
+      "cx": 0.536,
+      "top": 0.333,
+      "w": 0.185,
+      "h": 0.501
+     },
+     {
+      "cx": 0.681,
+      "top": 0.345,
+      "w": 0.153,
+      "h": 0.49
+     },
+     {
+      "cx": 0.806,
+      "top": 0.363,
+      "w": 0.129,
+      "h": 0.471
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.079,
+     "w": 0.807,
+     "h": 0.157
+    },
+    "lineBreaks": [
+     "Better",
+     "Reading Days."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.16,
+      "top": 0.458,
+      "h": 0.22
+     },
+     {
+      "cx": 0.33,
+      "top": 0.458,
+      "h": 0.22
+     },
+     {
+      "cx": 0.5,
+      "top": 0.464,
+      "h": 0.22
+     },
+     {
+      "cx": 0.67,
+      "top": 0.469,
+      "h": 0.22
+     },
+     {
+      "cx": 0.84,
+      "top": 0.476,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.333,
+     "w": 0.807,
+     "h": 0.095
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 126.5,
+     "px600x800": 57.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 421.7,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 13
+   },
+   "recordDeviceCount": 5,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 58,
+   "name": "Sash",
+   "archetype": "A4",
+   "bandFamily": "overlap",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.125,
+      "top": 0.435,
+      "w": 0.202,
+      "h": 0.615
+     },
+     {
+      "cx": 0.335,
+      "top": 0.435,
+      "w": 0.201,
+      "h": 0.615
+     },
+     {
+      "cx": 0.536,
+      "top": 0.435,
+      "w": 0.202,
+      "h": 0.615
+     },
+     {
+      "cx": 0.746,
+      "top": 0.435,
+      "w": 0.202,
+      "h": 0.615
+     },
+     {
+      "cx": 0.958,
+      "top": 0.435,
+      "w": 0.205,
+      "h": 0.615
+     }
+    ],
+    "typeBlock": {
+     "x": 0.185,
+     "y": 0.127,
+     "w": 0.686,
+     "h": 0.151
+    },
+    "lineBreaks": [
+     "Real People.",
+     "Brighter Days."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.16,
+      "top": 0.633,
+      "h": 0.22
+     },
+     {
+      "cx": 0.33,
+      "top": 0.633,
+      "h": 0.22
+     },
+     {
+      "cx": 0.5,
+      "top": 0.633,
+      "h": 0.22
+     },
+     {
+      "cx": 0.67,
+      "top": 0.633,
+      "h": 0.22
+     },
+     {
+      "cx": 0.84,
+      "top": 0.633,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.185,
+     "y": 0.53,
+     "w": 0.686,
+     "h": 0.073
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 96.8,
+     "px600x800": 44.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 430.2,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 14
+   },
+   "recordDeviceCount": 5,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 59,
+   "name": "Rack",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 6,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.196,
+      "top": 0.169,
+      "w": 0.27,
+      "h": 0.393
+     },
+     {
+      "cx": 0.502,
+      "top": 0.169,
+      "w": 0.269,
+      "h": 0.393
+     },
+     {
+      "cx": 0.81,
+      "top": 0.169,
+      "w": 0.267,
+      "h": 0.393
+     },
+     {
+      "cx": 0.196,
+      "top": 0.58,
+      "w": 0.27,
+      "h": 0.393
+     },
+     {
+      "cx": 0.502,
+      "top": 0.58,
+      "w": 0.269,
+      "h": 0.393
+     },
+     {
+      "cx": 0.81,
+      "top": 0.58,
+      "w": 0.267,
+      "h": 0.393
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.03,
+     "w": 0.621,
+     "h": 0.115
+    },
+    "lineBreaks": [
+     "Insights",
+     "for what's next."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.17,
+      "top": 0.256,
+      "h": 0.3
+     },
+     {
+      "cx": 0.5,
+      "top": 0.256,
+      "h": 0.3
+     },
+     {
+      "cx": 0.83,
+      "top": 0.256,
+      "h": 0.3
+     },
+     {
+      "cx": 0.17,
+      "top": 0.586,
+      "h": 0.3
+     },
+     {
+      "cx": 0.5,
+      "top": 0.586,
+      "h": 0.3
+     },
+     {
+      "cx": 0.83,
+      "top": 0.586,
+      "h": 0.3
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.166,
+     "w": 0.621,
+     "h": 0.06
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 66.0,
+     "px600x800": 30.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 486.8,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 16
+   },
+   "recordDeviceCount": 6,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 60,
+   "name": "Sweep",
+   "archetype": "A4",
+   "bandFamily": "bleed",
+   "deviceCount": 5,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.088,
+      "top": 0.423,
+      "w": 0.145,
+      "h": 0.303
+     },
+     {
+      "cx": 0.266,
+      "top": 0.375,
+      "w": 0.162,
+      "h": 0.351
+     },
+     {
+      "cx": 0.496,
+      "top": 0.345,
+      "w": 0.234,
+      "h": 0.417
+     },
+     {
+      "cx": 0.714,
+      "top": 0.375,
+      "w": 0.169,
+      "h": 0.351
+     },
+     {
+      "cx": 0.891,
+      "top": 0.423,
+      "w": 0.153,
+      "h": 0.303
+     }
+    ],
+    "typeBlock": {
+     "x": 0.258,
+     "y": 0.109,
+     "w": 0.548,
+     "h": 0.175
+    },
+    "lineBreaks": [
+     "Stays for",
+     "a better you"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.08,
+      "top": 0.468,
+      "h": 0.17
+     },
+     {
+      "cx": 0.29,
+      "top": 0.468,
+      "h": 0.17
+     },
+     {
+      "cx": 0.5,
+      "top": 0.468,
+      "h": 0.17
+     },
+     {
+      "cx": 0.71,
+      "top": 0.468,
+      "h": 0.17
+     },
+     {
+      "cx": 0.92,
+      "top": 0.468,
+      "h": 0.17
+     }
+    ],
+    "typeBlock": {
+     "x": 0.258,
+     "y": 0.37,
+     "w": 0.548,
+     "h": 0.068
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 90.2,
+     "px600x800": 41.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 245.5,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 12
+   },
+   "recordDeviceCount": 6,
+   "countAgreesWithRecord": false,
+   "countResolution": "the record says six devices; the reference carries five, so the five-device rule applies"
+  },
+  {
+   "id": 61,
+   "name": "Contact Sheet",
+   "archetype": "A4",
+   "bandFamily": "bleed",
+   "deviceCount": 7,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.097,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.241,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.38,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.52,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.658,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.798,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     },
+     {
+      "cx": 0.935,
+      "top": 0.726,
+      "w": 0.129,
+      "h": 0.187
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.109,
+     "w": 0.879,
+     "h": 0.175
+    },
+    "lineBreaks": [
+     "Notes",
+     "for what's next."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": -0.13,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 0.08,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 0.29,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 0.5,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 0.71,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 0.92,
+      "top": 0.735,
+      "h": 0.17
+     },
+     {
+      "cx": 1.13,
+      "top": 0.735,
+      "h": 0.17
+     }
+    ],
+    "typeBlock": {
+     "x": 0.056,
+     "y": 0.602,
+     "w": 0.879,
+     "h": 0.103
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 136.4,
+     "px600x800": 62.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 551.2,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 16
+   },
+   "recordDeviceCount": 7,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 62,
+   "name": "Quilt",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 8,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.133,
+      "top": 0.199,
+      "w": 0.202,
+      "h": 0.369
+     },
+     {
+      "cx": 0.391,
+      "top": 0.199,
+      "w": 0.202,
+      "h": 0.369
+     },
+     {
+      "cx": 0.625,
+      "top": 0.199,
+      "w": 0.202,
+      "h": 0.369
+     },
+     {
+      "cx": 0.851,
+      "top": 0.199,
+      "w": 0.202,
+      "h": 0.369
+     },
+     {
+      "cx": 0.133,
+      "top": 0.586,
+      "w": 0.202,
+      "h": 0.357
+     },
+     {
+      "cx": 0.391,
+      "top": 0.586,
+      "w": 0.202,
+      "h": 0.357
+     },
+     {
+      "cx": 0.625,
+      "top": 0.586,
+      "w": 0.202,
+      "h": 0.357
+     },
+     {
+      "cx": 0.851,
+      "top": 0.586,
+      "w": 0.202,
+      "h": 0.357
+     }
+    ],
+    "typeBlock": {
+     "x": 0.25,
+     "y": 0.036,
+     "w": 0.508,
+     "h": 0.127
+    },
+    "lineBreaks": [
+     "Good food.",
+     "Less effort."
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.132,
+      "top": 0.338,
+      "h": 0.22
+     },
+     {
+      "cx": 0.377,
+      "top": 0.338,
+      "h": 0.22
+     },
+     {
+      "cx": 0.622,
+      "top": 0.338,
+      "h": 0.22
+     },
+     {
+      "cx": 0.867,
+      "top": 0.338,
+      "h": 0.22
+     },
+     {
+      "cx": 0.132,
+      "top": 0.583,
+      "h": 0.22
+     },
+     {
+      "cx": 0.377,
+      "top": 0.583,
+      "h": 0.22
+     },
+     {
+      "cx": 0.622,
+      "top": 0.583,
+      "h": 0.22
+     },
+     {
+      "cx": 0.867,
+      "top": 0.583,
+      "h": 0.22
+     }
+    ],
+    "typeBlock": {
+     "x": 0.25,
+     "y": 0.238,
+     "w": 0.508,
+     "h": 0.07
+    },
+    "typeRelationToBand": "above",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 93.5,
+     "px600x800": 42.5,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 318.6,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 12
+   },
+   "recordDeviceCount": 8,
+   "countAgreesWithRecord": true
+  },
+  {
+   "id": 63,
+   "name": "Vacancy",
+   "archetype": "A4",
+   "bandFamily": "grid",
+   "deviceCount": 9,
+   "source3x4": {
+    "devices": [
+     {
+      "cx": 0.198,
+      "top": 0.14,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.503,
+      "top": 0.14,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.818,
+      "top": 0.14,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.198,
+      "top": 0.455,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.503,
+      "top": 0.455,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.818,
+      "top": 0.455,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.198,
+      "top": 0.77,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.503,
+      "top": 0.77,
+      "w": 0.215,
+      "h": 0.27
+     },
+     {
+      "cx": 0.818,
+      "top": 0.77,
+      "w": 0.215,
+      "h": 0.27
+     }
+    ],
+    "typeBlock": {
+     "x": 0.09,
+     "y": 0.03,
+     "w": 0.5,
+     "h": 0.14
+    },
+    "lineBreaks": [
+     "Bigger",
+     "Brains Daily"
+    ]
+   },
+   "card9x19p5": {
+    "devices": [
+     {
+      "cx": 0.21,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.14,
+      "h": 0.26
+     },
+     {
+      "cx": 0.21,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.43,
+      "h": 0.26
+     },
+     {
+      "cx": 0.21,
+      "top": 0.72,
+      "h": 0.26
+     },
+     {
+      "cx": 0.5,
+      "top": 0.72,
+      "h": 0.26
+     },
+     {
+      "cx": 0.79,
+      "top": 0.72,
+      "h": 0.26
+     }
+    ],
+    "typeBlock": {
+     "x": 0.09,
+     "y": 0.03,
+     "w": 0.5,
+     "h": 0.068
+    },
+    "typeRelationToBand": "inside",
+    "overlapsDevice": false,
+    "treatment": {
+     "type": "none",
+     "why": "the type block is clear of every device in the composition"
+    },
+    "cap": {
+     "px1320x2868": 90.2,
+     "px600x800": 41.0,
+     "confidence": "ok",
+     "fitCheck": {
+      "fitCap": 224.0,
+      "fits": true,
+      "applied": false
+     },
+     "source": "ink pass inside the declared type block"
+    },
+    "face": null,
+    "faceNote": "the face table drives family, weight and width by template id"
+   },
+   "lineBudget9x19p5": {
+    "maxLines": 2,
+    "charsPerLine": 12
+   },
+   "recordDeviceCount": 9,
+   "countAgreesWithRecord": true
+  }
+ ],
+ "countNote": "five cards carry a device count in the 100-record that disagrees with the reference. In every case the reference wins and the record's field is stale, which is the field the rulebook's group names were built from. The resolutions are recorded per card",
+ "treatmentNote": "36 cards carry no treatment because their type block is clear of every device in the composition - the type sits above or below the band, which is the design. Four take a knockout and two a scrim. There are no bands in A4 because no A4 reference carries a flat bar behind its type; a band appears only where the reference has one, as 20 Signal does"
+}
