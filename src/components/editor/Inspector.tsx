@@ -12,7 +12,7 @@ import { LayoutSchematic } from '../create/LayoutSchematic'
 import { paletteFromImage } from '../../lib/image'
 import { TemplateSlide } from '../templates/TemplateSlide'
 import type { Template } from '../../data/templates'
-import { BACKGROUND_PRESETS, DEFAULT_BACKGROUND, backgroundFor, stackFor } from '../../lib/background'
+import { BACKGROUND_PRESETS, DEFAULT_BACKGROUND, backgroundFor, cssFrom, stackFor } from '../../lib/background'
 import { colourwaysForSlug, paletteFromColourway } from '../../data/colourways'
 import { extractBrandPalette } from '../../brand-palette'
 import { toLaunchsetPalette } from '../../brand-palette/adapter'
@@ -446,7 +446,13 @@ export function Inspector({
                 <Switch checked={doc.gradient} onChange={(v) => onDoc({ gradient: v })} label="Gradient background" />
               </div>
             </Section>
-            {doc.templateId && DESCRIPTORS[doc.templateId] ? (
+            {/* The background panel is for every project, not only the ones built
+                from a descriptor template: a project made through the wizard has
+                no descriptor, and gating on one left the panel unreachable for
+                exactly the people the wizard is for. A card preview is drawn when
+                there is a descriptor to draw; otherwise the preset's own CSS is
+                the swatch. */}
+            {(
                 <Section title="Background" hint={doc.background ? 'your choice' : "the template's"}>
                   {/*
                     Each preview is the user's own card drawn at full size and scaled
@@ -481,13 +487,17 @@ export function Inspector({
                         style={{ aspectRatio: '0.46' }}
                       >
                         <span style={{ position: 'absolute', inset: 0, transform: 'scale(0.14)', transformOrigin: 'top left', width: 1320 / 0.14, height: 2868 / 0.14 }}>
-                          <DescriptorSlide
-                            d={DESCRIPTORS[doc.templateId as string]}
-                            index={0}
-                            W={1320}
-                            H={2868}
-                            background={backgroundFor(p.name, 0, 1)}
-                          />
+                          {DESCRIPTORS[doc.templateId as string] ? (
+                            <DescriptorSlide
+                              d={DESCRIPTORS[doc.templateId as string]}
+                              index={0}
+                              W={1320}
+                              H={2868}
+                              background={backgroundFor(p.name, 0, 1)}
+                            />
+                          ) : (
+                            <span style={{ position: 'absolute', inset: 0, ...cssFrom(backgroundFor(p.name, 0, 1) ?? {}) }} />
+                          )}
                         </span>
                         <span className="absolute inset-x-0 bottom-0 bg-white/85 py-0.5 text-center text-[9px] font-medium text-[#0f172a]">
                           {p.name}
@@ -567,7 +577,7 @@ export function Inspector({
                     </div>
                   ) : null}
                 </Section>
-              ) : null}
+              )}
             <Section title="Behind the composition">
               <div className="flex items-baseline justify-between">
                 <span className="text-[11.5px] text-[#475569]">Image behind the composition</span>
