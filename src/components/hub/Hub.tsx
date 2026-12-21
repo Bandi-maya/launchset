@@ -10,6 +10,10 @@ import { TemplateGallery, TryScreenDialog } from './Templates'
 import { HelpPanel } from '../ui/HelpPanel'
 import { Menu, X } from 'lucide-react'
 import { setSeed } from '../../lib/seed'
+import { ScaledSlide } from '../../site/Cover'
+
+/** Five cards across five app categories, no two from one category. */
+const SAMPLES: string[] = ['bloom', 'atlas', 'poster', 'loom', 'stack']
 
 function ago(iso: string): string {
   const diff = Date.now() - new Date(iso).getTime()
@@ -293,17 +297,36 @@ export function Hub({
         </div>
 
         {store.projects.length === 0 ? (
-          <div className="mt-10 flex flex-col items-center rounded-2xl border border-dashed border-[#dbe1e9] bg-white/60 px-6 py-14 text-center">
-            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eff6ff] text-[#2563eb]">
-              <FolderPlus size={20} strokeWidth={1.8} aria-hidden />
-            </span>
-            <h2 className="mt-4 text-[17px] font-semibold text-[#0f172a]">Get started</h2>
-            <p className="mt-1 max-w-[360px] text-[12.5px] leading-[1.55] text-[#64748b]">
-              Create your first App Store layout. Upload a few screenshots and the set is ready in a minute.
-            </p>
-            <Button variant="primary" size="md" className="mt-4" onClick={onCreate}>
-              Create new project
-            </Button>
+          <div className="mt-8">
+            {/* A first visit shows a finished set before it shows a form. These are
+                real cards from the template set, drawn by the same renderer the
+                editor exports, so what a visitor sees first is what they get. */}
+            <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
+              {SAMPLES.map((id) => (
+                <button
+                  key={id}
+                  onClick={onCreate}
+                  className="aspect-[9/19.5] overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white shadow-[0_1px_2px_rgba(15,23,42,0.06)] transition-transform hover:-translate-y-0.5"
+                  title={`Open the editor and make a set like this one (${id})`}
+                >
+                  <ScaledSlide id={id} radius={0} />
+                </button>
+              ))}
+            </div>
+            <div className="mt-6 flex flex-col items-start gap-3 rounded-2xl border border-[#e2e8f0] bg-white px-5 py-5 sm:flex-row sm:items-center">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eff6ff] text-[#2563eb]">
+                <FolderPlus size={18} strokeWidth={1.8} aria-hidden />
+              </span>
+              <div className="min-w-0 flex-1">
+                <h2 className="text-[15px] font-semibold text-[#0f172a]">These five are samples from the template set</h2>
+                <p className="mt-1 text-[12.5px] leading-[1.55] text-[#64748b]">
+                  Pick any of them and it opens in the editor with the layout already set, so the first thing you do is look at a card, not fill in a form. Swap the screenshots for yours when you are ready.
+                </p>
+              </div>
+              <Button variant="primary" size="md" onClick={onCreate}>
+                Make a set
+              </Button>
+            </div>
           </div>
         ) : visible.length === 0 ? (
           <div className="mt-10 rounded-2xl border border-[#e2e8f0] bg-white px-6 py-12 text-center">
