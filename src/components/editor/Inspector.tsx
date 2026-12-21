@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowDown, ArrowUp, Copy, Eye, EyeOff, Image as ImageIcon, Lock, LockOpen, Pipette, Plus, RotateCcw, Shuffle, Square, Trash2, Type } from 'lucide-react'
+import { ArrowDown, ArrowUp, Copy, Eye, EyeOff, Image as ImageIcon, Lock, LockOpen, Pipette, Plus, RotateCcw, Shuffle, Square, Trash2, Type, Upload } from 'lucide-react'
 import type { DeviceStyle, Doc, Format, Layer, Palette, ScreenDoc, ScreenPartId } from '../../types'
 import { PALETTES, gradientCss } from '../../data/palettes'
 import { LAYOUTS } from '../../data/layouts'
@@ -14,6 +14,8 @@ import { TemplateSlide } from '../templates/TemplateSlide'
 import type { Template } from '../../data/templates'
 import { BACKGROUND_PRESETS, backgroundFor } from '../../lib/background'
 import { colourwaysForSlug, paletteFromColourway } from '../../data/colourways'
+import { extractBrandPalette } from '../../brand-palette'
+import { toLaunchsetPalette } from '../../brand-palette/adapter'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
 import { isHidden, isLocked, togglePart } from '../../lib/parts'
@@ -74,6 +76,31 @@ export function Inspector({
   const [tab, setTab] = useState<Tab>('layout')
   const [matching, setMatching] = useState(false)
   const toast = useToast()
+
+  const [readingIcon, setReadingIcon] = useState(false)
+  /**
+   * Read the five roles out of an app icon and set them as the document palette.
+   * The module reports its own failure: if it had to fall back it says which pair
+   * it could not make readable, and that goes in the toast rather than a silent
+   * unreadable palette.
+   */
+  const readIcon = async (file: File) => {
+    setReadingIcon(true)
+    try {
+      const brand = await extractBrandPalette(file)
+      const next = toLaunchsetPalette(brand, { id: 'brand', name: 'From your icon' })
+      onDoc({ customPalette: next, paletteId: next.id })
+      onScreen({ paletteId: next.id })
+      const fg = brand.contrast.foregroundOnBackground.toFixed(2)
+      if (brand.fallback.used) toast(`Read the icon, but had to fall back: ${brand.fallback.reason ?? 'no pair passed'}. Text on ground is ${fg}:1.`, 'error')
+      else toast(`Palette read from the icon. Text on ground ${fg}:1.`, 'success')
+    } catch {
+      toast('Couldn’t read that icon.', 'error')
+    } finally {
+      setReadingIcon(false)
+    }
+  }
+
 
   const palette =
     (screen.paletteId && PALETTES.find((p) => p.id === screen.paletteId)) ||
@@ -609,6 +636,24 @@ export function Inspector({
                   </div>
                 </div>
               ) : null}
+              {/* An app icon does what a website's colours would do, on the
+                  device: the palette module reads five roles out of it and
+                  measures every pair. It says so when it cannot make a readable
+                  pair rather than shipping one that fails. */}
+              <label className="mt-2 flex h-8 w-full cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-[#e2e8f0] text-[11px] font-medium text-[#334155] hover:border-[#cbd5e1]">
+                <Upload size={12} aria-hidden />
+                {readingIcon ? 'Reading the icon…' : 'Read colours from an app icon'}
+                <input
+                  type="file"
+                  accept="image/*"
+                  className="sr-only"
+                  onChange={(e) => {
+                    const f = e.target.files?.[0]
+                    e.currentTarget.value = ''
+                    if (f) void readIcon(f)
+                  }}
+                />
+              </label>
               <button
                 onClick={() => void match()}
                 disabled={matching}
