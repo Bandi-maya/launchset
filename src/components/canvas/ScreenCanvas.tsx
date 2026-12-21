@@ -882,7 +882,7 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
           image={image?.dataUrl}
           headline={screen.headline?.trim() ? screen.headline : undefined}
           highlight={screen.highlight}
-          background={doc.background ? backgroundFor(doc.background.preset, index, total) : null}
+          background={doc.background ? backgroundFor(doc.background, index, total) : null}
         />
       </div>
     )

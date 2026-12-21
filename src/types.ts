@@ -246,7 +246,8 @@ export interface Doc {
   /** Pitch that pairs with the angle. Absent derives it from the angle. */
   devicePitch?: number
   /** A background the user chose. Absent means the template paints its own ground. */
-  background?: { preset: string }
+  /** A named preset, or a stack the user built. See lib/background.ts. */
+  background?: { preset: string; stack?: import('./lib/background').BackgroundStack; scope?: 'slide' | 'set' }
   fontId: FontId
   /** Headline weight, clamped to the range the chosen face carries. */
   fontWeight?: number
