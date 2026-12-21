@@ -2,9 +2,12 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { FORMATS, FORMAT_BY_ID, FORMAT_FAMILIES } from '../data/formats'
 import { Container, Eyebrow, PrimaryLink } from './ui'
 import { SitePage } from './SiteChrome'
+import { ScaledSlide } from './Cover'
 import { SIZE_COPY, SIZE_SOURCES } from './size-copy'
 
 const CHECKED = '21 December 2026'
+const PREVIEW_TEMPLATE = 'bloom'
+const PREVIEW_MAX = { w: 320, h: 360 }
 
 const FAMILY_NOTE: Record<string, string> = {
   appstore: 'What App Store Connect accepts, and what its review guidelines ask of the image.',
@@ -112,6 +115,9 @@ export function SizeGuidePage({ id }: { id: string }) {
   const index = FORMATS.findIndex((x) => x.id === f.id)
   const prev = FORMATS[(index - 1 + FORMATS.length) % FORMATS.length]
   const next = FORMATS[(index + 1) % FORMATS.length]
+  const fit = Math.min(PREVIEW_MAX.w / f.w, PREVIEW_MAX.h / f.h)
+  const preview = { w: Math.max(56, Math.round(f.w * fit)), h: Math.max(26, Math.round(f.h * fit)) }
+  const hasAccepts = Boolean(copy?.accepts?.length)
   const orientation = f.h >= f.w ? 'Portrait' : 'Landscape'
   const guide = f.id === 'android-feature' ? 'A banner, not a screenshot' : `${orientation} · ${ratio(f.w, f.h)}:1 · ${familyLabel(f.family)}`
 
@@ -141,31 +147,38 @@ export function SizeGuidePage({ id }: { id: string }) {
             <p className="mt-3 text-[12px] text-[#64748b]">{f.note}.</p>
           </div>
 
-          {/* The frame: the real aspect ratio, with its measurements on the edges. */}
-          <div className="flex items-center justify-center">
-            <div className="w-full max-w-[320px]">
+          {/* A real template, composed at this format's own pixels. */}
+          <div className="flex flex-col items-center justify-center">
+            <div className="w-full max-w-[360px]">
               <p className="site-num mb-2 text-center text-[11px] text-[#64748b]">{f.w} px</p>
               <div className="flex items-center gap-2">
                 <span className="site-num rotate-180 text-[11px] text-[#64748b] [writing-mode:vertical-rl]">
                   {f.h} px
                 </span>
                 <div
-                  className="flex-1 rounded-[6px] border border-dashed border-white/25 bg-white/[0.03]"
-                  style={{ aspectRatio: `${f.w} / ${f.h}`, maxHeight: 380 }}
-                />
+                  className="mx-auto overflow-hidden rounded-[6px] shadow-[0_18px_50px_-24px_rgba(0,0,0,0.9)] ring-1 ring-white/15"
+                  style={{ width: preview.w, height: preview.h }}
+                >
+                  <ScaledSlide id={PREVIEW_TEMPLATE} w={f.w} h={f.h} eager radius={0} />
+                </div>
               </div>
+              <p className="mt-3 text-center text-[11.5px] leading-[1.5] text-[#64748b]">
+                The Bloom template, rendered at {f.w} × {f.h}.
+              </p>
             </div>
           </div>
         </div>
       </Container>
 
       <Container className="mt-12 pb-16 sm:mt-16">
-        <div className="grid gap-px overflow-hidden rounded-xl bg-white/10 sm:grid-cols-2">
-          {copy?.accepts?.length ? (
+        <div
+          className={`grid gap-px overflow-hidden rounded-xl bg-white/10 ${hasAccepts ? 'sm:grid-cols-2' : ''}`}
+        >
+          {hasAccepts ? (
             <div className="bg-[#0f172a] p-6 sm:p-7">
               <h2 className="site-label text-[#64748b]">What the platform accepts</h2>
-              <ul className="mt-4 space-y-3">
-                {copy.accepts.map((a) => (
+              <ul className="mt-4 max-w-[68ch] space-y-3">
+                {copy?.accepts?.map((a) => (
                   <li key={a} className="relative pl-4 text-[13.5px] leading-[1.65] text-[#cbd5e1]">
                     <span aria-hidden className="absolute left-0 top-[0.6em] h-[3px] w-[3px] rounded-full bg-[#3b82f6]" />
                     {a}
@@ -178,7 +191,7 @@ export function SizeGuidePage({ id }: { id: string }) {
             <h2 className="site-label text-[#64748b]">
               {f.family === 'social' ? 'What goes wrong at this size' : 'Why screenshots get rejected'}
             </h2>
-            <ul className="mt-4 space-y-3">
+            <ul className="mt-4 max-w-[68ch] space-y-3">
               {copy?.pitfalls.map((p) => (
                 <li key={p} className="relative pl-4 text-[13.5px] leading-[1.65] text-[#cbd5e1]">
                   <span aria-hidden className="absolute left-0 top-[0.6em] h-[3px] w-[3px] rounded-full bg-[#475569]" />

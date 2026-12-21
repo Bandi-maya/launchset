@@ -13,24 +13,38 @@ const H = 2868
  * element it sits in. The inner node never changes size, so the type, frames and
  * screens are the same ones the editor exports.
  */
-export function ScaledSlide({ id, index = 0, radius = 10 }: { id: string; index?: number; radius?: number }) {
+export function ScaledSlide({
+  id,
+  index = 0,
+  radius = 10,
+  w = W,
+  h = H,
+  eager = false,
+}: {
+  id: string
+  index?: number
+  radius?: number
+  /** The composition size: a template cover is 1320 x 2868, a format page uses the format's own pixels. */
+  w?: number
+  h?: number
+  /** Mount straight away, for a preview that is already on screen. */
+  eager?: boolean
+}) {
   const box = useRef<HTMLDivElement>(null)
   const width = useWidth(box)
   const near = useNear(box)
   const d = DESCRIPTORS[id]
   const base = d?.roles?.base ?? '#101317'
+  const ready = (eager || near) && d && width > 0
   return (
     <div
       ref={box}
       className="relative h-full w-full overflow-hidden"
       style={{ background: base, borderRadius: radius }}
     >
-      {near && d && width > 0 ? (
-        <div
-          aria-hidden
-          style={{ width: W, height: H, transform: `scale(${width / W})`, transformOrigin: 'top left' }}
-        >
-          <DescriptorSlide d={d} index={index} W={W} H={H} />
+      {ready ? (
+        <div aria-hidden style={{ width: w, height: h, transform: `scale(${width / w})`, transformOrigin: 'top left' }}>
+          <DescriptorSlide d={d} index={index} W={w} H={h} />
         </div>
       ) : null}
     </div>
