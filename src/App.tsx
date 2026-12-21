@@ -12,6 +12,8 @@ import { PrivacyPage, TermsPage } from './site/Legal'
 import { SizeGuidePage, SizesPage } from './site/Sizes'
 import { SiteNotFound } from './site/SiteChrome'
 import { AlphaFixer, SizeChecker, ToolsIndex } from './site/Tools'
+import { CompareIndex, ComparePage } from './site/Compare'
+import { COMPETITOR_BY_SLUG } from './site/compare'
 
 type Route =
   | { kind: 'landing' }
@@ -22,6 +24,8 @@ type Route =
   | { kind: 'size'; id: string }
   | { kind: 'tools' }
   | { kind: 'tool'; id: 'size-check' | 'alpha' }
+  | { kind: 'compare' }
+  | { kind: 'vs'; slug: string }
   | { kind: 'hub' }
   | { kind: 'new'; format?: string }
   | { kind: 'editor'; id: string }
@@ -46,6 +50,10 @@ function parse(hash: string): Route {
   if (clean === '/sizes') return { kind: 'sizes' }
   const size = clean.match(/^\/sizes\/([a-z0-9-]+)$/)
   if (size) return { kind: 'size', id: size[1] }
+
+  if (clean === '/compare') return { kind: 'compare' }
+  const vs = clean.match(/^\/compare\/([a-z0-9-]+)$/)
+  if (vs) return { kind: 'vs', slug: vs[1] }
 
   if (clean === '/tools') return { kind: 'tools' }
   if (clean === '/tools/size-check') return { kind: 'tool', id: 'size-check' }
@@ -75,13 +83,16 @@ function isSite(route: Route): boolean {
     route.kind === 'sizes' ||
     route.kind === 'size' ||
     route.kind === 'tools' ||
-    route.kind === 'tool'
+    route.kind === 'tool' ||
+    route.kind === 'compare' ||
+    route.kind === 'vs'
   )
 }
 
 function routeKey(route: Route): string {
   if (route.kind === 'size') return `size:${route.id}`
   if (route.kind === 'tool') return `tool:${route.id}`
+  if (route.kind === 'vs') return `vs:${route.slug}`
   if (route.kind === 'editor' || route.kind === 'studio') return `${route.kind}:${route.id}`
   return route.kind
 }
@@ -102,6 +113,10 @@ function titleFor(route: Route, projectName?: string): string {
       return 'Free tools — Launchset'
     case 'tool':
       return route.id === 'size-check' ? 'Screenshot size checker — Launchset' : 'Alpha channel fixer — Launchset'
+    case 'compare':
+      return 'Compare — Launchset'
+    case 'vs':
+      return `Launchset vs ${COMPETITOR_BY_SLUG[route.slug]?.name ?? 'the other tools'} — Launchset`
     case 'size': {
       const f = FORMAT_BY_ID[route.id]
       return f ? `${f.w}×${f.h} ${f.label} — Launchset` : 'Screenshot sizes — Launchset'
@@ -173,6 +188,8 @@ export function App() {
   if (route.kind === 'size') return <SizeGuidePage id={route.id} />
   if (route.kind === 'tools') return <ToolsIndex />
   if (route.kind === 'tool') return route.id === 'size-check' ? <SizeChecker /> : <AlphaFixer />
+  if (route.kind === 'compare') return <CompareIndex />
+  if (route.kind === 'vs') return <ComparePage slug={route.slug} />
   if (route.kind === 'missing') return <SiteNotFound path={route.path} />
 
   if (!store.ready) {

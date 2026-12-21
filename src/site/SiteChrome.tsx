@@ -84,6 +84,14 @@ export function SiteHeader({ path }: { path: string }) {
               Sizes
             </a>
             <a
+              href="#/compare"
+              className={`text-[13.5px] transition-colors ${
+                path.startsWith('/compare') ? 'text-[#f5f5f7]' : 'text-[#94a3b8] hover:text-[#f5f5f7]'
+              }`}
+            >
+              Compare
+            </a>
+            <a
               href="#/free"
               className={`text-[13.5px] transition-colors ${
                 path.startsWith('/free') ? 'text-[#f5f5f7]' : 'text-[#94a3b8] hover:text-[#f5f5f7]'
@@ -134,6 +142,13 @@ export function SiteHeader({ path }: { path: string }) {
               >
                 Sizes
               </a>
+              <a
+                href="#/compare"
+                onClick={() => setOpen(false)}
+                className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]"
+              >
+                Compare
+              </a>
               <a href="#/free" onClick={() => setOpen(false)} className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]">
                 Free
               </a>
@@ -181,6 +196,11 @@ export function SiteFooter() {
                 <li>
                   <a href="#/sizes" className="text-[13px] text-[#94a3b8] transition-colors hover:text-[#f5f5f7]">
                     Sizes
+                  </a>
+                </li>
+                <li>
+                  <a href="#/compare" className="text-[13px] text-[#94a3b8] transition-colors hover:text-[#f5f5f7]">
+                    Compare
                   </a>
                 </li>
               </>
