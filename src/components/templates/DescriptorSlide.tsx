@@ -199,6 +199,34 @@ function surfaceAt(d: Descriptor, y: number): string {
  * A slot's colour is resolved against what is actually behind it on that slide,
  * so a template whose surface changes across the card cannot hide its own type.
  */
+/**
+ * The type colour a card can use on a ground it was not drawn for. A chosen
+ * background replaces the record's ground, and the record's type was authored
+ * against that ground: white type on a cream background is the one-click way to
+ * an unreadable card. This keeps the authored colour when it still passes AA and
+ * moves to the nearest one that does when it does not.
+ */
+function typeOnGround(preferred: string, ground: string, pool: string[]): string {
+  if (contrast(preferred, ground) >= 4.5) return preferred
+  const candidates = [preferred, ...pool, '#FFFFFF', '#111111'].filter(Boolean)
+  let best = preferred
+  let bestRatio = contrast(preferred, ground)
+  for (const c of candidates) {
+    const r = contrast(c, ground)
+    if (r >= 4.5) return c
+    if (r > bestRatio) { best = c; bestRatio = r }
+  }
+  return best
+}
+
+/** The colour a background style actually paints, for measuring type against it. */
+function groundColourOf(style: Record<string, string>): string {
+  const flat = style.backgroundColor
+  if (flat && /^#|rgb/.test(flat)) return flat
+  const m = /#([0-9a-f]{3,8})|rgba?\([^)]+\)/i.exec(style.backgroundImage ?? '')
+  return m ? m[0] : flat ?? '#FFFFFF'
+}
+
 function readableSlotColor(d: Descriptor, y: number, preferred: string): string {
   const bg = surfaceAt(d, y)
   if (contrast(preferred, bg) >= 4.5) return preferred
@@ -551,6 +579,12 @@ export function DescriptorSlide({
   }
 
   const second = d.surface.to ?? d.roles.base
+  // A chosen background takes the type with it: the record's ink was authored
+  // against the record's ground, so it is re-derived against the new one.
+  const groundColour = background ? groundColourOf(background) : null
+  const typeColour = groundColour
+    ? typeOnGround(d.roles.type, groundColour, [d.roles.base2, d.roles.accent].filter(Boolean) as string[])
+    : d.roles.type
   const surface =
     d.surface.kind === 'gradient'
       ? `radial-gradient(ellipse at 50% 42%, ${d.surface.from} 0%, ${second} 72%)`
@@ -1073,7 +1107,7 @@ export function DescriptorSlide({
                       marginTop: (ov.size ?? slot.size) * W * 0.22,
                       width: 0.34 * W,
                       height: Math.max(1.5, W * 0.0016),
-                      background: d.roles.type,
+                      background: typeColour,
                       opacity: 0.9,
                     }}
                   />
@@ -1093,7 +1127,7 @@ export function DescriptorSlide({
           top: t.y,
           width: t.w,
           textAlign: t.align,
-          color: d.roles.type,
+          color: typeColour,
           fontFamily:
             d.treatment === 'serif-italic'
               ? '"Playfair Display", Georgia, serif'
@@ -1116,7 +1150,7 @@ export function DescriptorSlide({
         <HighlightedText
           text={text}
           highlight={highlight}
-          ground={{ ink: d.roles.type, accent: d.roles.accent, bg: d.roles.base }}
+          ground={{ ink: typeColour, accent: d.roles.accent, bg: groundColour ?? d.roles.base }}
         />
       </div>
       ) : (g as unknown as { arcs?: unknown[] | null }).arcs?.length ? null : (
