@@ -4,6 +4,21 @@
  * one card walk that category so a four-tile card reads as four screens of one
  * app rather than four different apps.
  */
+import SCREEN_MODE from './screen-mode.json'
+import { SCREENS } from '../lib/sample-screens.js'
+
+/**
+ * Each sample screen declares whether it is a light or a dark app. The card's
+ * own record says which of the two its reference picture's phone is, measured
+ * off the reference's frame ring (screen-mode.json). Reading the mode from the
+ * record and the mode from the screen is the difference between a card that
+ * looks like its reference and one that looks like a light app on a black
+ * phone: fifty-six cards were doing the second.
+ */
+const MODE_OF: Record<string, string> = Object.fromEntries(
+  (SCREENS as Array<{ id: string; mode?: string }>).map((s) => [s.id, s.mode ?? 'light']),
+)
+
 export const SCREEN_CATEGORY: Record<string, string> = {
   atlas: 'Finance',
   bloom: 'Food & delivery',
@@ -62,5 +77,13 @@ export function screenFor(template: string, slide: number, device: number): stri
   const cat = SCREEN_CATEGORY[template] ?? fallbackCategory(template)
   const pool = BY_CATEGORY[cat]
   if (!pool) return null
+  const want = (SCREEN_MODE as Record<string, { mode?: string }>)[template]?.mode
+  if (want === 'dark' || want === 'light') {
+    const same = pool.filter((id) => MODE_OF[id] === want)
+    if (same.length) return same[(slide + device) % same.length]
+  }
+  // No recorded mode, or the category has none of that mode: the pool's own
+  // order still applies, and the record's mode is reported as ambiguous rather
+  // than guessed.
   return pool[(slide + device) % pool.length]
 }

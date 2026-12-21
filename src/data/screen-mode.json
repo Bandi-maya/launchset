@@ -1,0 +1,374 @@
+{
+ "arc-plate": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "arc-press": {
+  "body_luma": 229,
+  "mode": "light"
+ },
+ "atelier": {
+  "body_luma": 200,
+  "mode": "light"
+ },
+ "atlas": {
+  "body_luma": 14,
+  "mode": "dark"
+ },
+ "band": {
+  "body_luma": 20,
+  "mode": "dark"
+ },
+ "behind-the-print": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "between-words": {
+  "body_luma": 234,
+  "mode": "light"
+ },
+ "block-shape": {
+  "body_luma": 29,
+  "mode": "dark"
+ },
+ "bloom": {
+  "body_luma": 54,
+  "mode": "dark"
+ },
+ "bouquet": {
+  "body_luma": 243,
+  "mode": "light"
+ },
+ "canvas-outline": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "carousel": {
+  "body_luma": 208,
+  "mode": "light"
+ },
+ "cascade": {
+  "body_luma": 42,
+  "mode": "dark"
+ },
+ "cast-depth": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "cast-relief": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "checker": {
+  "body_luma": 213,
+  "mode": "light"
+ },
+ "chorus": {
+  "body_luma": 244,
+  "mode": "light"
+ },
+ "clear-outline": {
+  "body_luma": 18,
+  "mode": "dark"
+ },
+ "colour-stack": {
+  "body_luma": 238,
+  "mode": "light"
+ },
+ "column": {
+  "body_luma": 240,
+  "mode": "light"
+ },
+ "contact": {
+  "body_luma": 229,
+  "mode": "light"
+ },
+ "copy-block": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "crop-word": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "cut-field": {
+  "body_luma": 18,
+  "mode": "dark"
+ },
+ "depth": {
+  "body_luma": 64,
+  "mode": "dark"
+ },
+ "diagonal-plate": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "diamond": {
+  "body_luma": 132,
+  "mode": "ambiguous"
+ },
+ "dot-chorus": {
+  "body_luma": 234,
+  "mode": "light"
+ },
+ "drift": {
+  "body_luma": 192,
+  "mode": "light"
+ },
+ "edge-to-edge": {
+  "body_luma": 241,
+  "mode": "light"
+ },
+ "exit": {
+  "body_luma": 70,
+  "mode": "dark"
+ },
+ "fall": {
+  "body_luma": 200,
+  "mode": "light"
+ },
+ "fan": {
+  "body_luma": 247,
+  "mode": "light"
+ },
+ "foundry": {
+  "body_luma": 17,
+  "mode": "dark"
+ },
+ "frame": {
+  "body_luma": 239,
+  "mode": "light"
+ },
+ "frost": {
+  "body_luma": 229,
+  "mode": "light"
+ },
+ "giant-cut": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "halo": {
+  "body_luma": 117,
+  "mode": "ambiguous"
+ },
+ "hang": {
+  "body_luma": 246,
+  "mode": "light"
+ },
+ "ink-bowl": {
+  "body_luma": 18,
+  "mode": "dark"
+ },
+ "ladder": {
+  "body_luma": 246,
+  "mode": "light"
+ },
+ "lean": {
+  "body_luma": 168,
+  "mode": "ambiguous"
+ },
+ "ledger": {
+  "body_luma": 245,
+  "mode": "light"
+ },
+ "line": {
+  "body_luma": 239,
+  "mode": "light"
+ },
+ "loom": {
+  "body_luma": 145,
+  "mode": "ambiguous"
+ },
+ "many": {
+  "body_luma": 211,
+  "mode": "light"
+ },
+ "margin-spec": {
+  "body_luma": 47,
+  "mode": "dark"
+ },
+ "meridian": {
+  "body_luma": 241,
+  "mode": "light"
+ },
+ "microtype-sheet": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "monolith": {
+  "body_luma": 8,
+  "mode": "dark"
+ },
+ "mosaic": {
+  "body_luma": 39,
+  "mode": "dark"
+ },
+ "orbit": {
+  "body_luma": 38,
+  "mode": "dark"
+ },
+ "over-the-photo": {
+  "body_luma": 235,
+  "mode": "light"
+ },
+ "paper-punch": {
+  "body_luma": 243,
+  "mode": "light"
+ },
+ "paper-rings": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "patch": {
+  "body_luma": 108,
+  "mode": "ambiguous"
+ },
+ "plate-transparency": {
+  "body_luma": 26,
+  "mode": "dark"
+ },
+ "plinth": {
+  "body_luma": 239,
+  "mode": "light"
+ },
+ "pool": {
+  "body_luma": 33,
+  "mode": "dark"
+ },
+ "poster": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "press-sheet": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "pulse": {
+  "body_luma": 10,
+  "mode": "dark"
+ },
+ "pyramid": {
+  "body_luma": 251,
+  "mode": "light"
+ },
+ "quilt": {
+  "body_luma": 86,
+  "mode": "dark"
+ },
+ "rack": {
+  "body_luma": 243,
+  "mode": "light"
+ },
+ "relay": {
+  "body_luma": 170,
+  "mode": "light"
+ },
+ "ring": {
+  "body_luma": 28,
+  "mode": "dark"
+ },
+ "rise": {
+  "body_luma": 21,
+  "mode": "dark"
+ },
+ "sheet-on-wall": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "shelf": {
+  "body_luma": 228,
+  "mode": "light"
+ },
+ "shuffle": {
+  "body_luma": 22,
+  "mode": "dark"
+ },
+ "side-label": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "sideways-press": {
+  "body_luma": 19,
+  "mode": "dark"
+ },
+ "signal": {
+  "body_luma": 227,
+  "mode": "light"
+ },
+ "slant": {
+  "body_luma": 73,
+  "mode": "dark"
+ },
+ "spill": {
+  "body_luma": 43,
+  "mode": "dark"
+ },
+ "spine": {
+  "body_luma": 246,
+  "mode": "light"
+ },
+ "split-duotone": {
+  "body_luma": 245,
+  "mode": "light"
+ },
+ "split-stone": {
+  "body_luma": 140,
+  "mode": "ambiguous"
+ },
+ "stack": {
+  "body_luma": 233,
+  "mode": "light"
+ },
+ "stamp-shape": {
+  "body_luma": 248,
+  "mode": "light"
+ },
+ "steps": {
+  "body_luma": 212,
+  "mode": "light"
+ },
+ "sweep": {
+  "body_luma": 229,
+  "mode": "light"
+ },
+ "table": {
+  "body_luma": 188,
+  "mode": "light"
+ },
+ "tandem": {
+  "body_luma": 224,
+  "mode": "light"
+ },
+ "terrace": {
+  "body_luma": 58,
+  "mode": "dark"
+ },
+ "through-line": {
+  "body_luma": 29,
+  "mode": "dark"
+ },
+ "tiled-spec": {
+  "body_luma": 18,
+  "mode": "dark"
+ },
+ "turn": {
+  "body_luma": 197,
+  "mode": "light"
+ },
+ "turned-spec": {
+  "body_luma": 19,
+  "mode": "dark"
+ },
+ "twin": {
+  "body_luma": 224,
+  "mode": "light"
+ },
+ "vacancy": {
+  "body_luma": 25,
+  "mode": "dark"
+ },
+ "veil": {
+  "body_luma": 35,
+  "mode": "dark"
+ }
+}
