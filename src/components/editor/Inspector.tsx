@@ -13,6 +13,7 @@ import { paletteFromImage } from '../../lib/image'
 import { TemplateSlide } from '../templates/TemplateSlide'
 import type { Template } from '../../data/templates'
 import { BACKGROUND_PRESETS, backgroundFor } from '../../lib/background'
+import { colourwaysForSlug, paletteFromColourway } from '../../data/colourways'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
 import { isHidden, isLocked, togglePart } from '../../lib/parts'
@@ -69,6 +70,7 @@ export function Inspector({
   selectedPart?: string | null
   onSelectPart?: (part: ScreenPartId | null) => void
 }) {
+  const COLOURWAYS = colourwaysForSlug(template?.id)
   const [tab, setTab] = useState<Tab>('layout')
   const [matching, setMatching] = useState(false)
   const toast = useToast()
@@ -573,6 +575,40 @@ export function Inspector({
                   )
                 })}
               </div>
+              {COLOURWAYS.length > 0 ? (
+                <div className="mt-2">
+                  <p className="mb-1 text-[10px] text-[#64748b]">
+                    This template's own colourways, each measured against the contrast its pairs need.
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {COLOURWAYS.map((cw) => {
+                      const id = `cw-${template?.id ?? ''}-${cw.key}`
+                      const selected = screenPaletteId === id
+                      return (
+                        <button
+                          key={cw.key}
+                          onClick={() => {
+                            const p = paletteFromColourway(template?.id ?? 0, cw)
+                            onDoc({ customPalette: p, paletteId: p.id })
+                            onScreen({ paletteId: p.id })
+                          }}
+                          aria-pressed={selected}
+                          title={`${cw.name}: ground ${cw.tokens.ground}, ink ${cw.tokens.ink}, accent ${cw.tokens.accent}`}
+                          className={cn(
+                            'flex items-center gap-1.5 rounded-md border px-1.5 py-1 text-[10px] font-medium',
+                            selected ? 'border-[#2563eb] text-[#1e3a8a]' : 'border-[#e2e8f0] text-[#475569] hover:border-[#cbd5e1]',
+                          )}
+                        >
+                          <span className="h-3 w-3 rounded-sm border border-black/10" style={{ background: cw.tokens.ground }} />
+                          <span className="h-3 w-3 rounded-sm border border-black/10" style={{ background: cw.tokens.ink }} />
+                          <span className="h-3 w-3 rounded-sm border border-black/10" style={{ background: cw.tokens.accent }} />
+                          {cw.name}
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+              ) : null}
               <button
                 onClick={() => void match()}
                 disabled={matching}
