@@ -109,13 +109,12 @@ export function FreePage() {
                 ))}
               </dl>
               <p className="mt-6 max-w-[64ch] text-[13.5px] leading-[1.7] text-[#94a3b8]">
-                The tools this site compares charge $9.99 once for ten exports, $8.25 to $19 a month, or $99 to
-                $228 a year, as their own pages read on 21 December 2026. Fair prices for a good tool. This one
-                has no bill to pass on.{' '}
+                Every product on the comparison pages charges something for this job. Here there is nothing to
+                buy: one version, no tier, no watermark, no export limit and no card. The prices are on{' '}
                 <a href="#/compare" className="text-[#cbd5e1] underline decoration-white/20 underline-offset-2 hover:text-[#f5f5f7]">
-                  The four comparisons
+                  the comparisons
                 </a>
-                .
+                , next to the product that charges them, so you can check them yourself.
               </p>
             </div>
           </div>
