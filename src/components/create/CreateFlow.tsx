@@ -19,9 +19,12 @@ const STEPS = ['Create', 'Inputs', 'Details', 'Setup'] as const
 export function CreateFlow({
   onOpenEditor,
   onExit,
+  formatId,
 }: {
   onOpenEditor: (id: string, area?: string) => void
   onExit: () => void
+  /** A format chosen on a size page, before the flow starts. */
+  formatId?: string
 }) {
   const store = useStore()
   const toast = useToast()
@@ -72,7 +75,11 @@ export function CreateFlow({
         ...styled,
         platform,
         deviceClass: klass,
-        ...(formatForClass ? { formatId: formatForClass as FormatId } : {}),
+        ...(formatId
+          ? { formatId: formatId as FormatId }
+          : formatForClass
+            ? { formatId: formatForClass as FormatId }
+            : {}),
         screens: screensFrom(images).map((s, i) => ({
           ...s,
           headline: draft.screens[i]?.headline ?? template?.sample.headlines[i % 5] ?? s.headline,
@@ -85,7 +92,11 @@ export function CreateFlow({
       ...applyIntent({}),
       ...styled,
       deviceClass: klass,
-      ...(formatForClass ? { formatId: formatForClass as FormatId } : {}),
+      ...(formatId
+        ? { formatId: formatId as FormatId }
+        : formatForClass
+          ? { formatId: formatForClass as FormatId }
+          : {}),
     }
     if (template) {
       built.screens = built.screens.map((s, i) => ({

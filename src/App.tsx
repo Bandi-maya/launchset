@@ -4,30 +4,105 @@ import { CreateFlow } from './components/create/CreateFlow'
 import { Editor } from './components/editor/Editor'
 import { Hub } from './components/hub/Hub'
 import { Studio } from './components/studio/Studio'
-import { NotFound } from './components/hub/NotFound'
 import { Skeleton } from './components/ui/ui'
+import { FORMAT_BY_ID } from './data/formats'
+import { Landing } from './site/Landing'
+import { FreePage } from './site/Free'
+import { PrivacyPage, TermsPage } from './site/Legal'
+import { SizeGuidePage, SizesPage } from './site/Sizes'
+import { SiteNotFound } from './site/SiteChrome'
 
 type Route =
+  | { kind: 'landing' }
+  | { kind: 'free' }
+  | { kind: 'terms' }
+  | { kind: 'privacy' }
+  | { kind: 'sizes' }
+  | { kind: 'size'; id: string }
   | { kind: 'hub' }
-  | { kind: 'new' }
+  | { kind: 'new'; format?: string }
   | { kind: 'editor'; id: string }
   | { kind: 'studio'; id: string }
   | { kind: 'missing'; path: string }
 
+/**
+ * The site and the app share one document, so the route is the hash: "/" is the
+ * marketing site and "/app" is the tool. That keeps GitHub Pages working with no
+ * rewrite rules, and keeps every page a real, linkable address.
+ */
 function parse(hash: string): Route {
   const raw = hash.replace(/^#/, '')
-  const clean = raw.split('?')[0]
-  if (clean === '' || clean === '/' || clean === '/projects') return { kind: 'hub' }
-  if (clean.startsWith('/new')) return { kind: 'new' }
-  const studio = clean.match(/^\/p\/([^/]+)\/studio$/)
+  const [path, query] = raw.split('?')
+  const clean = path.replace(/\/+$/, '') || '/'
+  const params = new URLSearchParams(query ?? '')
+
+  if (clean === '/') return { kind: 'landing' }
+  if (clean === '/free') return { kind: 'free' }
+  if (clean === '/terms') return { kind: 'terms' }
+  if (clean === '/privacy') return { kind: 'privacy' }
+  if (clean === '/sizes') return { kind: 'sizes' }
+  const size = clean.match(/^\/sizes\/([a-z0-9-]+)$/)
+  if (size) return { kind: 'size', id: size[1] }
+
+  // The app, moved off the root. "/projects" still resolves so old links land.
+  if (clean === '/app' || clean === '/projects') return { kind: 'hub' }
+  if (clean === '/app/new') return { kind: 'new', format: params.get('format') ?? undefined }
+  const studio = clean.match(/^\/app\/p\/([^/]+)\/studio$/)
   if (studio) return { kind: 'studio', id: studio[1] }
-  const editor = clean.match(/^\/p\/([^/]+)$/)
+  const editor = clean.match(/^\/app\/p\/([^/]+)$/)
   if (editor) return { kind: 'editor', id: editor[1] }
+
   return { kind: 'missing', path: clean }
 }
 
 function go(hash: string) {
   window.location.hash = hash
+}
+
+function isSite(route: Route): boolean {
+  return (
+    route.kind === 'landing' ||
+    route.kind === 'free' ||
+    route.kind === 'terms' ||
+    route.kind === 'privacy' ||
+    route.kind === 'sizes' ||
+    route.kind === 'size'
+  )
+}
+
+function routeKey(route: Route): string {
+  if (route.kind === 'size') return `size:${route.id}`
+  if (route.kind === 'editor' || route.kind === 'studio') return `${route.kind}:${route.id}`
+  return route.kind
+}
+
+function titleFor(route: Route, projectName?: string): string {
+  switch (route.kind) {
+    case 'landing':
+      return 'Launchset — store screenshots, in your browser.'
+    case 'free':
+      return 'Free — Launchset'
+    case 'terms':
+      return 'Terms — Launchset'
+    case 'privacy':
+      return 'Privacy — Launchset'
+    case 'sizes':
+      return 'Screenshot sizes — Launchset'
+    case 'size': {
+      const f = FORMAT_BY_ID[route.id]
+      return f ? `${f.w}×${f.h} ${f.label} — Launchset` : 'Screenshot sizes — Launchset'
+    }
+    case 'hub':
+      return 'Projects — Launchset'
+    case 'new':
+      return 'New project — Launchset'
+    case 'studio':
+      return projectName ? `${projectName} — Studio — Launchset` : 'Studio — Launchset'
+    case 'editor':
+      return projectName ? `${projectName} — Launchset` : 'Launchset'
+    default:
+      return 'Page not found — Launchset'
+  }
 }
 
 export function App() {
@@ -51,7 +126,7 @@ export function App() {
     store
       .openProject(route.id)
       .then((ok) => {
-        if (alive && !ok) go('#/')
+        if (alive && !ok) go('#/app')
       })
       .finally(() => {
         if (alive) setLoadingProject(false)
@@ -62,18 +137,27 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wantsProject, route.kind === 'editor' || route.kind === 'studio' ? route.id : '', store.doc?.id])
 
+  // A new page starts at the top, and the marketing pages carry the dark ground
+  // out to the overscroll area so a phone never shows a white band.
+  const site = isSite(route)
   useEffect(() => {
-    document.title =
-      route.kind === 'missing'
-        ? 'Page not found — Launchset'
-        : route.kind === 'studio' && store.doc
-          ? `${store.doc.name} — Studio — Launchset`
-          : route.kind === 'editor' && store.doc
-        ? `${store.doc.name} — Launchset`
-        : route.kind === 'new'
-          ? 'New project — Launchset'
-          : 'Launchset — store screenshots, in minutes.'
+    if (site) window.scrollTo(0, 0)
+    document.body.style.backgroundColor = site ? '#0f172a' : ''
+  }, [routeKey(route), site])
+
+  useEffect(() => {
+    document.title = titleFor(route, store.doc?.name)
   }, [route, store.doc])
+
+  if (route.kind === 'landing') {
+    return <Landing onOpenEditor={() => go('#/app/new')} />
+  }
+  if (route.kind === 'free') return <FreePage />
+  if (route.kind === 'terms') return <TermsPage />
+  if (route.kind === 'privacy') return <PrivacyPage />
+  if (route.kind === 'sizes') return <SizesPage />
+  if (route.kind === 'size') return <SizeGuidePage id={route.id} />
+  if (route.kind === 'missing') return <SiteNotFound path={route.path} />
 
   if (!store.ready) {
     return (
@@ -91,14 +175,11 @@ export function App() {
   if (route.kind === 'new') {
     return (
       <CreateFlow
-        onOpenEditor={(id, area) => go(area ? `#/p/${id}/studio?tab=${area}` : `#/p/${id}`)}
-        onExit={() => go('#/')}
+        formatId={route.format}
+        onOpenEditor={(id, area) => go(area ? `#/app/p/${id}/studio?tab=${area}` : `#/app/p/${id}`)}
+        onExit={() => go('#/app')}
       />
     )
-  }
-
-  if (route.kind === 'missing') {
-    return <NotFound path={route.path} onHome={() => go('#/')} onBack={() => (window.history.length > 1 ? window.history.back() : go('#/'))} />
   }
 
   if (route.kind === 'studio') {
@@ -117,8 +198,8 @@ export function App() {
         doc={store.doc}
         images={store.images}
         onDoc={(patch) => store.update(patch)}
-        onExit={() => go('#/')}
-        onOpenEditor={() => go(`#/p/${store.doc!.id}`)}
+        onExit={() => go('#/app')}
+        onOpenEditor={() => go(`#/app/p/${store.doc!.id}`)}
       />
     )
   }
@@ -134,14 +215,14 @@ export function App() {
         </div>
       )
     }
-    return <Editor onExit={() => go('#/')} />
+    return <Editor onExit={() => go('#/app')} />
   }
 
   return (
     <Hub
-      onOpen={(id) => go(`#/p/${id}`)}
-      onStudio={(id) => go(`#/p/${id}/studio`)}
-      onCreate={() => go('#/new')}
+      onOpen={(id) => go(`#/app/p/${id}`)}
+      onStudio={(id) => go(`#/app/p/${id}/studio`)}
+      onCreate={() => go('#/app/new')}
     />
   )
 }

@@ -585,7 +585,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
                 <X size={15} aria-hidden />
               </button>
             </div>
-            <a href="#/" className="flex h-9 items-center gap-2 rounded-lg px-2 text-[12px] font-medium text-[#334155] hover:bg-[#f8fafc]">
+            <a href="#/app" className="flex h-9 items-center gap-2 rounded-lg px-2 text-[12px] font-medium text-[#334155] hover:bg-[#f8fafc]">
               <Home size={15} aria-hidden /> Hub
             </a>
             <button
@@ -604,7 +604,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
             ] as Array<[string, string, typeof Home]>).map(([id, label, Icon]) => (
               <a
                 key={id}
-                href={`#/p/${doc.id}/studio?tab=${id}`}
+                href={`#/app/p/${doc.id}/studio?tab=${id}`}
                 className="flex h-9 items-center gap-2 rounded-lg px-2 text-[12px] font-medium text-[#334155] hover:bg-[#f8fafc]"
               >
                 <Icon size={15} aria-hidden /> {label}
@@ -615,7 +615,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
       ) : null}
 
       <nav aria-label="Product areas" className="hidden w-14 shrink-0 flex-col items-center gap-1 border-r border-[#e2e8f0] bg-white py-2 sm:flex">
-          <a href="#/" aria-label="Hub" className="flex h-9 w-9 items-center justify-center rounded-lg text-[#64748b] hover:bg-[#f1f5f9]">
+          <a href="#/app" aria-label="Hub" className="flex h-9 w-9 items-center justify-center rounded-lg text-[#64748b] hover:bg-[#f1f5f9]">
             <Home size={16} aria-hidden />
           </a>
           <span aria-current="page" aria-label="Screenshots" className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#eff6ff] text-[#2563eb]">
@@ -631,7 +631,7 @@ export function Editor({ onExit }: { onExit: () => void }) {
           ] as Array<[string, string, typeof Home]>).map(([id, label, Icon]) => (
             <a
               key={id}
-              href={`#/p/${doc.id}/studio?tab=${id}`}
+              href={`#/app/p/${doc.id}/studio?tab=${id}`}
               aria-label={label}
               title={label}
               className="flex h-9 w-9 items-center justify-center rounded-lg text-[#64748b] hover:bg-[#f1f5f9]"

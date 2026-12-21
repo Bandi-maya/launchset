@@ -5,7 +5,7 @@
    ========================================================================== */
 
 const CSS = `
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+.scr,.scr *,.scr *::before,.scr *::after{box-sizing:border-box;margin:0;padding:0}
 
 .scr{position:relative;width:390px;height:844px;overflow:hidden;display:flex;flex-direction:column;
   background:var(--bg);color:var(--fg);
