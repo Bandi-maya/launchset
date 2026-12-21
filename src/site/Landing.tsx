@@ -5,7 +5,11 @@ import { Container, Eyebrow, PrimaryLink, SecondaryLink, SectionHead, TextLink }
 import { CoverRow, TemplateWall } from './Cover'
 import { SiteFooter, SiteHeader, TemplatesLink } from './SiteChrome'
 
-const HERO_COVERS = ['bloom', 'atlas', 'ledger', 'poster', 'loom']
+// Five cards across five app categories, and no two neighbours share one: atlas
+// and ledger are both Finance and both draw the finance sample screen, so side
+// by side they repeated the same label twice in the first thing a visitor sees.
+// Reordered rather than swapped so the row is still the same five cards.
+const HERO_COVERS = ['bloom', 'atlas', 'poster', 'ledger', 'loom']
 const STORE_FORMATS = FORMATS.filter((f) => f.family !== 'social')
 const HEADLINE_FORMATS = ['ios-69', 'ios-65', 'ios-55', 'ipad-13', 'android-phone', 'android-feature']
 
