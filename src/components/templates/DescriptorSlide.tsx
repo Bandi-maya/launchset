@@ -1037,7 +1037,17 @@ export function DescriptorSlide({
                     ? `${(slot as unknown as { stretch: number }).stretch}%`
                     : undefined,
                   letterSpacing: `${slot.letterSpacing}em`,
-                  fontSize: reportedSize,
+                  fontSize: Math.min(
+                    reportedSize,
+                    // The size must fit the box's width as well as its height: a word
+                    // wider than its box runs off the card and reads as a broken
+                    // layout. 0.56 of the size per character is the width this face
+                    // averages, and 0.94 leaves the box its own margin.
+                    (slot.w * W * 0.94) /
+                      Math.max(4, (body || '')
+                        .split(/\s+/)
+                        .reduce((a, b) => (b.length > a.length ? b : a), '').length * 0.56),
+                  ),
                   lineHeight: slot.lineHeight,
                   transform: (ov?.rotate ?? slot.rotate) ? `rotate(${ov?.rotate ?? slot.rotate}deg)` : undefined,
                   transformOrigin: (ov?.rotate ?? slot.rotate) ? 'left top' : slot.anchor === 'right' ? 'top right' : 'top left',
