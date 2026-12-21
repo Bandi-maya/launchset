@@ -422,7 +422,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     future.current = []
     lastCoalesce.current = null
     thumbRef.current = record.thumb
-    setDoc({ ...record.doc, deviceStyle: record.doc.deviceStyle === 'bare' ? 'bare' : 'framed' })
+    setDoc({
+      ...record.doc,
+      deviceStyle: record.doc.deviceStyle === 'bare' ? 'bare' : 'framed',
+      deviceAngle: Number.isFinite(record.doc.deviceAngle) ? record.doc.deviceAngle : 0,
+    })
     setImages(record.images ?? {})
     setSavedAt(record.savedAt)
     setSelection(0)
@@ -530,8 +534,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 
+/** The store when there is one. For renderers that also run outside the app. */
+export function useOptionalStore(): StoreValue | null {
+  return useContext(Ctx)
+}
+
 export function useStore(): StoreValue {
-  const value = useContext(Ctx)
+  const value = useOptionalStore()
   if (!value) throw new Error('useStore outside provider')
   return value
 }

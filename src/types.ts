@@ -1,3 +1,5 @@
+import type { FinishId } from './data/frame-finishes'
+
 export type Platform = 'ios' | 'android' | 'tablet' | 'unknown'
 
 export type FormatId = string
@@ -237,6 +239,12 @@ export interface Doc {
   deviceStyle: DeviceStyle
   /** Device style per export format, when a format needs its own. */
   deviceByFormat?: Record<string, DeviceStyle>
+  /** Metal finish for the device frame. Absent means graphite, the drawn body. */
+  deviceFinish?: FinishId
+  /** Presentation angle in degrees. Exported as set; 0 is dead-on. */
+  deviceAngle?: number
+  /** Pitch that pairs with the angle. Absent derives it from the angle. */
+  devicePitch?: number
   /** A background the user chose. Absent means the template paints its own ground. */
   background?: { preset: string }
   fontId: FontId
