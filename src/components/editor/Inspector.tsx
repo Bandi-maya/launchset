@@ -12,7 +12,7 @@ import { LayoutSchematic } from '../create/LayoutSchematic'
 import { paletteFromImage } from '../../lib/image'
 import { TemplateSlide } from '../templates/TemplateSlide'
 import type { Template } from '../../data/templates'
-import { BACKGROUND_PRESETS, backgroundFor } from '../../lib/background'
+import { BACKGROUND_PRESETS, DEFAULT_BACKGROUND, backgroundFor, stackFor } from '../../lib/background'
 import { colourwaysForSlug, paletteFromColourway } from '../../data/colourways'
 import { extractBrandPalette } from '../../brand-palette'
 import { toLaunchsetPalette } from '../../brand-palette/adapter'
@@ -21,6 +21,17 @@ import { DescriptorSlide } from '../templates/DescriptorSlide'
 import { isHidden, isLocked, togglePart } from '../../lib/parts'
 
 type Tab = 'layout' | 'theme' | 'text' | 'layers'
+
+/** A glow placed somewhere else, with a different reach and warmth. */
+function shuffledGlow(i: number): { x: number; y: number; r: number; color: string } {
+  const spots = [
+    { x: 0.22, y: 0.18, color: '#FFD9A8' },
+    { x: 0.78, y: 0.34, color: '#9BD1FF' },
+    { x: 0.5, y: 0.86, color: '#FFFFFF' },
+  ]
+  const spot = spots[i % spots.length]
+  return { x: spot.x, y: spot.y, r: 0.55 + 0.1 * i, color: spot.color }
+}
 
 function Section({ title, children, hint }: { title: string; children: React.ReactNode; hint?: string }) {
   return (
@@ -78,6 +89,14 @@ export function Inspector({
   const toast = useToast()
 
   const [readingIcon, setReadingIcon] = useState(false)
+
+  /** The stack the background panel edits, and the writer for it. */
+  const current = stackFor(doc.background) ?? { version: 1, layers: [{ type: 'solid', color: '#FFFFFF' }] }
+  const glows = (current.glows ?? []) as Array<{ x: number; y: number; r: number; color: string }>
+  const setBackground = (stack: typeof current, scope: 'slide' | 'set' = doc.background?.scope ?? 'slide') => {
+    onDoc({ background: { preset: doc.background?.preset ?? DEFAULT_BACKGROUND, stack, scope } })
+  }
+
   /**
    * Read the five roles out of an app icon and set them as the document palette.
    * The module reports its own failure: if it had to fall back it says which pair
@@ -480,6 +499,73 @@ export function Inspector({
                     A chosen background replaces the template's ground. The grain in some presets shifts the colour a
                     few levels, which is the preset, not a fault. Reset returns to what the template was drawn with.
                   </p>
+                  {/* The stack editor. It writes to the same document field the
+                      preset buttons write to, so a tuned background is still a
+                      preset plus a difference - which is what keeps it legible
+                      when it is read back later. */}
+                  {doc.background ? (
+                    <div className="mt-2 space-y-2 rounded-lg border border-[#e2e8f0] p-2">
+                      <div className="flex items-center justify-between">
+                        <span className="text-[10.5px] font-medium text-[#475569]">Glows</span>
+                        <div className="flex items-center gap-1">
+                          <span className="text-[10px] text-[#64748b]">{glows.length} of 3</span>
+                          <button
+                            onClick={() => setBackground({ ...current, glows: [...glows, shuffledGlow(glows.length)] })}
+                            disabled={glows.length >= 3}
+                            className="rounded-md border border-[#e2e8f0] px-1.5 py-0.5 text-[10px] font-medium text-[#334155] hover:border-[#cbd5e1] disabled:opacity-40"
+                          >
+                            Add
+                          </button>
+                          <button
+                            onClick={() => setBackground({ ...current, glows: glows.map((_g, i) => shuffledGlow(i)) })}
+                            disabled={glows.length === 0}
+                            className="rounded-md border border-[#e2e8f0] px-1.5 py-0.5 text-[10px] font-medium text-[#334155] hover:border-[#cbd5e1] disabled:opacity-40"
+                          >
+                            Shuffle
+                          </button>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[10.5px] font-medium text-[#475569]">Texture</span>
+                        <div className="flex gap-1">
+                          {(['none', 'grain', 'noise', 'grid'] as const).map((t) => (
+                            <button
+                              key={t}
+                              onClick={() => setBackground({ ...current, texture: t === 'none' ? undefined : { ...(current.texture ?? {}), type: t } })}
+                              aria-pressed={(current.texture?.type ?? 'none') === t}
+                              className={cn(
+                                'rounded-md border px-1.5 py-0.5 text-[10px] font-medium capitalize',
+                                (current.texture?.type ?? 'none') === t ? 'border-[#2563eb] text-[#1e3a8a]' : 'border-[#e2e8f0] text-[#475569]',
+                              )}
+                            >
+                              {t}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[10.5px] font-medium text-[#475569]">Applies to</span>
+                        <div className="flex gap-1">
+                          {(['slide', 'set'] as const).map((sc) => (
+                            <button
+                              key={sc}
+                              onClick={() => setBackground({ ...current, continuity: { ...(current.continuity ?? {}), mode: 'pan' } }, sc)}
+                              aria-pressed={(doc.background?.scope ?? 'slide') === sc}
+                              className={cn(
+                                'rounded-md border px-1.5 py-0.5 text-[10px] font-medium',
+                                (doc.background?.scope ?? 'slide') === sc ? 'border-[#2563eb] text-[#1e3a8a]' : 'border-[#e2e8f0] text-[#475569]',
+                              )}
+                            >
+                              {sc === 'slide' ? 'This slide' : 'All slides'}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                      <p className="text-[10px] leading-snug text-[#64748b]">
+                        All slides pans one background across the set, so slide three is the third of it rather than a repeat.
+                      </p>
+                    </div>
+                  ) : null}
                 </Section>
               ) : null}
             <Section title="Behind the composition">
