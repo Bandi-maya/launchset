@@ -572,14 +572,18 @@ export function DescriptorSlide({
         inset: 0,
         overflow: 'hidden',
         // One writer at a time: a chosen background replaces the record's ground
-        // outright, and removing it restores the record's ground untouched.
+        // outright, and removing it restores the record's ground untouched. Every
+        // painter below - cloth, panel, split, the photograph, the measured
+        // surface - is skipped when a background is set, because otherwise the
+        // card repaints its own ground on top of the chosen one and the panel
+        // looks like it does nothing.
         ...(background ? background : { background: surface }),
       }}
     >
-      {d.surface.kind === 'cloth' ? (
+      {!background && d.surface.kind === 'cloth' ? (
         <ClothGround W={W} H={H} tint={d.surface.from} base={d.surface.base} typeZone={d.surface.typeZone} deviceZone={d.surface.deviceZone} />
       ) : null}
-      {d.surface.kind === 'panel' ? (
+      {!background && d.surface.kind === 'panel' ? (
         <div
           style={{
             position: 'absolute',
@@ -592,13 +596,13 @@ export function DescriptorSlide({
           }}
         />
       ) : null}
-      {d.surface.kind === 'split-v' ? (
+      {!background && d.surface.kind === 'split-v' ? (
         <>
           <div style={{ position: 'absolute', inset: 0, background: d.surface.from, clipPath: 'inset(0 0 42% 0)' }} />
           <div style={{ position: 'absolute', inset: 0, background: second, clipPath: 'inset(58% 0 0 0)' }} />
         </>
       ) : null}
-      {d.surface.kind === 'ground' && d.surface.photo ? (
+      {!background && d.surface.kind === 'ground' && d.surface.photo ? (
         <>
           <div
             style={{
@@ -625,7 +629,7 @@ export function DescriptorSlide({
           />
         </>
       ) : null}
-      {d.surface.kind === 'photo' && d.surface.photo ? (
+      {!background && d.surface.kind === 'photo' && d.surface.photo ? (
         <div
           style={{
             position: 'absolute',
@@ -640,7 +644,7 @@ export function DescriptorSlide({
       ) : null}
       {/* A measured surface: the ground's own gradient and vignette, nothing else.
           Only the templates in the table carry one; every other card keeps its fill. */}
-      {(GROUND_SURFACE as Record<string, { dir: string; from: string; to: string; vignette: number } | undefined>)[selfId] ? (
+      {!background && (GROUND_SURFACE as Record<string, { dir: string; from: string; to: string; vignette: number } | undefined>)[selfId] ? (
         (() => {
           const gs = (GROUND_SURFACE as Record<string, { dir: string; from: string; to: string; vignette: number }>)[selfId]
           return (

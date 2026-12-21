@@ -9,7 +9,7 @@ import { ScreenLayers } from './Layers'
 import { deviceRatio, frameForFormat, type Frame } from '../../data/frames'
 import { DESCRIPTORS } from '../../data/descriptors'
 import { DescriptorSlide } from '../templates/DescriptorSlide'
-import { backgroundFor } from '../../lib/background'
+import { backgroundFor, cssFrom } from '../../lib/background'
 import { HighlightProvider, HighlightedText } from './HighlightedText'
 import type { HighlightGround } from '../../lib/highlight'
 
@@ -928,7 +928,12 @@ export const ScreenCanvas = forwardRef<HTMLDivElement, ScreenCanvasProps>(functi
         height: H,
         position: 'relative',
         overflow: 'hidden',
-        background: gradientCss(palette, doc.gradient),
+        // A chosen background wins over the palette's gradient, the same rule the
+        // descriptor path follows: one writer at a time, and the panel means
+        // something on a canvas-drawn card too.
+        ...(doc.background
+          ? { ...cssFrom(backgroundFor(doc.background, index, total) ?? {}) }
+          : { background: gradientCss(palette, doc.gradient) }),
         fontFamily: font.css,
         flex: 'none',
       }}
