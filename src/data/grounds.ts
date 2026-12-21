@@ -36,6 +36,12 @@ export const GROUND_PHOTO: Record<string, string> = {
   // were sourced and licensed with the rest; neither was wired until now.
   '83': '83',
   '92': '92',
+  // grey plaster and stone surfaces: cast-relief (76), painted-wall (85),
+  // split-stone (71). Each reference is a photograph of a mottled grey wall or
+  // floor, so each card gets one rather than a flat fill pretending to be one.
+  '71': '71',
+  '76': '76',
+  '85': '85',
 }
 
 /** A CSS filter plus an optional overlay, per template. */

@@ -26412,8 +26412,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#A8A195"
+   "kind": "ground",
+   "from": "#A8A195",
+   "photo": "71.jpg"
   },
   "roles": {
    "base": "#A8A195",
@@ -27818,8 +27819,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#9E9A92"
+   "kind": "ground",
+   "from": "#9E9A92",
+   "photo": "76.jpg"
   },
   "roles": {
    "base": "#9E9A92",
@@ -30367,8 +30369,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#B2AC9E"
+   "kind": "ground",
+   "from": "#B2AC9E",
+   "photo": "85.jpg"
   },
   "roles": {
    "base": "#B2AC9E",
