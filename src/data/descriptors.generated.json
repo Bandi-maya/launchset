@@ -29810,8 +29810,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#F0EADE"
+   "kind": "ground",
+   "from": "#F0EADE",
+   "photo": "83.jpg"
   },
   "roles": {
    "base": "#F0EADE",
@@ -32353,8 +32354,9 @@
    }
   ],
   "surface": {
-   "kind": "flat",
-   "from": "#D0C8B8"
+   "kind": "ground",
+   "from": "#D0C8B8",
+   "photo": "92.jpg"
   },
   "roles": {
    "base": "#D0C8B8",

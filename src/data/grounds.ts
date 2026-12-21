@@ -31,6 +31,11 @@ export const GROUND_PHOTO: Record<string, string> = {
   '77': '77',
   '82': '82',
   '88': '88',
+  // photographed paper and stone grounds for cards whose reference is a
+  // photograph of a surface: edge-to-edge (83) and side-label (92). Both files
+  // were sourced and licensed with the rest; neither was wired until now.
+  '83': '83',
+  '92': '92',
 }
 
 /** A CSS filter plus an optional overlay, per template. */
