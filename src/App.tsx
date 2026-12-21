@@ -1,10 +1,18 @@
-import { useEffect, useState } from 'react'
+import { Suspense, lazy, useEffect, useState } from 'react'
 import { useStore } from './state/store'
-import { CreateFlow } from './components/create/CreateFlow'
-import { Editor } from './components/editor/Editor'
-import { Hub } from './components/hub/Hub'
-import { Studio } from './components/studio/Studio'
 import { Skeleton } from './components/ui/ui'
+
+/**
+ * The editor, the studio, the create flow and the hub are the app; the landing,
+ * the size pages and the legal pages are the site. They are different moments -
+ * a visitor reads a headline before they have a project - so the app is split
+ * out of the entry chunk and only fetched when a route needs it. Before this,
+ * one 1.9 MB bundle carried both and the landing page paid for the editor.
+ */
+const CreateFlow = lazy(() => import('./components/create/CreateFlow').then((m) => ({ default: m.CreateFlow })))
+const Editor = lazy(() => import('./components/editor/Editor').then((m) => ({ default: m.Editor })))
+const Hub = lazy(() => import('./components/hub/Hub').then((m) => ({ default: m.Hub })))
+const Studio = lazy(() => import('./components/studio/Studio').then((m) => ({ default: m.Studio })))
 import { FORMAT_BY_ID } from './data/formats'
 import { Landing } from './site/Landing'
 import { FreePage } from './site/Free'
@@ -105,7 +113,7 @@ function titleFor(route: Route, projectName?: string): string {
   }
 }
 
-export function App() {
+function AppRoutes() {
   const store = useStore()
   const [route, setRoute] = useState<Route>(() => parse(window.location.hash))
   const [loadingProject, setLoadingProject] = useState(false)
@@ -224,5 +232,27 @@ export function App() {
       onStudio={(id) => go(`#/app/p/${id}/studio`)}
       onCreate={() => go('#/app/new')}
     />
+  )
+}
+
+/**
+ * The app's own code is fetched on demand, so a route that needs it shows this
+ * while the chunk arrives. The site routes never reach it.
+ */
+export function App() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-dvh items-center justify-center bg-[#f5f5f7]">
+          <div className="w-[280px] space-y-2">
+            <Skeleton className="h-6 w-40" />
+            <Skeleton className="h-3 w-full" />
+            <Skeleton className="h-3 w-2/3" />
+          </div>
+        </div>
+      }
+    >
+      <AppRoutes />
+    </Suspense>
   )
 }
