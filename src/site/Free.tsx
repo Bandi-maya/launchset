@@ -109,8 +109,12 @@ export function FreePage() {
                 ))}
               </dl>
               <p className="mt-6 max-w-[64ch] text-[13.5px] leading-[1.7] text-[#94a3b8]">
-                The closest tool to this one charges $19 once for the same export. That is a fair price for a good
-                tool. This one has no bill to pass on.
+                Every product on the comparison pages charges something for this job. Here there is nothing to
+                buy: one version, no tier, no watermark, no export limit and no card. The prices are on{' '}
+                <a href="#/compare" className="text-[#cbd5e1] underline decoration-white/20 underline-offset-2 hover:text-[#f5f5f7]">
+                  the comparisons
+                </a>
+                , next to the product that charges them, so you can check them yourself.
               </p>
             </div>
           </div>

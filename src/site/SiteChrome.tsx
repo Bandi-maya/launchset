@@ -68,12 +68,28 @@ export function SiteHeader({ path }: { path: string }) {
               Templates
             </TemplatesLink>
             <a
+              href="#/tools"
+              className={`text-[13.5px] transition-colors ${
+                path.startsWith('/tools') ? 'text-[#f5f5f7]' : 'text-[#94a3b8] hover:text-[#f5f5f7]'
+              }`}
+            >
+              Tools
+            </a>
+            <a
               href="#/sizes"
               className={`text-[13.5px] transition-colors ${
                 path.startsWith('/sizes') ? 'text-[#f5f5f7]' : 'text-[#94a3b8] hover:text-[#f5f5f7]'
               }`}
             >
               Sizes
+            </a>
+            <a
+              href="#/compare"
+              className={`text-[13.5px] transition-colors ${
+                path.startsWith('/compare') ? 'text-[#f5f5f7]' : 'text-[#94a3b8] hover:text-[#f5f5f7]'
+              }`}
+            >
+              Compare
             </a>
             <a
               href="#/free"
@@ -113,11 +129,25 @@ export function SiteHeader({ path }: { path: string }) {
                 Templates
               </TemplatesLink>
               <a
+                href="#/tools"
+                onClick={() => setOpen(false)}
+                className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]"
+              >
+                Tools
+              </a>
+              <a
                 href="#/sizes"
                 onClick={() => setOpen(false)}
                 className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]"
               >
                 Sizes
+              </a>
+              <a
+                href="#/compare"
+                onClick={() => setOpen(false)}
+                className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]"
+              >
+                Compare
               </a>
               <a href="#/free" onClick={() => setOpen(false)} className="border-b border-white/[0.06] py-3.5 text-[15px] text-[#f5f5f7]">
                 Free
@@ -159,8 +189,18 @@ export function SiteFooter() {
                   </TemplatesLink>
                 </li>
                 <li>
+                  <a href="#/tools" className="text-[13px] text-[#94a3b8] transition-colors hover:text-[#f5f5f7]">
+                    Tools
+                  </a>
+                </li>
+                <li>
                   <a href="#/sizes" className="text-[13px] text-[#94a3b8] transition-colors hover:text-[#f5f5f7]">
                     Sizes
+                  </a>
+                </li>
+                <li>
+                  <a href="#/compare" className="text-[13px] text-[#94a3b8] transition-colors hover:text-[#f5f5f7]">
+                    Compare
                   </a>
                 </li>
               </>

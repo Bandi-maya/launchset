@@ -19,6 +19,9 @@ import { FreePage } from './site/Free'
 import { PrivacyPage, TermsPage } from './site/Legal'
 import { SizeGuidePage, SizesPage } from './site/Sizes'
 import { SiteNotFound } from './site/SiteChrome'
+import { AlphaFixer, SizeChecker, ToolsIndex } from './site/Tools'
+import { CompareIndex, ComparePage } from './site/Compare'
+import { COMPETITOR_BY_SLUG } from './site/compare'
 
 type Route =
   | { kind: 'landing' }
@@ -27,6 +30,10 @@ type Route =
   | { kind: 'privacy' }
   | { kind: 'sizes' }
   | { kind: 'size'; id: string }
+  | { kind: 'tools' }
+  | { kind: 'tool'; id: 'size-check' | 'alpha' }
+  | { kind: 'compare' }
+  | { kind: 'vs'; slug: string }
   | { kind: 'hub' }
   | { kind: 'new'; format?: string }
   | { kind: 'editor'; id: string }
@@ -52,6 +59,14 @@ function parse(hash: string): Route {
   const size = clean.match(/^\/sizes\/([a-z0-9-]+)$/)
   if (size) return { kind: 'size', id: size[1] }
 
+  if (clean === '/compare') return { kind: 'compare' }
+  const vs = clean.match(/^\/compare\/([a-z0-9-]+)$/)
+  if (vs) return { kind: 'vs', slug: vs[1] }
+
+  if (clean === '/tools') return { kind: 'tools' }
+  if (clean === '/tools/size-check') return { kind: 'tool', id: 'size-check' }
+  if (clean === '/tools/alpha') return { kind: 'tool', id: 'alpha' }
+
   // The app, moved off the root. "/projects" still resolves so old links land.
   if (clean === '/app' || clean === '/projects') return { kind: 'hub' }
   if (clean === '/app/new') return { kind: 'new', format: params.get('format') ?? undefined }
@@ -74,12 +89,18 @@ function isSite(route: Route): boolean {
     route.kind === 'terms' ||
     route.kind === 'privacy' ||
     route.kind === 'sizes' ||
-    route.kind === 'size'
+    route.kind === 'size' ||
+    route.kind === 'tools' ||
+    route.kind === 'tool' ||
+    route.kind === 'compare' ||
+    route.kind === 'vs'
   )
 }
 
 function routeKey(route: Route): string {
   if (route.kind === 'size') return `size:${route.id}`
+  if (route.kind === 'tool') return `tool:${route.id}`
+  if (route.kind === 'vs') return `vs:${route.slug}`
   if (route.kind === 'editor' || route.kind === 'studio') return `${route.kind}:${route.id}`
   return route.kind
 }
@@ -96,6 +117,14 @@ function titleFor(route: Route, projectName?: string): string {
       return 'Privacy — Launchset'
     case 'sizes':
       return 'Screenshot sizes — Launchset'
+    case 'tools':
+      return 'Free tools — Launchset'
+    case 'tool':
+      return route.id === 'size-check' ? 'Screenshot size checker — Launchset' : 'Alpha channel fixer — Launchset'
+    case 'compare':
+      return 'Compare — Launchset'
+    case 'vs':
+      return `Launchset vs ${COMPETITOR_BY_SLUG[route.slug]?.name ?? 'the other tools'} — Launchset`
     case 'size': {
       const f = FORMAT_BY_ID[route.id]
       return f ? `${f.w}×${f.h} ${f.label} — Launchset` : 'Screenshot sizes — Launchset'
@@ -165,6 +194,10 @@ function AppRoutes() {
   if (route.kind === 'privacy') return <PrivacyPage />
   if (route.kind === 'sizes') return <SizesPage />
   if (route.kind === 'size') return <SizeGuidePage id={route.id} />
+  if (route.kind === 'tools') return <ToolsIndex />
+  if (route.kind === 'tool') return route.id === 'size-check' ? <SizeChecker /> : <AlphaFixer />
+  if (route.kind === 'compare') return <CompareIndex />
+  if (route.kind === 'vs') return <ComparePage slug={route.slug} />
   if (route.kind === 'missing') return <SiteNotFound path={route.path} />
 
   if (!store.ready) {
